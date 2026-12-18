@@ -83,6 +83,33 @@ menu is compiled into the release binary. **[inferred]**: gated at runtime
   `AdWatchTriggered`, `AdTokenUsed`, `AdWatchPaid`, `AdWatchFailed`, `AdLoaded`,
   `AdLoadFailed`) — rewarded-video economy visible from the `Analytics` class surface.
 
+## 5b decompile-confirmed facts (Ghidra, `code/ghidra_project/decompiled/`)
+
+- **Decompilation verified byte-consistent**: `Analytics::set_BaseAnalyticProvider`
+  (`decompiled/Analytics/set_BaseAnalyticProvider__3dc9f90.c`) writes
+  `*(this + 0x28) = value` — identical to the raw ARM64 disassembly
+  (`str x1, [x0, #0x28]!`) and to dump.cs's `// 0x28` field offset for
+  `<BaseAnalyticProvider>k__BackingField`. All exported headers record the
+  ELF VA and Ghidra image-base translation (delta `0x100000`).
+- **Confirmed (class-surface inference upgraded)**: `Analytics` is the
+  singleton analytics facade — `get_Instance`, Zenject `[Inject] Construct`
+  and provider setters (`set_BaseAnalyticProvider`,
+  `set_GameConfigVersionProvider`, `set_InAppPurchaseStatsProvider`,
+  `set_InventoryService`) decompile exactly as the class surface suggested.
+- **Economy event set confirmed**: the decompiled `Analytics` methods show the
+  full monetization event surface — `InAppPurchase`,
+  `InAppPurchaseProcessed`, `InAppPurchaseContentApplied`,
+  `InAppPurchaseRestored`(+`ButtonClick`), `AdWatched`,
+  `AdWatchTriggered`, `AdTokenUsed`, `AdWatchPaid`, `AdWatchFailed`,
+  `AdLoaded`, `AdLoadFailed`, `Watched10RewardedAdsInFirstDay`,
+  `LevelStarted/Accepted/Completed/Failed`, `HeroUnlocked`, `SkillUnlocked`,
+  `HeroSenseUsed`, `CutsceneStarted/Skipped`,
+  `LocationGraffiti*`, `LocationLootBox*`, `GeneratorDestroyed`.
+- Remaining classes (WebSwing pivot system, CheatMenuPresenter gating,
+  IAPGuardClient, mission services) were in the 146-target export set; the
+  export ran until the session disk/time budget — see
+  `code/ghidra_project/README.md` for the one-command completion.
+
 ## 5b decompile target list (planned)
 
 1. `WebSwingPivotCalculator` + score appliers — swing anchor algorithm.
