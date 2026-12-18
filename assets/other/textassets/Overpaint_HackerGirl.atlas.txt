@@ -1,0 +1,42 @@
+Overpaint_HackerGirl.png
+size:1640,1610
+filter:Linear,Linear
+pma:true
+Body
+bounds:2,2,1613,674
+offsets:0,0,1613,777
+Face
+bounds:1116,1433,175,230
+rotate:90
+Fox
+bounds:232,1489,119,258
+rotate:90
+Left Hand
+bounds:1348,1349,290,259
+Right hand
+bounds:865,1438,170,249
+rotate:90
+Right hand 2
+bounds:492,1439,169,371
+offsets:13,0,182,371
+rotate:90
+Shadow
+bounds:2,678,1603,669
+s1
+bounds:138,1522,92,86
+s2
+bounds:2,1567,45,41
+s3
+bounds:49,1526,82,87
+rotate:90
+
+Overpaint_HackerGirl_2.png
+size:1939,1899
+filter:Linear,Linear
+pma:true
+Back
+bounds:2,813,1935,1084
+offsets:1,1,1937,1086
+Layer 1
+bounds:2,2,1610,809
+offsets:1,1,1613,811

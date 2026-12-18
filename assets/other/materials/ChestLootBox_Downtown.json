@@ -1,0 +1,234 @@
+{
+ "m_Name": "ChestLootBox Downtown",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 6573514421782850905
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": 2002,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_DissolveMap",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": -6994219479350396274
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": -1406741677697418158
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_MatCapTex",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": -4198553813971952339
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_Brightness",
+    1.0
+   ],
+   [
+    "_BumpScale",
+    1.0
+   ],
+   [
+    "_Contrast",
+    1.0
+   ],
+   [
+    "_Cutoff",
+    0.5
+   ],
+   [
+    "_DetailNormalMapScale",
+    1.0
+   ],
+   [
+    "_DissolveValue",
+    0.0
+   ],
+   [
+    "_DissolveWidth",
+    0.05900000035762787
+   ],
+   [
+    "_DstBlend",
+    0.0
+   ],
+   [
+    "_GlossMapScale",
+    1.0
+   ],
+   [
+    "_Glossiness",
+    0.5
+   ],
+   [
+    "_GlossyReflections",
+    1.0
+   ],
+   [
+    "_MatCapBrightness",
+    2.0
+   ],
+   [
+    "_MatCapContrast",
+    1.0
+   ],
+   [
+    "_Metallic",
+    0.0
+   ],
+   [
+    "_Mode",
+    0.0
+   ],
+   [
+    "_NormalStrength",
+    1.0
+   ],
+   [
+    "_OcclusionStrength",
+    1.0
+   ],
+   [
+    "_Parallax",
+    0.019999999552965164
+   ],
+   [
+    "_RimAmount",
+    0.0
+   ],
+   [
+    "_RimContrast",
+    0.05900000035762787
+   ],
+   [
+    "_Saturation",
+    1.0
+   ],
+   [
+    "_SmoothnessTextureChannel",
+    0.0
+   ],
+   [
+    "_SpecularHighlights",
+    1.0
+   ],
+   [
+    "_SrcBlend",
+    1.0
+   ],
+   [
+    "_UVSec",
+    0.0
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_Color",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_DissolveColor",
+    {
+     "r": 0.2666666507720947,
+     "g": 0.5965174436569214,
+     "b": 0.9607843160629272,
+     "a": 1.0
+    }
+   ],
+   [
+    "_EmissionColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_MatCapColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_MatCapRot",
+    {
+     "r": 0.0,
+     "g": 3.140000104904175,
+     "b": -1.6299999952316284,
+     "a": 0.0
+    }
+   ],
+   [
+    "_RimColor",
+    {
+     "r": 0.250980406999588,
+     "g": 0.250980406999588,
+     "b": 0.250980406999588,
+     "a": 1.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

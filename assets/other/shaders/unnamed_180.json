@@ -1,0 +1,5138 @@
+{
+ "m_Name": "",
+ "m_ParsedForm": {
+  "m_PropInfo": {
+   "m_Props": [
+    {
+     "m_Name": "_RenderingMode",
+     "m_Description": "Rendering Mode",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_SrcMode",
+     "m_Description": "SrcMode",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 5.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DstMode",
+     "m_Description": "DstMode",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 10.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_CullingOption",
+     "m_Description": "Culling Option",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ZWrite",
+     "m_Description": "Depth Write",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ZTestMode",
+     "m_Description": "Z Test Mode",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 4.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ColorMask",
+     "m_Description": "Color Write Mask",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 15.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Alpha",
+     "m_Description": "Global Alpha",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Color",
+     "m_Description": "Global Color",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_TimingSeed",
+     "m_Description": "Random Seed",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_EditorDrawers",
+     "m_Description": "Editor Drawers",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 60.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_MainTex",
+     "m_Description": "Shape1 Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_ShapeColor",
+     "m_Description": "Shape1 Color",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeXSpeed",
+     "m_Description": "Shape1 X Speed",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeYSpeed",
+     "m_Description": "Shape1 Y Speed",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeContrast",
+     "m_Description": "Shape1 Contrast",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeBrightness",
+     "m_Description": "Shape1 Brightness",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": -1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeDistortTex",
+     "m_Description": "Distortion Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "black",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_ShapeDistortAmount",
+     "m_Description": "Distortion Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeDistortXSpeed",
+     "m_Description": "Scroll speed X",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.10000000149011612,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeDistortYSpeed",
+     "m_Description": "Scroll speed Y",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.10000000149011612,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeColorWeight",
+     "m_Description": "Shape1 RGB Weight",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeAlphaWeight",
+     "m_Description": "Shape1 A Weight",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2Tex",
+     "m_Description": "Shape2 Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_Shape2Color",
+     "m_Description": "Shape2 Color",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2XSpeed",
+     "m_Description": "Shape2 X Speed",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2YSpeed",
+     "m_Description": "Shape2 Y Speed",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2Contrast",
+     "m_Description": "Shape2 Contrast",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2Brightness",
+     "m_Description": "Shape2 Brightness",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": -1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2DistortTex",
+     "m_Description": "Distortion Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "black",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_Shape2DistortAmount",
+     "m_Description": "Distortion Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2DistortXSpeed",
+     "m_Description": "Scroll Speed X",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.10000000149011612,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2DistortYSpeed",
+     "m_Description": "Scroll Speed Y",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.10000000149011612,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2ColorWeight",
+     "m_Description": "Shape2 RGB Weight",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 2.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2AlphaWeight",
+     "m_Description": "Shape2 A Weight",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 2.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3Tex",
+     "m_Description": "Shape3 Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_Shape3Color",
+     "m_Description": "Shape3 Color",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3XSpeed",
+     "m_Description": "Shape3 X Speed",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3YSpeed",
+     "m_Description": "Shape3 Y Speed",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3Contrast",
+     "m_Description": "Shape3 Contrast",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3Brightness",
+     "m_Description": "Shape3 Brightness",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": -1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3DistortTex",
+     "m_Description": "Distortion Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "black",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_Shape3DistortAmount",
+     "m_Description": "Distortion Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3DistortXSpeed",
+     "m_Description": "Scroll Speed X",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.10000000149011612,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3DistortYSpeed",
+     "m_Description": "Scroll Speed Y",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.10000000149011612,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3ColorWeight",
+     "m_Description": "Shape3 RGB Weight",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 2.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3AlphaWeight",
+     "m_Description": "Shape3 A Weight",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 2.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_SoftFactor",
+     "m_Description": "Soft Particles Factor",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.009999999776482582,
+     "m_DefValue[2]": 3.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ColorRampTex",
+     "m_Description": "Color Ramp Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 4,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_ColorRampLuminosity",
+     "m_Description": "Color Ramp luminosity",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": -1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ColorRampTexGradient",
+     "m_Description": "Color Ramp Gradient",
+     "m_Attributes": [
+      "AllIn1VfxGradient"
+     ],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_ColorRampBlend",
+     "m_Description": "Color Ramp Blend",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_AlphaCutoffValue",
+     "m_Description": "Alpha cutoff value",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.25,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_AlphaStepMin",
+     "m_Description": "Smoothstep Min",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_AlphaStepMax",
+     "m_Description": "Smoothstep Max",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.07500000298023224,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_AlphaFadeAmount",
+     "m_Description": "Fade Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": -0.10000000149011612,
+     "m_DefValue[1]": -0.10000000149011612,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_AlphaFadeSmooth",
+     "m_Description": "Fade Transition",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.07500000298023224,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.5,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_AlphaFadePow",
+     "m_Description": "Fade Power",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0010000000474974513,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_TrailWidthPower",
+     "m_Description": "Trail Width Power",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.10000000149011612,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_TrailWidthGradient",
+     "m_Description": "Trail Width Gradient",
+     "m_Attributes": [
+      "AllIn1VfxGradient"
+     ],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_GlowColor",
+     "m_Description": "Glow Color",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Glow",
+     "m_Description": "Glow Color Intensity",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_GlowGlobal",
+     "m_Description": "Global Glow Intensity",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_GlowTex",
+     "m_Description": "Glow Mask Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_DepthGlowDist",
+     "m_Description": "Depth Distance",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.009999999776482582,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DepthGlowPow",
+     "m_Description": "Depth Power",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.009999999776482582,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DepthGlowColor",
+     "m_Description": "Glow Color",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DepthGlow",
+     "m_Description": "Glow Color Intensity",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DepthGlowGlobal",
+     "m_Description": "Global Glow Intensity",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_MaskTex",
+     "m_Description": "Mask Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_MaskPow",
+     "m_Description": "Mask Power",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0010000000474974513,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_HsvShift",
+     "m_Description": "Hue Shift",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 180.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 360.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_HsvSaturation",
+     "m_Description": "Saturation",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 2.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_HsvBright",
+     "m_Description": "Brightness",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 2.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RandomSh1Mult",
+     "m_Description": "Shape 1 Mult",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RandomSh2Mult",
+     "m_Description": "Shape 2 Mult",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RandomSh3Mult",
+     "m_Description": "Shape 3 Mult",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_PixelateSize",
+     "m_Description": "Pixelate size",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 32.0,
+     "m_DefValue[1]": 4.0,
+     "m_DefValue[2]": 512.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DistortTex",
+     "m_Description": "Distortion Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "black",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_DistortAmount",
+     "m_Description": "Distortion Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DistortTexXSpeed",
+     "m_Description": "Scroll Speed X",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 5.0,
+     "m_DefValue[1]": -50.0,
+     "m_DefValue[2]": 50.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DistortTexYSpeed",
+     "m_Description": "Scroll Speed Y",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 5.0,
+     "m_DefValue[1]": -50.0,
+     "m_DefValue[2]": 50.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_BackFaceTint",
+     "m_Description": "Backface Tint",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.5,
+     "m_DefValue[2]": 0.5,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_FrontFaceTint",
+     "m_Description": "Frontface Tint",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShakeUvSpeed",
+     "m_Description": "Shake Speed",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 20.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 50.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShakeUvX",
+     "m_Description": "X Multiplier",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 5.0,
+     "m_DefValue[1]": -15.0,
+     "m_DefValue[2]": 15.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShakeUvY",
+     "m_Description": "Y Multiplier",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 4.0,
+     "m_DefValue[1]": -15.0,
+     "m_DefValue[2]": 15.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_WaveAmount",
+     "m_Description": "Wave Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 7.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 25.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_WaveSpeed",
+     "m_Description": "Wave Speed",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 10.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 25.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_WaveStrength",
+     "m_Description": "Wave Strength",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 7.5,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 25.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_WaveX",
+     "m_Description": "Wave X Axis",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_WaveY",
+     "m_Description": "Wave Y Axis",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RoundWaveStrength",
+     "m_Description": "Wave Strength",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.699999988079071,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RoundWaveSpeed",
+     "m_Description": "Wave Speed",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 2.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_TwistUvAmount",
+     "m_Description": "Twist Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 3.1415998935699463,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_TwistUvPosX",
+     "m_Description": "Twist Pos X Axis",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_TwistUvPosY",
+     "m_Description": "Twist Pos Y Axis",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_TwistUvRadius",
+     "m_Description": "Twist Radius",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.75,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 3.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_HandDrawnAmount",
+     "m_Description": "Hand Drawn Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 10.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 40.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_HandDrawnSpeed",
+     "m_Description": "Hand Drawn Speed",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 5.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 30.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_OffsetSh1",
+     "m_Description": "Shape 1 Offset Mult",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": -5.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_OffsetSh2",
+     "m_Description": "Shape 2 Offset Mult",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": -5.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_OffsetSh3",
+     "m_Description": "Shape 3 Offset Mult",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": -5.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DistNormalMap",
+     "m_Description": "Normal Map",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "bump",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_DistortionPower",
+     "m_Description": "Distortion Power",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 10.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DistortionBlend",
+     "m_Description": "Distortion Blend",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DistortionScrollXSpeed",
+     "m_Description": "Scroll speed X Axis",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DistortionScrollYSpeed",
+     "m_Description": "Scroll speed Y Axis",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_TextureScrollXSpeed",
+     "m_Description": "Speed X Axis",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_TextureScrollYSpeed",
+     "m_Description": "Speed Y Axis",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_VertOffsetTex",
+     "m_Description": "Offset Noise Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_VertOffsetAmount",
+     "m_Description": "Offset Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 2.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_VertOffsetPower",
+     "m_Description": "Offset Power",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.009999999776482582,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_VertOffsetTexXSpeed",
+     "m_Description": "Scroll Speed X",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.10000000149011612,
+     "m_DefValue[1]": -2.0,
+     "m_DefValue[2]": 2.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_VertOffsetTexYSpeed",
+     "m_Description": "Scroll Speed Y",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.10000000149011612,
+     "m_DefValue[1]": -2.0,
+     "m_DefValue[2]": 2.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_FadeTex",
+     "m_Description": "Fade Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_FadeAmount",
+     "m_Description": "Fade Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": -0.10000000149011612,
+     "m_DefValue[1]": -0.10000000149011612,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_FadeTransition",
+     "m_Description": "Fade Transition",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.07500000298023224,
+     "m_DefValue[1]": 0.009999999776482582,
+     "m_DefValue[2]": 0.75,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_FadePower",
+     "m_Description": "Fade Power",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0010000000474974513,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_FadeScrollXSpeed",
+     "m_Description": "Speed X Axis",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_FadeScrollYSpeed",
+     "m_Description": "Speed Y Axis",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_FadeBurnTex",
+     "m_Description": "Fade Burn Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_FadeBurnColor",
+     "m_Description": "Fade Burn Color",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_FadeBurnWidth",
+     "m_Description": "Fade Burn Width",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.009999999776482582,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.20000000298023224,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_FadeBurnGlow",
+     "m_Description": "Fade Burn Glow",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 5.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 250.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ColorGradingLight",
+     "m_Description": "Light Color Tint",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ColorGradingMiddle",
+     "m_Description": "Mid Tone Color Tint",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ColorGradingDark",
+     "m_Description": "Dark/Shadow Color Tint",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ColorGradingMidPoint",
+     "m_Description": "Mid Point",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.5,
+     "m_DefValue[1]": 0.009999999776482582,
+     "m_DefValue[2]": 0.9900000095367432,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_CamDistFadeStepMin",
+     "m_Description": "Far Fade Start Point",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1000.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_CamDistFadeStepMax",
+     "m_Description": "Far Fade End Point",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 100.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1000.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_CamDistProximityFade",
+     "m_Description": "Close Fade Start Point",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 250.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ScreenUvShDistScale",
+     "m_Description": "Scale With Dist Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ScreenUvSh2DistScale",
+     "m_Description": "Scale With Dist Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ScreenUvSh3DistScale",
+     "m_Description": "Scale With Dist Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RimColor",
+     "m_Description": "Rim Color",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RimBias",
+     "m_Description": "Rim Bias",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RimScale",
+     "m_Description": "Rim Scale",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 25.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RimPower",
+     "m_Description": "Rim Power",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 5.0,
+     "m_DefValue[1]": 0.10000000149011612,
+     "m_DefValue[2]": 20.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RimIntensity",
+     "m_Description": "Rim Intensity",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 50.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RimAddAmount",
+     "m_Description": "Add Amount (0 is mult)",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_RimErodesAlpha",
+     "m_Description": "Erode Transparency",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 2.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape1MaskTex",
+     "m_Description": "Shape 1 Mask Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_Shape1MaskPow",
+     "m_Description": "Shape 1 Mask Power",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0010000000474974513,
+     "m_DefValue[2]": 10.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_LightAmount",
+     "m_Description": "Light Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_LightColor",
+     "m_Description": "Light Color",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 16,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShadowAmount",
+     "m_Description": "Shadow Amount",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.4000000059604645,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShadowStepMin",
+     "m_Description": "Shadow Min",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShadowStepMax",
+     "m_Description": "Shadow Max",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_PosterizeNumColors",
+     "m_Description": "Number of Colors",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 5.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 30.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeRotationOffset",
+     "m_Description": "Rotation Offset",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 6.2831854820251465,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ShapeRotationSpeed",
+     "m_Description": "Rotation Speed",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2RotationOffset",
+     "m_Description": "Rotation Offset",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 6.2831854820251465,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape2RotationSpeed",
+     "m_Description": "Rotation Speed",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3RotationOffset",
+     "m_Description": "Rotation Offset",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 6.2831854820251465,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Shape3RotationSpeed",
+     "m_Description": "Rotation Speed",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Sh1BlendOffset",
+     "m_Description": "Shape 1 Blend Offset",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": -5.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Sh2BlendOffset",
+     "m_Description": "Shape 2 Blend Offset",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": -5.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Sh3BlendOffset",
+     "m_Description": "Shape 3 Blend Offset",
+     "m_Attributes": [],
+     "m_Type": 3,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": -5.0,
+     "m_DefValue[2]": 5.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_DebugShape",
+     "m_Description": "Shape Debug Number",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    }
+   ]
+  },
+  "m_SubShaders": [
+   {
+    "m_Passes": [
+     {
+      "m_NameIndices": [],
+      "m_Type": 2,
+      "m_State": {
+       "m_Name": "",
+       "rtBlend0": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend1": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend2": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend3": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend4": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend5": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend6": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend7": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtSeparateBlend": false,
+       "zClip": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "zTest": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "zWrite": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "culling": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "conservative": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "offsetFactor": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "offsetUnits": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "alphaToMask": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "stencilOp": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilOpFront": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilOpBack": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilReadMask": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "stencilWriteMask": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "stencilRef": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "fogStart": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "fogEnd": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "fogDensity": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "fogColor": {
+        "x": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "y": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "z": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "w": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "name": "<noninit>"
+       },
+       "fogMode": -1,
+       "gpuProgramID": -1,
+       "m_Tags": {
+        "tags": []
+       },
+       "m_LOD": 0,
+       "lighting": false
+      },
+      "m_ProgramMask": 0,
+      "progVertex": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progFragment": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progGeometry": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progHull": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progDomain": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progRayTracing": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "m_HasInstancingVariant": false,
+      "m_HasProceduralInstancingVariant": false,
+      "m_UseName": "",
+      "m_Name": "",
+      "m_TextureName": "",
+      "m_Tags": {
+       "tags": []
+      }
+     },
+     {
+      "m_NameIndices": [
+       [
+        "$Globals",
+        1
+       ],
+       [
+        "_Alpha",
+        4
+       ],
+       [
+        "_Color",
+        3
+       ],
+       [
+        "_MainTex",
+        0
+       ],
+       [
+        "_MainTex_ST",
+        5
+       ],
+       [
+        "_ShapeColor",
+        6
+       ],
+       [
+        "_ShapeXSpeed",
+        7
+       ],
+       [
+        "_ShapeYSpeed",
+        8
+       ],
+       [
+        "_Time",
+        2
+       ],
+       [
+        "_TimingSeed",
+        9
+       ]
+      ],
+      "m_Type": 0,
+      "m_State": {
+       "m_Name": "",
+       "rtBlend0": {
+        "srcBlend": {
+         "val": 0.0,
+         "name": "_SrcMode"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "_DstMode"
+        },
+        "srcBlendAlpha": {
+         "val": 0.0,
+         "name": "_SrcMode"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "_DstMode"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 0.0,
+         "name": "_ColorMask"
+        }
+       },
+       "rtBlend1": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend2": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend3": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend4": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend5": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend6": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend7": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtSeparateBlend": false,
+       "zClip": {
+        "val": 1.0,
+        "name": "<noninit>"
+       },
+       "zTest": {
+        "val": 0.0,
+        "name": "_ZTestMode"
+       },
+       "zWrite": {
+        "val": 0.0,
+        "name": "_ZWrite"
+       },
+       "culling": {
+        "val": 0.0,
+        "name": "_CullingOption"
+       },
+       "conservative": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "offsetFactor": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "offsetUnits": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "alphaToMask": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "stencilOp": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilOpFront": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilOpBack": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilReadMask": {
+        "val": 255.0,
+        "name": "<noninit>"
+       },
+       "stencilWriteMask": {
+        "val": 255.0,
+        "name": "<noninit>"
+       },
+       "stencilRef": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "fogStart": {
+        "val": 0.0,
+        "name": "unity_FogStart"
+       },
+       "fogEnd": {
+        "val": 0.0,
+        "name": "unity_FogEnd"
+       },
+       "fogDensity": {
+        "val": 0.0,
+        "name": "unity_FogDensity"
+       },
+       "fogColor": {
+        "x": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "y": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "z": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "w": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "name": "unity_FogColor"
+       },
+       "fogMode": -1,
+       "gpuProgramID": 43143,
+       "m_Tags": {
+        "tags": [
+         [
+          "CanUseSpriteAtlas",
+          "true"
+         ],
+         [
+          "IGNOREPROJECTOR",
+          "true"
+         ],
+         [
+          "PreviewType",
+          "Plane"
+         ],
+         [
+          "QUEUE",
+          "Transparent"
+         ],
+         [
+          "RenderType",
+          "Transparent"
+         ]
+        ]
+       },
+       "m_LOD": 0,
+       "lighting": false
+      },
+      "m_ProgramMask": 6,
+      "progVertex": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [
+        [],
+        [],
+        [],
+        [
+         {
+          "m_BlobIndex": 1,
+          "m_KeywordIndices": [],
+          "m_ShaderRequirements": 33,
+          "m_GpuProgramType": 4
+         },
+         {
+          "m_BlobIndex": 2,
+          "m_KeywordIndices": [
+           71
+          ],
+          "m_ShaderRequirements": 33,
+          "m_GpuProgramType": 4
+         }
+        ]
+       ],
+       "m_ParameterBlobIndices": [
+        [],
+        [],
+        [],
+        [
+         0,
+         0
+        ]
+       ],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [
+         {
+          "m_NameIndex": 0,
+          "m_Index": 0,
+          "m_SamplerIndex": 0,
+          "m_MultiSampled": false,
+          "m_Dim": 2
+         }
+        ],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [
+         {
+          "m_NameIndex": 1,
+          "m_MatrixParams": [],
+          "m_VectorParams": [
+           {
+            "m_NameIndex": 2,
+            "m_Index": 0,
+            "m_ArraySize": 0,
+            "m_Type": 0,
+            "m_Dim": 4
+           },
+           {
+            "m_NameIndex": 3,
+            "m_Index": 16,
+            "m_ArraySize": 0,
+            "m_Type": 0,
+            "m_Dim": 4
+           },
+           {
+            "m_NameIndex": 4,
+            "m_Index": 32,
+            "m_ArraySize": 0,
+            "m_Type": 0,
+            "m_Dim": 1
+           },
+           {
+            "m_NameIndex": 5,
+            "m_Index": 48,
+            "m_ArraySize": 0,
+            "m_Type": 0,
+            "m_Dim": 4
+           },
+           {
+            "m_NameIndex": 6,
+            "m_Index": 64,
+            "m_ArraySize": 0,
+            "m_Type": 0,
+            "m_Dim": 4
+           },
+           {
+            "m_NameIndex": 7,
+            "m_Index": 80,
+            "m_ArraySize": 0,
+            "m_Type": 0,
+            "m_Dim": 1
+           },
+           {
+            "m_NameIndex": 8,
+            "m_Index": 84,
+            "m_ArraySize": 0,
+            "m_Type": 0,
+            "m_Dim": 1
+           },
+           {
+            "m_NameIndex": 9,
+            "m_Index": 88,
+            "m_ArraySize": 0,
+            "m_Type": 0,
+            "m_Dim": 1
+           }
+          ],
+          "m_StructParams": [],
+          "m_Size": 92,
+          "m_IsPartialCB": true
+         }
+        ],
+        "m_ConstantBufferBindings": [
+         {
+          "m_NameIndex": 1,
+          "m_Index": 0,
+          "m_ArraySize": 1
+         }
+        ],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+       ]
+      },
+      "progFragment": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+       ]
+      },
+      "progGeometry": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progHull": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progDomain": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progRayTracing": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "m_HasInstancingVariant": true,
+      "m_HasProceduralInstancingVariant": false,
+      "m_UseName": "",
+      "m_Name": "",
+      "m_TextureName": "",
+      "m_Tags": {
+       "tags": []
+      }
+     }
+    ],
+    "m_Tags": {
+     "tags": [
+      [
+       "CanUseSpriteAtlas",
+       "true"
+      ],
+      [
+       "IGNOREPROJECTOR",
+       "true"
+      ],
+      [
+       "PreviewType",
+       "Plane"
+      ],
+      [
+       "QUEUE",
+       "Transparent"
+      ],
+      [
+       "RenderType",
+       "Transparent"
+      ]
+     ]
+    },
+    "m_LOD": 0
+   }
+  ],
+  "m_KeywordNames": [
+   "STEREO_INSTANCING_ON",
+   "UNITY_SINGLE_PASS_STEREO",
+   "STEREO_MULTIVIEW_ON",
+   "STEREO_CUBEMAP_RENDER_ON",
+   "ADDITIVECONFIG_ON",
+   "PREMULTIPLYALPHA_ON",
+   "PREMULTIPLYCOLOR_ON",
+   "SPLITRGBA_ON",
+   "SHAPEADD_ON",
+   "FOG_ON",
+   "SCREENDISTORTION_ON",
+   "DISTORTUSECOL_ON",
+   "DISTORTONLYBACK_ON",
+   "SHAPE1SCREENUV_ON",
+   "SHAPE2SCREENUV_ON",
+   "SHAPE3SCREENUV_ON",
+   "SHAPEDEBUG_ON",
+   "SHAPE1CONTRAST_ON",
+   "SHAPE1DISTORT_ON",
+   "SHAPE1ROTATE_ON",
+   "SHAPE1SHAPECOLOR_ON",
+   "SHAPE2_ON",
+   "SHAPE2CONTRAST_ON",
+   "SHAPE2DISTORT_ON",
+   "SHAPE2ROTATE_ON",
+   "SHAPE2SHAPECOLOR_ON",
+   "SHAPE3_ON",
+   "SHAPE3CONTRAST_ON",
+   "SHAPE3DISTORT_ON",
+   "SHAPE3ROTATE_ON",
+   "SHAPE3SHAPECOLOR_ON",
+   "GLOW_ON",
+   "GLOWTEX_ON",
+   "SOFTPART_ON",
+   "DEPTHGLOW_ON",
+   "MASK_ON",
+   "COLORRAMP_ON",
+   "COLORRAMPGRAD_ON",
+   "COLORGRADING_ON",
+   "HSV_ON",
+   "POSTERIZE_ON",
+   "PIXELATE_ON",
+   "DISTORT_ON",
+   "SHAKEUV_ON",
+   "WAVEUV_ON",
+   "ROUNDWAVEUV_ON",
+   "TWISTUV_ON",
+   "DOODLE_ON",
+   "OFFSETSTREAM_ON",
+   "TEXTURESCROLL_ON",
+   "VERTOFFSET_ON",
+   "RIM_ON",
+   "BACKFACETINT_ON",
+   "POLARUV_ON",
+   "POLARUVDISTORT_ON",
+   "SHAPE1MASK_ON",
+   "TRAILWIDTH_ON",
+   "LIGHTANDSHADOW_ON",
+   "SHAPETEXOFFSET_ON",
+   "SHAPEWEIGHTS_ON",
+   "ALPHACUTOFF_ON",
+   "ALPHASMOOTHSTEP_ON",
+   "FADE_ON",
+   "FADEBURN_ON",
+   "ALPHAFADE_ON",
+   "ALPHAFADEUSESHAPE1_ON",
+   "ALPHAFADEUSEREDCHANNEL_ON",
+   "ALPHAFADETRANSPARENCYTOO_ON",
+   "ALPHAFADEINPUTSTREAM_ON",
+   "CAMDISTFADE_ON",
+   "INSTANCING_ON",
+   "FOG_LINEAR",
+   "FOG_EXP",
+   "FOG_EXP2"
+  ],
+  "m_KeywordFlags": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "m_Name": "AllIn1Vfx/AllIn1VfxGrabPass",
+  "m_CustomEditorName": "AllIn1VfxCustomMaterialEditor",
+  "m_FallbackName": "Hidden/InternalErrorShader",
+  "m_Dependencies": [],
+  "m_CustomEditorForRenderPipelines": [],
+  "m_DisableNoSubshadersMessage": false
+ },
+ "platforms": [
+  9
+ ],
+ "offsets": [
+  [
+   0
+  ]
+ ],
+ "compressedLengths": [
+  [
+   1200
+  ]
+ ],
+ "decompressedLengths": [
+  [
+   6620
+  ]
+ ],
+ "compressedBlob": [
+  162,
+  3,
+  0,
+  0,
+  0,
+  40,
+  0,
+  0,
+  0,
+  52,
+  0,
+  1,
+  0,
+  98,
+  92,
+  0,
+  0,
+  0,
+  184,
+  12,
+  12,
+  0,
+  83,
+  20,
+  13,
+  0,
+  0,
+  200,
+  12,
+  0,
+  110,
+  186,
+  117,
+  10,
+  12,
+  2,
+  0,
+  1,
+  0,
+  219,
+  8,
+  0,
+  0,
+  0,
+  36,
+  71,
+  108,
+  111,
+  98,
+  97,
+  108,
+  115,
+  92,
+  28,
+  0,
+  0,
+  52,
+  0,
+  47,
+  4,
+  0,
+  1,
+  0,
+  3,
+  255,
+  63,
+  143,
+  12,
+  0,
+  0,
+  35,
+  105,
+  102,
+  100,
+  101,
+  102,
+  32,
+  86,
+  69,
+  82,
+  84,
+  69,
+  88,
+  10,
+  35,
+  118,
+  101,
+  114,
+  115,
+  105,
+  111,
+  110,
+  32,
+  51,
+  48,
+  48,
+  32,
+  101,
+  115,
+  10,
+  10,
+  35,
+  100,
+  101,
+  102,
+  105,
+  110,
+  101,
+  32,
+  72,
+  76,
+  83,
+  76,
+  67,
+  67,
+  95,
+  69,
+  78,
+  65,
+  66,
+  76,
+  69,
+  95,
+  85,
+  78,
+  73,
+  70,
+  79,
+  82,
+  77,
+  95,
+  66,
+  85,
+  70,
+  70,
+  69,
+  82,
+  83,
+  32,
+  49,
+  10,
+  35,
+  105,
+  102,
+  36,
+  0,
+  11,
+  5,
+  74,
+  0,
+  84,
+  85,
+  78,
+  73,
+  84,
+  89,
+  30,
+  0,
+  111,
+  10,
+  35,
+  101,
+  108,
+  115,
+  101,
+  28,
+  0,
+  3,
+  251,
+  0,
+  32,
+  117,
+  110,
+  105,
+  102,
+  111,
+  114,
+  109,
+  10,
+  35,
+  101,
+  110,
+  100,
+  105,
+  102,
+  37,
+  0,
+  133,
+  83,
+  85,
+  80,
+  80,
+  79,
+  82,
+  84,
+  83,
+  104,
+  0,
+  131,
+  76,
+  79,
+  67,
+  65,
+  84,
+  73,
+  79,
+  78,
+  141,
+  0,
+  15,
+  38,
+  0,
+  12,
+  11,
+  78,
+  0,
+  4,
+  23,
+  0,
+  240,
+  1,
+  40,
+  120,
+  41,
+  32,
+  108,
+  97,
+  121,
+  111,
+  117,
+  116,
+  40,
+  108,
+  111,
+  99,
+  97,
+  116,
+  11,
+  1,
+  75,
+  61,
+  32,
+  120,
+  41,
+  47,
+  0,
+  119,
+  66,
+  73,
+  78,
+  68,
+  73,
+  78,
+  71,
+  46,
+  0,
+  112,
+  98,
+  105,
+  110,
+  100,
+  105,
+  110,
+  103,
+  45,
+  0,
+  158,
+  44,
+  32,
+  115,
+  116,
+  100,
+  49,
+  52,
+  48,
+  41,
+  221,
+  0,
+  10,
+  106,
+  0,
+  15,
+  85,
+  0,
+  14,
+  6,
+  72,
+  0,
+  1,
+  1,
+  1,
+  3,
+  16,
+  1,
+  255,
+  28,
+  32,
+  9,
+  118,
+  101,
+  99,
+  52,
+  32,
+  104,
+  108,
+  115,
+  108,
+  99,
+  99,
+  95,
+  109,
+  116,
+  120,
+  52,
+  120,
+  52,
+  117,
+  110,
+  105,
+  116,
+  121,
+  95,
+  79,
+  98,
+  106,
+  101,
+  99,
+  116,
+  84,
+  111,
+  87,
+  111,
+  114,
+  108,
+  100,
+  91,
+  52,
+  93,
+  59,
+  51,
+  0,
+  15,
+  129,
+  77,
+  97,
+  116,
+  114,
+  105,
+  120,
+  86,
+  80,
+  46,
+  0,
+  145,
+  105,
+  110,
+  32,
+  104,
+  105,
+  103,
+  104,
+  112,
+  32,
+  46,
+  0,
+  112,
+  105,
+  110,
+  95,
+  80,
+  79,
+  83,
+  73,
+  173,
+  0,
+  31,
+  48,
+  28,
+  0,
+  0,
+  130,
+  84,
+  69,
+  88,
+  67,
+  79,
+  79,
+  82,
+  68,
+  28,
+  0,
+  102,
+  109,
+  101,
+  100,
+  105,
+  117,
+  109,
+  30,
+  0,
+  184,
+  67,
+  79,
+  76,
+  79,
+  82,
+  48,
+  59,
+  10,
+  111,
+  117,
+  116,
+  56,
+  0,
+  40,
+  118,
+  115,
+  56,
+  0,
+  0,
+  29,
+  0,
+  9,
+  57,
+  0,
+  37,
+  118,
+  115,
+  57,
+  0,
+  1,
+  16,
+  0,
+  106,
+  117,
+  95,
+  120,
+  108,
+  97,
+  116,
+  14,
+  0,
+  249,
+  5,
+  49,
+  59,
+  10,
+  118,
+  111,
+  105,
+  100,
+  32,
+  109,
+  97,
+  105,
+  110,
+  40,
+  41,
+  10,
+  123,
+  10,
+  32,
+  32,
+  32,
+  88,
+  0,
+  43,
+  32,
+  61,
+  159,
+  0,
+  0,
+  33,
+  0,
+  3,
+  74,
+  0,
+  41,
+  32,
+  61,
+  215,
+  0,
+  127,
+  46,
+  121,
+  121,
+  121,
+  121,
+  32,
+  42,
+  76,
+  1,
+  15,
+  44,
+  49,
+  93,
+  71,
+  0,
+  15,
+  51,
+  0,
+  14,
+  74,
+  48,
+  93,
+  32,
+  42,
+  109,
+  0,
+  102,
+  120,
+  120,
+  120,
+  120,
+  32,
+  43,
+  213,
+  0,
+  15,
+  81,
+  0,
+  28,
+  29,
+  50,
+  81,
+  0,
+  79,
+  122,
+  122,
+  122,
+  122,
+  81,
+  0,
+  7,
+  4,
+  10,
+  0,
+  31,
+  43,
+  91,
+  0,
+  15,
+  25,
+  51,
+  223,
+  0,
+  22,
+  49,
+  61,
+  0,
+  14,
+  33,
+  1,
+  14,
+  58,
+  2,
+  29,
+  49,
+  61,
+  0,
+  15,
+  46,
+  0,
+  9,
+  1,
+  23,
+  1,
+  4,
+  94,
+  0,
+  9,
+  18,
+  1,
+  31,
+  49,
+  71,
+  0,
+  25,
+  24,
+  50,
+  71,
+  0,
+  9,
+  8,
+  1,
+  3,
+  71,
+  0,
+  115,
+  103,
+  108,
+  95,
+  80,
+  111,
+  115,
+  105,
+  194,
+  3,
+  15,
+  75,
+  0,
+  9,
+  24,
+  51,
+  75,
+  0,
+  76,
+  119,
+  119,
+  119,
+  119,
+  75,
+  0,
+  5,
+  150,
+  2,
+  40,
+  32,
+  61,
+  219,
+  2,
+  0,
+  27,
+  0,
+  165,
+  114,
+  101,
+  116,
+  117,
+  114,
+  110,
+  59,
+  10,
+  125,
+  10,
+  166,
+  4,
+  2,
+  80,
+  5,
+  142,
+  70,
+  82,
+  65,
+  71,
+  77,
+  69,
+  78,
+  84,
+  82,
+  5,
+  81,
+  112,
+  114,
+  101,
+  99,
+  105,
+  18,
+  0,
+  2,
+  80,
+  3,
+  109,
+  102,
+  108,
+  111,
+  97,
+  116,
+  59,
+  23,
+  0,
+  79,
+  105,
+  110,
+  116,
+  59,
+  126,
+  5,
+  255,
+  137,
+  87,
+  95,
+  84,
+  105,
+  109,
+  101,
+  96,
+  5,
+  9,
+  199,
+  4,
+  111,
+  95,
+  67,
+  111,
+  108,
+  111,
+  114,
+  30,
+  0,
+  0,
+  1,
+  236,
+  1,
+  127,
+  32,
+  95,
+  65,
+  108,
+  112,
+  104,
+  97,
+  61,
+  0,
+  6,
+  175,
+  77,
+  97,
+  105,
+  110,
+  84,
+  101,
+  120,
+  95,
+  83,
+  84,
+  35,
+  0,
+  6,
+  95,
+  83,
+  104,
+  97,
+  112,
+  101,
+  101,
+  0,
+  12,
+  1,
+  36,
+  0,
+  111,
+  88,
+  83,
+  112,
+  101,
+  101,
+  100,
+  37,
+  0,
+  12,
+  31,
+  89,
+  37,
+  0,
+  12,
+  113,
+  84,
+  105,
+  109,
+  105,
+  110,
+  103,
+  83,
+  36,
+  0,
+  11,
+  71,
+  1,
+  36,
+  48,
+  41,
+  40,
+  2,
+  5,
+  201,
+  5,
+  149,
+  115,
+  97,
+  109,
+  112,
+  108,
+  101,
+  114,
+  50,
+  68,
+  202,
+  0,
+  7,
+  61,
+  6,
+  14,
+  6,
+  6,
+  9,
+  62,
+  6,
+  13,
+  6,
+  6,
+  14,
+  14,
+  2,
+  61,
+  48,
+  41,
+  32,
+  55,
+  6,
+  131,
+  83,
+  86,
+  95,
+  84,
+  97,
+  114,
+  103,
+  101,
+  42,
+  6,
+  22,
+  50,
+  18,
+  5,
+  9,
+  39,
+  0,
+  3,
+  213,
+  3,
+  42,
+  54,
+  95,
+  39,
+  0,
+  25,
+  49,
+  39,
+  0,
+  22,
+  51,
+  39,
+  0,
+  25,
+  50,
+  39,
+  0,
+  71,
+  54,
+  59,
+  10,
+  98,
+  15,
+  0,
+  47,
+  98,
+  54,
+  136,
+  6,
+  1,
+  5,
+  217,
+  4,
+  41,
+  32,
+  61,
+  230,
+  0,
+  16,
+  46,
+  160,
+  4,
+  9,
+  73,
+  1,
+  12,
+  46,
+  0,
+  6,
+  12,
+  0,
+  2,
+  41,
+  0,
+  59,
+  101,
+  46,
+  121,
+  37,
+  0,
+  24,
+  121,
+  38,
+  0,
+  48,
+  120,
+  32,
+  42,
+  174,
+  0,
+  40,
+  50,
+  40,
+  232,
+  1,
+  25,
+  44,
+  209,
+  1,
+  24,
+  41,
+  64,
+  0,
+  34,
+  98,
+  54,
+  65,
+  0,
+  246,
+  2,
+  103,
+  114,
+  101,
+  97,
+  116,
+  101,
+  114,
+  84,
+  104,
+  97,
+  110,
+  69,
+  113,
+  117,
+  97,
+  108,
+  40,
+  95,
+  0,
+  104,
+  120,
+  121,
+  44,
+  32,
+  40,
+  45,
+  16,
+  0,
+  73,
+  41,
+  41,
+  46,
+  120,
+  134,
+  0,
+  17,
+  54,
+  171,
+  0,
+  22,
+  40,
+  83,
+  0,
+  50,
+  41,
+  32,
+  63,
+  38,
+  2,
+  115,
+  40,
+  49,
+  46,
+  48,
+  41,
+  32,
+  58,
+  13,
+  0,
+  16,
+  45,
+  14,
+  0,
+  10,
+  57,
+  0,
+  25,
+  121,
+  57,
+  0,
+  31,
+  121,
+  57,
+  0,
+  21,
+  9,
+  248,
+  0,
+  1,
+  196,
+  0,
+  7,
+  62,
+  6,
+  15,
+  34,
+  1,
+  1,
+  87,
+  102,
+  114,
+  97,
+  99,
+  116,
+  214,
+  0,
+  9,
+  78,
+  0,
+  18,
+  49,
+  36,
+  0,
+  9,
+  154,
+  1,
+  1,
+  83,
+  0,
+  7,
+  117,
+  3,
+  0,
+  17,
+  0,
+  25,
+  43,
+  17,
+  0,
+  47,
+  122,
+  119,
+  146,
+  0,
+  23,
+  6,
+  60,
+  6,
+  11,
+  159,
+  0,
+  0,
+  119,
+  2,
+  180,
+  32,
+  61,
+  32,
+  116,
+  101,
+  120,
+  116,
+  117,
+  114,
+  101,
+  40,
+  96,
+  0,
+  47,
+  44,
+  32,
+  171,
+  0,
+  5,
+  2,
+  48,
+  0,
+  7,
+  13,
+  0,
+  26,
+  42,
+  248,
+  3,
+  9,
+  43,
+  0,
+  118,
+  50,
+  46,
+  120,
+  121,
+  122,
+  32,
+  61,
+  59,
+  3,
+  1,
+  16,
+  0,
+  19,
+  42,
+  138,
+  4,
+  0,
+  13,
+  0,
+  2,
+  49,
+  0,
+  6,
+  42,
+  3,
+  3,
+  49,
+  0,
+  6,
+  96,
+  0,
+  3,
+  50,
+  0,
+  10,
+  83,
+  0,
+  14,
+  103,
+  0,
+  9,
+  101,
+  0,
+  53,
+  119,
+  32,
+  42,
+  206,
+  4,
+  11,
+  95,
+  0,
+  26,
+  119,
+  93,
+  0,
+  27,
+  119,
+  91,
+  0,
+  15,
+  63,
+  7,
+  5,
+  47,
+  0,
+  25,
+  184,
+  12,
+  12,
+  255,
+  3,
+  1,
+  0,
+  0,
+  0,
+  10,
+  0,
+  0,
+  0,
+  70,
+  79,
+  71,
+  95,
+  76,
+  73,
+  78,
+  69,
+  65,
+  82,
+  200,
+  12,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  146,
+  80,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "stageCounts": [
+  1
+ ],
+ "m_Dependencies": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 17
+  }
+ ],
+ "m_NonModifiableTextures": [],
+ "m_ShaderIsBaked": true,
+ "m_AssetGUID": {
+  "data[0]": 3004662221,
+  "data[1]": 1119372205,
+  "data[2]": 29725344,
+  "data[3]": 2235735679
+ },
+ "m_AssetLocalIdentifierInFile": 4800000
+}

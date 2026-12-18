@@ -1,0 +1,304 @@
+{
+ "m_Name": "GeneratorEnemyShield",
+ "m_Shader": {
+  "m_FileID": 1,
+  "m_PathID": 18
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [
+  "_ALPHAPREMULTIPLY_VERTEX_ONLY",
+  "_FULLRANGE_HARD_RAMP",
+  "_USE8NEIGHBOURHOOD_ON"
+ ],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [
+  [
+   "AlphaDepth",
+   "true"
+  ],
+  [
+   "IGNOREPROJECTOR",
+   "true"
+  ]
+ ],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_MaskTex",
+    {
+     "m_Texture": {
+      "m_FileID": 1,
+      "m_PathID": 9
+     },
+     "m_Scale": {
+      "x": 5.0,
+      "y": 5.0
+     },
+     "m_Offset": {
+      "x": 0.4000000059604645,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "PixelSnap",
+    0.0
+   ],
+   [
+    "_Bias",
+    0.0
+   ],
+   [
+    "_BlendAmount",
+    0.0
+   ],
+   [
+    "_BlendDst",
+    7.0
+   ],
+   [
+    "_BlendSrc",
+    5.0
+   ],
+   [
+    "_Brightness",
+    1.0
+   ],
+   [
+    "_BumpScale",
+    1.0
+   ],
+   [
+    "_ColorMask",
+    15.0
+   ],
+   [
+    "_Cull",
+    0.0
+   ],
+   [
+    "_CustomRenderQueue",
+    0.0
+   ],
+   [
+    "_Cutoff",
+    0.0
+   ],
+   [
+    "_DetailNormalMapScale",
+    1.0
+   ],
+   [
+    "_DstBlend",
+    10.0
+   ],
+   [
+    "_EffectContribution",
+    1.0
+   ],
+   [
+    "_EffectVisibility",
+    1.0
+   ],
+   [
+    "_FinalColorContribution",
+    0.6499999761581421
+   ],
+   [
+    "_GlossMapScale",
+    1.0
+   ],
+   [
+    "_Glossiness",
+    0.5
+   ],
+   [
+    "_GlossyReflections",
+    1.0
+   ],
+   [
+    "_Hue",
+    0.0
+   ],
+   [
+    "_MaskMultiplier",
+    1.0
+   ],
+   [
+    "_Metallic",
+    0.15800000727176666
+   ],
+   [
+    "_Mode",
+    0.0
+   ],
+   [
+    "_OcclusionStrength",
+    1.0
+   ],
+   [
+    "_OutlineMipLevel",
+    0.0
+   ],
+   [
+    "_OutlineReferenceTexWidth",
+    1024.0
+   ],
+   [
+    "_OutlineSmoothness",
+    1.0
+   ],
+   [
+    "_OutlineWidth",
+    0.0
+   ],
+   [
+    "_Parallax",
+    0.019999999552965164
+   ],
+   [
+    "_Power",
+    0.0
+   ],
+   [
+    "_RenderQueue",
+    0.0
+   ],
+   [
+    "_Saturation",
+    1.0
+   ],
+   [
+    "_Scale",
+    0.699999988079071
+   ],
+   [
+    "_ShadowAlphaCutoff",
+    0.10000000149011612
+   ],
+   [
+    "_SmoothnessTextureChannel",
+    0.0
+   ],
+   [
+    "_SpecularHighlights",
+    1.0
+   ],
+   [
+    "_Speed",
+    1.0
+   ],
+   [
+    "_SpeedX",
+    0.0
+   ],
+   [
+    "_SpeedY",
+    0.20000000298023224
+   ],
+   [
+    "_SrcBlend",
+    1.0
+   ],
+   [
+    "_Stencil",
+    0.0
+   ],
+   [
+    "_StencilComp",
+    8.0
+   ],
+   [
+    "_StencilOp",
+    0.0
+   ],
+   [
+    "_StencilReadMask",
+    255.0
+   ],
+   [
+    "_StencilRef",
+    1.0
+   ],
+   [
+    "_StencilWriteMask",
+    255.0
+   ],
+   [
+    "_ThresholdEnd",
+    0.25
+   ],
+   [
+    "_UVSec",
+    0.0
+   ],
+   [
+    "_Use8Neighbourhood",
+    1.0
+   ],
+   [
+    "_UseUIAlphaClip",
+    0.0
+   ],
+   [
+    "_ZWrite",
+    0.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_Color",
+    {
+     "r": 0.2235294133424759,
+     "g": 0.8078431487083435,
+     "b": 0.8823529481887817,
+     "a": 0.7843137383460999
+    }
+   ],
+   [
+    "_EmissionColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_OutlineColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_OverlayColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Specular",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

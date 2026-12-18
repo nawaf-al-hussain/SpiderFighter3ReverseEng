@@ -1,0 +1,518 @@
+{
+ "m_Name": "AtlasGameSh",
+ "m_Shader": {
+  "m_FileID": 3,
+  "m_PathID": -5268921341293677086
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [
+  "TCP2_REFLECTIONS_FRESNEL",
+  "TCP2_RIM_LIGHTING_LIGHTMASK",
+  "TCP2_UV_NORMALS_FULL",
+  "_RECEIVE_SHADOWS_OFF"
+ ],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_AOMap",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_BumpMap",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_DecalsTex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 3,
+      "m_PathID": -8710648935403219403
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_MatCap",
+    {
+     "m_Texture": {
+      "m_FileID": 3,
+      "m_PathID": -4198553813971952339
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_BumpScale",
+    1.0
+   ],
+   [
+    "_Cull",
+    2.0
+   ],
+   [
+    "_Cutoff",
+    0.5
+   ],
+   [
+    "_DetailNormalMapScale",
+    1.0
+   ],
+   [
+    "_DirectIntensityOutline",
+    1.0
+   ],
+   [
+    "_DstBlend",
+    0.0
+   ],
+   [
+    "_DstBlendOutline",
+    10.0
+   ],
+   [
+    "_EmissionChannel",
+    4.0
+   ],
+   [
+    "_FresnelMax",
+    1.5
+   ],
+   [
+    "_FresnelMin",
+    0.0
+   ],
+   [
+    "_GlossMapScale",
+    1.0
+   ],
+   [
+    "_Glossiness",
+    0.0
+   ],
+   [
+    "_GlossyReflections",
+    1.0
+   ],
+   [
+    "_IndirectIntensity",
+    1.0
+   ],
+   [
+    "_IndirectIntensityOutline",
+    0.0
+   ],
+   [
+    "_MatCapMaskChannel",
+    0.0
+   ],
+   [
+    "_MatCapType",
+    0.0
+   ],
+   [
+    "_Metallic",
+    0.0
+   ],
+   [
+    "_Mode",
+    0.0
+   ],
+   [
+    "_NormalsSource",
+    0.0
+   ],
+   [
+    "_NormalsUVType",
+    0.0
+   ],
+   [
+    "_OcclusionChannel",
+    0.0
+   ],
+   [
+    "_OcclusionStrength",
+    1.0
+   ],
+   [
+    "_Offset1",
+    0.0
+   ],
+   [
+    "_Offset2",
+    0.0
+   ],
+   [
+    "_Outline",
+    0.0
+   ],
+   [
+    "_OutlineLightingType",
+    0.0
+   ],
+   [
+    "_OutlineLightingTypeURP",
+    0.0
+   ],
+   [
+    "_OutlineMaxWidth",
+    1.0
+   ],
+   [
+    "_OutlineMinWidth",
+    1.0
+   ],
+   [
+    "_OutlinePixelSizeType",
+    0.0
+   ],
+   [
+    "_OutlineTextureLOD",
+    5.0
+   ],
+   [
+    "_OutlineTextureType",
+    0.0
+   ],
+   [
+    "_OutlineWidth",
+    0.0
+   ],
+   [
+    "_Parallax",
+    0.019999999552965164
+   ],
+   [
+    "_RampBands",
+    4.0
+   ],
+   [
+    "_RampBandsSmoothing",
+    0.10000000149011612
+   ],
+   [
+    "_RampOffset",
+    0.0
+   ],
+   [
+    "_RampScale",
+    1.0
+   ],
+   [
+    "_RampSmoothing",
+    0.10000000149011612
+   ],
+   [
+    "_RampThreshold",
+    0.75
+   ],
+   [
+    "_RampType",
+    0.0
+   ],
+   [
+    "_ReceiveShadowsOff",
+    0.0
+   ],
+   [
+    "_ReflectionMapType",
+    0.0
+   ],
+   [
+    "_ReflectionSmoothness",
+    0.5
+   ],
+   [
+    "_RenderingMode",
+    0.0
+   ],
+   [
+    "_RimMax",
+    1.0
+   ],
+   [
+    "_RimMin",
+    0.5
+   ],
+   [
+    "_ShadowColorLightAtten",
+    0.0
+   ],
+   [
+    "_SingleIndirectColor",
+    0.0
+   ],
+   [
+    "_SmoothnessTextureChannel",
+    0.0
+   ],
+   [
+    "_SpecularHighlights",
+    1.0
+   ],
+   [
+    "_SpecularMapType",
+    0.0
+   ],
+   [
+    "_SpecularRoughness",
+    0.5
+   ],
+   [
+    "_SpecularToonSize",
+    0.25
+   ],
+   [
+    "_SpecularToonSmoothness",
+    0.05000000074505806
+   ],
+   [
+    "_SpecularType",
+    0.0
+   ],
+   [
+    "_SrcBlend",
+    1.0
+   ],
+   [
+    "_SrcBlendOutline",
+    5.0
+   ],
+   [
+    "_UVSec",
+    0.0
+   ],
+   [
+    "_UseAlphaTest",
+    0.0
+   ],
+   [
+    "_UseEmission",
+    0.0
+   ],
+   [
+    "_UseFresnelReflections",
+    1.0
+   ],
+   [
+    "_UseMatCap",
+    0.0
+   ],
+   [
+    "_UseMatCapMask",
+    0.0
+   ],
+   [
+    "_UseMobileMode",
+    0.0
+   ],
+   [
+    "_UseNormalMap",
+    0.0
+   ],
+   [
+    "_UseOcclusion",
+    0.0
+   ],
+   [
+    "_UseOutline",
+    1.0
+   ],
+   [
+    "_UseReflections",
+    0.0
+   ],
+   [
+    "_UseRim",
+    0.0
+   ],
+   [
+    "_UseRimLightMask",
+    1.0
+   ],
+   [
+    "_UseShadowTexture",
+    0.0
+   ],
+   [
+    "_UseSpecular",
+    0.0
+   ],
+   [
+    "_ZSmooth",
+    -0.5
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_BaseColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_EmissionColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_HColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_MainColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_MatCapColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_OutlineColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_ReflectionColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_RimColor",
+    {
+     "r": 0.800000011920929,
+     "g": 0.800000011920929,
+     "b": 0.800000011920929,
+     "a": 0.5
+    }
+   ],
+   [
+    "_SColor",
+    {
+     "r": 0.20000000298023224,
+     "g": 0.20000000298023224,
+     "b": 0.20000000298023224,
+     "a": 1.0
+    }
+   ],
+   [
+    "_SpecularColor",
+    {
+     "r": 0.75,
+     "g": 0.75,
+     "b": 0.75,
+     "a": 1.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

@@ -1,0 +1,176 @@
+{
+ "m_Name": "Tornado_Bottom_legs_Air",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 1672984217830658252
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": 3001,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": 1654044222454286357
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_Tex2",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": -3510689883943133712
+     },
+     "m_Scale": {
+      "x": 5.0,
+      "y": 0.25
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_AlphaMultiplier",
+    1.0
+   ],
+   [
+    "_AlphaToMask",
+    0.0
+   ],
+   [
+    "_BlendDst",
+    10.0
+   ],
+   [
+    "_BlendSrc",
+    5.0
+   ],
+   [
+    "_Cull",
+    2.0
+   ],
+   [
+    "_DissolveProgress",
+    0.0
+   ],
+   [
+    "_FresnelMaskPower",
+    1.0
+   ],
+   [
+    "_UseUVMask",
+    0.0
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_AlphaSmoothstepsLeftRight",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_AlphaSmoothstepsUpperLower",
+    {
+     "r": 0.0,
+     "g": 0.15000000596046448,
+     "b": 0.0,
+     "a": 0.07000000029802322
+    }
+   ],
+   [
+    "_Color2",
+    {
+     "r": 0.929411768913269,
+     "g": 0.9960784316062927,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color3",
+    {
+     "r": 0.8352941274642944,
+     "g": 0.9921568632125854,
+     "b": 0.9882352948188782,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FresnelColor",
+    {
+     "r": 0.7568627595901489,
+     "g": 0.8313725590705872,
+     "b": 0.9607843160629272,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FresnelFogSmoothsteps",
+    {
+     "r": 0.0,
+     "g": 1.0,
+     "b": 0.5,
+     "a": 1.0
+    }
+   ],
+   [
+    "_MainColor",
+    {
+     "r": 1.0,
+     "g": 0.9882352948188782,
+     "b": 0.9764705896377563,
+     "a": 1.0
+    }
+   ],
+   [
+    "_TexRot",
+    {
+     "r": 90.0,
+     "g": 90.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_TexSpeed",
+    {
+     "r": 0.5,
+     "g": -0.20000000298023224,
+     "b": -0.20000000298023224,
+     "a": 0.25
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

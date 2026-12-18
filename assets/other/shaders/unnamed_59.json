@@ -1,0 +1,3519 @@
+{
+ "m_Name": "",
+ "m_ParsedForm": {
+  "m_PropInfo": {
+   "m_Props": []
+  },
+  "m_SubShaders": [
+   {
+    "m_Passes": [
+     {
+      "m_NameIndices": [
+       [
+        "$Globals",
+        1
+       ],
+       [
+        "_BlitMipLevel",
+        2
+       ],
+       [
+        "_BlitTexture",
+        0
+       ]
+      ],
+      "m_Type": 0,
+      "m_State": {
+       "m_Name": "ColorOnly",
+       "rtBlend0": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend1": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend2": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend3": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend4": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend5": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend6": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend7": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtSeparateBlend": false,
+       "zClip": {
+        "val": 1.0,
+        "name": "<noninit>"
+       },
+       "zTest": {
+        "val": 8.0,
+        "name": "<noninit>"
+       },
+       "zWrite": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "culling": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "conservative": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "offsetFactor": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "offsetUnits": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "alphaToMask": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "stencilOp": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilOpFront": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilOpBack": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilReadMask": {
+        "val": 255.0,
+        "name": "<noninit>"
+       },
+       "stencilWriteMask": {
+        "val": 255.0,
+        "name": "<noninit>"
+       },
+       "stencilRef": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "fogStart": {
+        "val": 0.0,
+        "name": "unity_FogStart"
+       },
+       "fogEnd": {
+        "val": 0.0,
+        "name": "unity_FogEnd"
+       },
+       "fogDensity": {
+        "val": 0.0,
+        "name": "unity_FogDensity"
+       },
+       "fogColor": {
+        "x": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "y": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "z": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "w": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "name": "unity_FogColor"
+       },
+       "fogMode": -1,
+       "gpuProgramID": 1779,
+       "m_Tags": {
+        "tags": [
+         [
+          "RenderPipeline",
+          "UniversalPipeline"
+         ]
+        ]
+       },
+       "m_LOD": 0,
+       "lighting": false
+      },
+      "m_ProgramMask": 6,
+      "progVertex": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [
+        [],
+        [],
+        [],
+        [
+         {
+          "m_BlobIndex": 1,
+          "m_KeywordIndices": [],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         },
+         {
+          "m_BlobIndex": 2,
+          "m_KeywordIndices": [
+           4
+          ],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         },
+         {
+          "m_BlobIndex": 3,
+          "m_KeywordIndices": [
+           5
+          ],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         },
+         {
+          "m_BlobIndex": 4,
+          "m_KeywordIndices": [
+           6
+          ],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         }
+        ]
+       ],
+       "m_ParameterBlobIndices": [
+        [],
+        [],
+        [],
+        [
+         0,
+         0,
+         0,
+         0
+        ]
+       ],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [
+         {
+          "m_NameIndex": 0,
+          "m_Index": 0,
+          "m_SamplerIndex": 0,
+          "m_MultiSampled": false,
+          "m_Dim": 2
+         }
+        ],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [
+         {
+          "m_NameIndex": 1,
+          "m_MatrixParams": [],
+          "m_VectorParams": [
+           {
+            "m_NameIndex": 2,
+            "m_Index": 0,
+            "m_ArraySize": 0,
+            "m_Type": 0,
+            "m_Dim": 1
+           }
+          ],
+          "m_StructParams": [],
+          "m_Size": 4,
+          "m_IsPartialCB": true
+         }
+        ],
+        "m_ConstantBufferBindings": [
+         {
+          "m_NameIndex": 1,
+          "m_Index": 0,
+          "m_ArraySize": 1
+         }
+        ],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "progFragment": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "progGeometry": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progHull": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progDomain": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progRayTracing": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "m_HasInstancingVariant": false,
+      "m_HasProceduralInstancingVariant": false,
+      "m_UseName": "",
+      "m_Name": "",
+      "m_TextureName": "",
+      "m_Tags": {
+       "tags": []
+      }
+     },
+     {
+      "m_NameIndices": [
+       [
+        "$Globals",
+        2
+       ],
+       [
+        "_BlitMipLevel",
+        3
+       ],
+       [
+        "_BlitTexture",
+        0
+       ],
+       [
+        "_InputDepthTexture",
+        1
+       ]
+      ],
+      "m_Type": 0,
+      "m_State": {
+       "m_Name": "ColorAndDepth",
+       "rtBlend0": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend1": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend2": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend3": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend4": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend5": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend6": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend7": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtSeparateBlend": false,
+       "zClip": {
+        "val": 1.0,
+        "name": "<noninit>"
+       },
+       "zTest": {
+        "val": 8.0,
+        "name": "<noninit>"
+       },
+       "zWrite": {
+        "val": 1.0,
+        "name": "<noninit>"
+       },
+       "culling": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "conservative": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "offsetFactor": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "offsetUnits": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "alphaToMask": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "stencilOp": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilOpFront": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilOpBack": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilReadMask": {
+        "val": 255.0,
+        "name": "<noninit>"
+       },
+       "stencilWriteMask": {
+        "val": 255.0,
+        "name": "<noninit>"
+       },
+       "stencilRef": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "fogStart": {
+        "val": 0.0,
+        "name": "unity_FogStart"
+       },
+       "fogEnd": {
+        "val": 0.0,
+        "name": "unity_FogEnd"
+       },
+       "fogDensity": {
+        "val": 0.0,
+        "name": "unity_FogDensity"
+       },
+       "fogColor": {
+        "x": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "y": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "z": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "w": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "name": "unity_FogColor"
+       },
+       "fogMode": -1,
+       "gpuProgramID": 127415,
+       "m_Tags": {
+        "tags": [
+         [
+          "RenderPipeline",
+          "UniversalPipeline"
+         ]
+        ]
+       },
+       "m_LOD": 0,
+       "lighting": false
+      },
+      "m_ProgramMask": 6,
+      "progVertex": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [
+        [],
+        [],
+        [],
+        [
+         {
+          "m_BlobIndex": 5,
+          "m_KeywordIndices": [],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         },
+         {
+          "m_BlobIndex": 6,
+          "m_KeywordIndices": [
+           4
+          ],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         },
+         {
+          "m_BlobIndex": 7,
+          "m_KeywordIndices": [
+           5
+          ],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         },
+         {
+          "m_BlobIndex": 8,
+          "m_KeywordIndices": [
+           6
+          ],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         }
+        ]
+       ],
+       "m_ParameterBlobIndices": [
+        [],
+        [],
+        [],
+        [
+         0,
+         0,
+         0,
+         0
+        ]
+       ],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [
+         {
+          "m_NameIndex": 0,
+          "m_Index": 0,
+          "m_SamplerIndex": 0,
+          "m_MultiSampled": false,
+          "m_Dim": 2
+         },
+         {
+          "m_NameIndex": 1,
+          "m_Index": 1,
+          "m_SamplerIndex": 1,
+          "m_MultiSampled": false,
+          "m_Dim": 2
+         }
+        ],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [
+         {
+          "m_NameIndex": 2,
+          "m_MatrixParams": [],
+          "m_VectorParams": [
+           {
+            "m_NameIndex": 3,
+            "m_Index": 0,
+            "m_ArraySize": 0,
+            "m_Type": 0,
+            "m_Dim": 1
+           }
+          ],
+          "m_StructParams": [],
+          "m_Size": 4,
+          "m_IsPartialCB": true
+         }
+        ],
+        "m_ConstantBufferBindings": [
+         {
+          "m_NameIndex": 2,
+          "m_Index": 0,
+          "m_ArraySize": 1
+         }
+        ],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "progFragment": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "progGeometry": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progHull": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progDomain": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progRayTracing": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "m_HasInstancingVariant": false,
+      "m_HasProceduralInstancingVariant": false,
+      "m_UseName": "",
+      "m_Name": "",
+      "m_TextureName": "",
+      "m_Tags": {
+       "tags": []
+      }
+     },
+     {
+      "m_NameIndices": [
+       [
+        "$Globals",
+        0
+       ]
+      ],
+      "m_Type": 0,
+      "m_State": {
+       "m_Name": "DepthOnly",
+       "rtBlend0": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 0.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend1": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend2": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend3": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend4": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend5": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend6": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtBlend7": {
+        "srcBlend": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlend": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "srcBlendAlpha": {
+         "val": 1.0,
+         "name": "<noninit>"
+        },
+        "destBlendAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOp": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "blendOpAlpha": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "colMask": {
+         "val": 15.0,
+         "name": "<noninit>"
+        }
+       },
+       "rtSeparateBlend": false,
+       "zClip": {
+        "val": 1.0,
+        "name": "<noninit>"
+       },
+       "zTest": {
+        "val": 8.0,
+        "name": "<noninit>"
+       },
+       "zWrite": {
+        "val": 1.0,
+        "name": "<noninit>"
+       },
+       "culling": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "conservative": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "offsetFactor": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "offsetUnits": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "alphaToMask": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "stencilOp": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilOpFront": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilOpBack": {
+        "pass": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "fail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "zFail": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "comp": {
+         "val": 8.0,
+         "name": "<noninit>"
+        }
+       },
+       "stencilReadMask": {
+        "val": 255.0,
+        "name": "<noninit>"
+       },
+       "stencilWriteMask": {
+        "val": 255.0,
+        "name": "<noninit>"
+       },
+       "stencilRef": {
+        "val": 0.0,
+        "name": "<noninit>"
+       },
+       "fogStart": {
+        "val": 0.0,
+        "name": "unity_FogStart"
+       },
+       "fogEnd": {
+        "val": 0.0,
+        "name": "unity_FogEnd"
+       },
+       "fogDensity": {
+        "val": 0.0,
+        "name": "unity_FogDensity"
+       },
+       "fogColor": {
+        "x": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "y": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "z": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "w": {
+         "val": 0.0,
+         "name": "<noninit>"
+        },
+        "name": "unity_FogColor"
+       },
+       "fogMode": -1,
+       "gpuProgramID": 189653,
+       "m_Tags": {
+        "tags": [
+         [
+          "RenderPipeline",
+          "UniversalPipeline"
+         ]
+        ]
+       },
+       "m_LOD": 0,
+       "lighting": false
+      },
+      "m_ProgramMask": 6,
+      "progVertex": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [
+        [],
+        [],
+        [],
+        [
+         {
+          "m_BlobIndex": 11,
+          "m_KeywordIndices": [],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         },
+         {
+          "m_BlobIndex": 12,
+          "m_KeywordIndices": [
+           4
+          ],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         },
+         {
+          "m_BlobIndex": 13,
+          "m_KeywordIndices": [
+           5
+          ],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         },
+         {
+          "m_BlobIndex": 14,
+          "m_KeywordIndices": [
+           6
+          ],
+          "m_ShaderRequirements": 1,
+          "m_GpuProgramType": 4
+         }
+        ]
+       ],
+       "m_ParameterBlobIndices": [
+        [],
+        [],
+        [],
+        [
+         9,
+         10,
+         10,
+         10
+        ]
+       ],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [
+         {
+          "m_NameIndex": 0,
+          "m_Index": 0,
+          "m_ArraySize": 1
+         }
+        ],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "progFragment": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "progGeometry": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progHull": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progDomain": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "progRayTracing": {
+       "m_SubPrograms": [],
+       "m_PlayerSubPrograms": [],
+       "m_ParameterBlobIndices": [],
+       "m_CommonParameters": {
+        "m_VectorParams": [],
+        "m_MatrixParams": [],
+        "m_TextureParams": [],
+        "m_BufferParams": [],
+        "m_ConstantBuffers": [],
+        "m_ConstantBufferBindings": [],
+        "m_UAVParams": [],
+        "m_Samplers": []
+       },
+       "m_SerializedKeywordStateMask": []
+      },
+      "m_HasInstancingVariant": false,
+      "m_HasProceduralInstancingVariant": false,
+      "m_UseName": "",
+      "m_Name": "",
+      "m_TextureName": "",
+      "m_Tags": {
+       "tags": []
+      }
+     }
+    ],
+    "m_Tags": {
+     "tags": [
+      [
+       "RenderPipeline",
+       "UniversalPipeline"
+      ]
+     ]
+    },
+    "m_LOD": 0
+   }
+  ],
+  "m_KeywordNames": [
+   "STEREO_INSTANCING_ON",
+   "UNITY_SINGLE_PASS_STEREO",
+   "STEREO_MULTIVIEW_ON",
+   "STEREO_CUBEMAP_RENDER_ON",
+   "_MSAA_2X",
+   "_MSAA_4X",
+   "_MSAA_8X"
+  ],
+  "m_KeywordFlags": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "m_Name": "Hidden/Universal/CoreBlitColorAndDepth",
+  "m_CustomEditorName": "",
+  "m_FallbackName": "",
+  "m_Dependencies": [],
+  "m_CustomEditorForRenderPipelines": [],
+  "m_DisableNoSubshadersMessage": true
+ },
+ "platforms": [
+  9
+ ],
+ "offsets": [
+  [
+   0
+  ]
+ ],
+ "compressedLengths": [
+  [
+   1661
+  ]
+ ],
+ "decompressedLengths": [
+  [
+   27320
+  ]
+ ],
+ "compressedBlob": [
+  162,
+  15,
+  0,
+  0,
+  0,
+  184,
+  0,
+  0,
+  0,
+  52,
+  0,
+  1,
+  0,
+  98,
+  236,
+  0,
+  0,
+  0,
+  200,
+  7,
+  12,
+  0,
+  83,
+  180,
+  8,
+  0,
+  0,
+  212,
+  12,
+  0,
+  38,
+  136,
+  16,
+  12,
+  0,
+  38,
+  92,
+  24,
+  12,
+  0,
+  98,
+  48,
+  32,
+  0,
+  0,
+  148,
+  8,
+  12,
+  0,
+  83,
+  196,
+  40,
+  0,
+  0,
+  160,
+  12,
+  0,
+  38,
+  100,
+  49,
+  12,
+  0,
+  38,
+  4,
+  58,
+  12,
+  0,
+  34,
+  164,
+  66,
+  112,
+  0,
+  1,
+  72,
+  0,
+  68,
+  67,
+  0,
+  0,
+  144,
+  120,
+  0,
+  67,
+  67,
+  0,
+  0,
+  92,
+  36,
+  0,
+  83,
+  72,
+  76,
+  0,
+  0,
+  236,
+  12,
+  0,
+  98,
+  52,
+  85,
+  0,
+  0,
+  224,
+  9,
+  12,
+  0,
+  98,
+  20,
+  95,
+  0,
+  0,
+  164,
+  11,
+  12,
+  0,
+  110,
+  186,
+  117,
+  10,
+  12,
+  2,
+  0,
+  1,
+  0,
+  0,
+  55,
+  0,
+  155,
+  36,
+  71,
+  108,
+  111,
+  98,
+  97,
+  108,
+  115,
+  4,
+  28,
+  0,
+  0,
+  52,
+  0,
+  47,
+  4,
+  0,
+  1,
+  0,
+  3,
+  255,
+  63,
+  158,
+  7,
+  0,
+  0,
+  35,
+  105,
+  102,
+  100,
+  101,
+  102,
+  32,
+  86,
+  69,
+  82,
+  84,
+  69,
+  88,
+  10,
+  35,
+  118,
+  101,
+  114,
+  115,
+  105,
+  111,
+  110,
+  32,
+  51,
+  48,
+  48,
+  32,
+  101,
+  115,
+  10,
+  10,
+  35,
+  100,
+  101,
+  102,
+  105,
+  110,
+  101,
+  32,
+  72,
+  76,
+  83,
+  76,
+  67,
+  67,
+  95,
+  69,
+  78,
+  65,
+  66,
+  76,
+  69,
+  95,
+  85,
+  78,
+  73,
+  70,
+  79,
+  82,
+  77,
+  95,
+  66,
+  85,
+  70,
+  70,
+  69,
+  82,
+  83,
+  32,
+  49,
+  10,
+  35,
+  105,
+  102,
+  36,
+  0,
+  11,
+  5,
+  74,
+  0,
+  84,
+  85,
+  78,
+  73,
+  84,
+  89,
+  30,
+  0,
+  111,
+  10,
+  35,
+  101,
+  108,
+  115,
+  101,
+  28,
+  0,
+  3,
+  251,
+  0,
+  32,
+  117,
+  110,
+  105,
+  102,
+  111,
+  114,
+  109,
+  10,
+  35,
+  101,
+  110,
+  100,
+  105,
+  102,
+  37,
+  0,
+  133,
+  83,
+  85,
+  80,
+  80,
+  79,
+  82,
+  84,
+  83,
+  104,
+  0,
+  131,
+  76,
+  79,
+  67,
+  65,
+  84,
+  73,
+  79,
+  78,
+  141,
+  0,
+  15,
+  38,
+  0,
+  12,
+  11,
+  78,
+  0,
+  4,
+  23,
+  0,
+  240,
+  1,
+  40,
+  120,
+  41,
+  32,
+  108,
+  97,
+  121,
+  111,
+  117,
+  116,
+  40,
+  108,
+  111,
+  99,
+  97,
+  116,
+  11,
+  1,
+  75,
+  61,
+  32,
+  120,
+  41,
+  47,
+  0,
+  119,
+  66,
+  73,
+  78,
+  68,
+  73,
+  78,
+  71,
+  46,
+  0,
+  112,
+  98,
+  105,
+  110,
+  100,
+  105,
+  110,
+  103,
+  45,
+  0,
+  158,
+  44,
+  32,
+  115,
+  116,
+  100,
+  49,
+  52,
+  48,
+  41,
+  221,
+  0,
+  10,
+  106,
+  0,
+  15,
+  85,
+  0,
+  14,
+  6,
+  72,
+  0,
+  1,
+  1,
+  1,
+  3,
+  16,
+  1,
+  241,
+  37,
+  32,
+  9,
+  118,
+  101,
+  99,
+  52,
+  32,
+  95,
+  66,
+  108,
+  105,
+  116,
+  83,
+  99,
+  97,
+  108,
+  101,
+  66,
+  105,
+  97,
+  115,
+  59,
+  10,
+  111,
+  117,
+  116,
+  32,
+  104,
+  105,
+  103,
+  104,
+  112,
+  32,
+  118,
+  101,
+  99,
+  50,
+  32,
+  118,
+  115,
+  95,
+  84,
+  69,
+  88,
+  67,
+  79,
+  79,
+  82,
+  68,
+  48,
+  59,
+  10,
+  19,
+  0,
+  227,
+  117,
+  95,
+  120,
+  108,
+  97,
+  116,
+  48,
+  59,
+  10,
+  117,
+  118,
+  101,
+  99,
+  51,
+  15,
+  0,
+  240,
+  12,
+  117,
+  48,
+  59,
+  10,
+  105,
+  110,
+  116,
+  32,
+  105,
+  110,
+  116,
+  95,
+  98,
+  105,
+  116,
+  102,
+  105,
+  101,
+  108,
+  100,
+  73,
+  110,
+  115,
+  101,
+  114,
+  116,
+  40,
+  23,
+  0,
+  98,
+  98,
+  97,
+  115,
+  101,
+  44,
+  32,
+  33,
+  0,
+  0,
+  21,
+  0,
+  2,
+  12,
+  0,
+  83,
+  111,
+  102,
+  102,
+  115,
+  101,
+  12,
+  0,
+  208,
+  98,
+  105,
+  116,
+  115,
+  41,
+  32,
+  123,
+  10,
+  32,
+  32,
+  32,
+  32,
+  117,
+  17,
+  0,
+  97,
+  109,
+  97,
+  115,
+  107,
+  32,
+  61,
+  12,
+  0,
+  49,
+  40,
+  126,
+  40,
+  6,
+  0,
+  82,
+  48,
+  41,
+  32,
+  60,
+  60,
+  18,
+  0,
+  1,
+  47,
+  0,
+  6,
+  15,
+  0,
+  2,
+  74,
+  0,
+  49,
+  41,
+  41,
+  59,
+  64,
+  0,
+  96,
+  114,
+  101,
+  116,
+  117,
+  114,
+  110,
+  87,
+  0,
+  34,
+  40,
+  40,
+  46,
+  0,
+  128,
+  97,
+  115,
+  101,
+  41,
+  32,
+  38,
+  32,
+  126,
+  85,
+  0,
+  67,
+  41,
+  32,
+  124,
+  32,
+  24,
+  0,
+  2,
+  141,
+  0,
+  14,
+  71,
+  0,
+  33,
+  32,
+  38,
+  127,
+  0,
+  0,
+  80,
+  0,
+  243,
+  0,
+  125,
+  10,
+  10,
+  118,
+  111,
+  105,
+  100,
+  32,
+  109,
+  97,
+  105,
+  110,
+  40,
+  41,
+  10,
+  161,
+  0,
+  3,
+  244,
+  0,
+  99,
+  46,
+  120,
+  32,
+  61,
+  32,
+  32,
+  75,
+  0,
+  47,
+  116,
+  40,
+  253,
+  0,
+  0,
+  241,
+  4,
+  48,
+  44,
+  32,
+  103,
+  108,
+  95,
+  86,
+  101,
+  114,
+  116,
+  101,
+  120,
+  73,
+  68,
+  44,
+  32,
+  49,
+  32,
+  38,
+  152,
+  0,
+  148,
+  48,
+  120,
+  49,
+  70,
+  41,
+  44,
+  32,
+  49,
+  41,
+  180,
+  0,
+  5,
+  83,
+  0,
+  20,
+  122,
+  245,
+  0,
+  1,
+  5,
+  0,
+  7,
+  61,
+  0,
+  0,
+  150,
+  0,
+  41,
+  50,
+  117,
+  47,
+  0,
+  97,
+  48,
+  46,
+  120,
+  121,
+  32,
+  61,
+  170,
+  1,
+  22,
+  40,
+  148,
+  0,
+  19,
+  122,
+  36,
+  0,
+  112,
+  103,
+  108,
+  95,
+  80,
+  111,
+  115,
+  105,
+  126,
+  2,
+  2,
+  40,
+  0,
+  7,
+  53,
+  0,
+  18,
+  42,
+  53,
+  0,
+  178,
+  50,
+  46,
+  48,
+  44,
+  32,
+  50,
+  46,
+  48,
+  41,
+  32,
+  43,
+  17,
+  0,
+  32,
+  45,
+  49,
+  18,
+  0,
+  0,
+  6,
+  0,
+  3,
+  69,
+  0,
+  8,
+  1,
+  2,
+  15,
+  70,
+  0,
+  0,
+  10,
+  63,
+  2,
+  0,
+  20,
+  0,
+  28,
+  43,
+  20,
+  0,
+  46,
+  122,
+  119,
+  143,
+  0,
+  72,
+  122,
+  119,
+  32,
+  61,
+  113,
+  0,
+  6,
+  112,
+  0,
+  2,
+  188,
+  1,
+  1,
+  120,
+  1,
+  4,
+  177,
+  3,
+  2,
+  91,
+  4,
+  141,
+  70,
+  82,
+  65,
+  71,
+  77,
+  69,
+  78,
+  84,
+  93,
+  4,
+  3,
+  32,
+  0,
+  241,
+  17,
+  71,
+  76,
+  95,
+  69,
+  88,
+  84,
+  95,
+  115,
+  104,
+  97,
+  100,
+  101,
+  114,
+  95,
+  116,
+  101,
+  120,
+  116,
+  117,
+  114,
+  101,
+  95,
+  108,
+  111,
+  100,
+  10,
+  35,
+  101,
+  120,
+  116,
+  101,
+  110,
+  51,
+  0,
+  15,
+  37,
+  0,
+  6,
+  148,
+  32,
+  58,
+  32,
+  101,
+  110,
+  97,
+  98,
+  108,
+  101,
+  118,
+  0,
+  97,
+  10,
+  112,
+  114,
+  101,
+  99,
+  105,
+  53,
+  0,
+  2,
+  15,
+  3,
+  109,
+  102,
+  108,
+  111,
+  97,
+  116,
+  59,
+  23,
+  0,
+  79,
+  105,
+  110,
+  116,
+  59,
+  223,
+  4,
+  255,
+  132,
+  1,
+  177,
+  1,
+  2,
+  141,
+  2,
+  171,
+  77,
+  105,
+  112,
+  76,
+  101,
+  118,
+  101,
+  108,
+  59,
+  10,
+  95,
+  0,
+  36,
+  48,
+  41,
+  64,
+  1,
+  242,
+  3,
+  32,
+  109,
+  101,
+  100,
+  105,
+  117,
+  109,
+  112,
+  32,
+  115,
+  97,
+  109,
+  112,
+  108,
+  101,
+  114,
+  50,
+  68,
+  59,
+  0,
+  18,
+  84,
+  36,
+  2,
+  0,
+  222,
+  4,
+  3,
+  242,
+  1,
+  15,
+  25,
+  5,
+  1,
+  14,
+  14,
+  1,
+  57,
+  48,
+  41,
+  32,
+  75,
+  5,
+  160,
+  52,
+  32,
+  83,
+  86,
+  95,
+  84,
+  97,
+  114,
+  103,
+  101,
+  59,
+  5,
+  14,
+  83,
+  4,
+  6,
+  30,
+  0,
+  51,
+  32,
+  61,
+  32,
+  153,
+  2,
+  72,
+  76,
+  111,
+  100,
+  40,
+  133,
+  0,
+  28,
+  44,
+  142,
+  3,
+  26,
+  44,
+  223,
+  0,
+  15,
+  67,
+  3,
+  6,
+  15,
+  200,
+  7,
+  15,
+  19,
+  1,
+  0,
+  8,
+  143,
+  95,
+  77,
+  83,
+  65,
+  65,
+  95,
+  50,
+  88,
+  212,
+  7,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  198,
+  31,
+  52,
+  212,
+  7,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  199,
+  31,
+  56,
+  212,
+  7,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  185,
+  0,
+  1,
+  0,
+  47,
+  106,
+  8,
+  200,
+  7,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  215,
+  11,
+  58,
+  0,
+  31,
+  49,
+  58,
+  0,
+  10,
+  175,
+  73,
+  110,
+  112,
+  117,
+  116,
+  68,
+  101,
+  112,
+  116,
+  104,
+  8,
+  8,
+  67,
+  4,
+  115,
+  0,
+  2,
+  228,
+  0,
+  2,
+  146,
+  3,
+  63,
+  49,
+  54,
+  95,
+  34,
+  8,
+  77,
+  6,
+  105,
+  0,
+  11,
+  75,
+  0,
+  13,
+  240,
+  0,
+  15,
+  81,
+  0,
+  14,
+  37,
+  46,
+  120,
+  22,
+  4,
+  65,
+  70,
+  114,
+  97,
+  103,
+  60,
+  0,
+  41,
+  32,
+  61,
+  203,
+  0,
+  15,
+  16,
+  32,
+  53,
+  15,
+  160,
+  8,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  147,
+  31,
+  52,
+  160,
+  8,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  148,
+  31,
+  56,
+  160,
+  8,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  114,
+  15,
+  236,
+  65,
+  13,
+  64,
+  16,
+  0,
+  0,
+  0,
+  36,
+  0,
+  16,
+  13,
+  176,
+  8,
+  8,
+  129,
+  0,
+  7,
+  204,
+  8,
+  27,
+  1,
+  64,
+  0,
+  16,
+  17,
+  44,
+  0,
+  192,
+  83,
+  111,
+  117,
+  114,
+  99,
+  101,
+  82,
+  101,
+  115,
+  111,
+  108,
+  117,
+  147,
+  1,
+  7,
+  48,
+  0,
+  27,
+  2,
+  108,
+  0,
+  4,
+  24,
+  0,
+  16,
+  20,
+  56,
+  0,
+  13,
+  10,
+  1,
+  40,
+  88,
+  82,
+  92,
+  0,
+  31,
+  4,
+  184,
+  0,
+  20,
+  19,
+  8,
+  84,
+  0,
+  15,
+  140,
+  0,
+  25,
+  8,
+  160,
+  9,
+  31,
+  23,
+  140,
+  0,
+  4,
+  57,
+  95,
+  77,
+  83,
+  44,
+  0,
+  31,
+  5,
+  188,
+  35,
+  12,
+  31,
+  51,
+  220,
+  9,
+  255,
+  255,
+  255,
+  255,
+  111,
+  15,
+  134,
+  9,
+  255,
+  197,
+  8,
+  167,
+  4,
+  45,
+  50,
+  32,
+  224,
+  6,
+  15,
+  167,
+  9,
+  28,
+  15,
+  231,
+  6,
+  0,
+  14,
+  111,
+  9,
+  15,
+  236,
+  4,
+  12,
+  23,
+  52,
+  236,
+  4,
+  15,
+  20,
+  4,
+  5,
+  4,
+  146,
+  3,
+  11,
+  54,
+  3,
+  3,
+  111,
+  3,
+  13,
+  198,
+  0,
+  62,
+  46,
+  120,
+  44,
+  219,
+  0,
+  44,
+  46,
+  121,
+  20,
+  4,
+  2,
+  120,
+  3,
+  7,
+  231,
+  3,
+  0,
+  19,
+  0,
+  13,
+  57,
+  4,
+  0,
+  84,
+  3,
+  3,
+  38,
+  0,
+  18,
+  105,
+  111,
+  0,
+  9,
+  78,
+  9,
+  12,
+  58,
+  4,
+  2,
+  159,
+  9,
+  143,
+  101,
+  108,
+  70,
+  101,
+  116,
+  99,
+  104,
+  40,
+  34,
+  1,
+  1,
+  59,
+  44,
+  32,
+  105,
+  91,
+  4,
+  33,
+  121,
+  41,
+  174,
+  5,
+  6,
+  18,
+  0,
+  47,
+  119,
+  41,
+  166,
+  9,
+  11,
+  63,
+  48,
+  46,
+  120,
+  165,
+  9,
+  5,
+  15,
+  132,
+  35,
+  30,
+  31,
+  184,
+  104,
+  8,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  51,
+  15,
+  74,
+  8,
+  31,
+  2,
+  210,
+  1,
+  5,
+  72,
+  8,
+  63,
+  77,
+  83,
+  32,
+  49,
+  15,
+  4,
+  15,
+  77,
+  8,
+  42,
+  9,
+  162,
+  17,
+  10,
+  15,
+  0,
+  31,
+  50,
+  107,
+  8,
+  131,
+  9,
+  60,
+  4,
+  45,
+  48,
+  117,
+  93,
+  4,
+  31,
+  119,
+  33,
+  0,
+  10,
+  31,
+  49,
+  123,
+  8,
+  15,
+  63,
+  95,
+  77,
+  83,
+  126,
+  8,
+  3,
+  21,
+  48,
+  112,
+  8,
+  14,
+  201,
+  8,
+  15,
+  78,
+  0,
+  31,
+  27,
+  49,
+  78,
+  0,
+  115,
+  50,
+  32,
+  61,
+  32,
+  109,
+  97,
+  120,
+  38,
+  0,
+  69,
+  49,
+  44,
+  32,
+  48,
+  49,
+  4,
+  11,
+  223,
+  8,
+  6,
+  38,
+  0,
+  38,
+  50,
+  44,
+  139,
+  0,
+  15,
+  6,
+  53,
+  6,
+  15,
+  208,
+  35,
+  29,
+  47,
+  169,
+  9,
+  236,
+  8,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  232,
+  8,
+  15,
+  0,
+  31,
+  51,
+  251,
+  8,
+  255,
+  14,
+  31,
+  49,
+  173,
+  8,
+  7,
+  3,
+  66,
+  1,
+  15,
+  26,
+  9,
+  56,
+  13,
+  109,
+  0,
+  3,
+  99,
+  0,
+  15,
+  113,
+  0,
+  54,
+  31,
+  50,
+  217,
+  9,
+  58,
+  31,
+  51,
+  217,
+  9,
+  13,
+  10,
+  191,
+  0,
+  15,
+  221,
+  9,
+  51,
+  15,
+  16,
+  37,
+  24,
+  47,
+  109,
+  11,
+  224,
+  9,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  255,
+  245,
+  15,
+  113,
+  0,
+  78,
+  31,
+  51,
+  113,
+  0,
+  93,
+  31,
+  52,
+  113,
+  0,
+  93,
+  31,
+  53,
+  113,
+  0,
+  93,
+  31,
+  54,
+  164,
+  11,
+  58,
+  31,
+  55,
+  164,
+  11,
+  95,
+  80,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "stageCounts": [
+  1
+ ],
+ "m_Dependencies": [],
+ "m_NonModifiableTextures": [],
+ "m_ShaderIsBaked": true,
+ "m_AssetGUID": {
+  "data[0]": 3475718173,
+  "data[1]": 3041159873,
+  "data[2]": 2963180474,
+  "data[3]": 3056698736
+ },
+ "m_AssetLocalIdentifierInFile": 4800000
+}

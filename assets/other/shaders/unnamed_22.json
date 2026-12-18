@@ -1,0 +1,212 @@
+{
+ "m_Name": "",
+ "m_ParsedForm": {
+  "m_PropInfo": {
+   "m_Props": [
+    {
+     "m_Name": "_MainTex",
+     "m_Description": "Font Texture",
+     "m_Attributes": [],
+     "m_Type": 4,
+     "m_Flags": 2,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "white",
+      "m_TexDim": 2
+     }
+    },
+    {
+     "m_Name": "_Color",
+     "m_Description": "Tint",
+     "m_Attributes": [],
+     "m_Type": 0,
+     "m_Flags": 0,
+     "m_DefValue[0]": 1.0,
+     "m_DefValue[1]": 1.0,
+     "m_DefValue[2]": 1.0,
+     "m_DefValue[3]": 1.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_StencilComp",
+     "m_Description": "Stencil Comparison",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 8.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_Stencil",
+     "m_Description": "Stencil ID",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_StencilOp",
+     "m_Description": "Stencil Operation",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_StencilWriteMask",
+     "m_Description": "Stencil Write Mask",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 255.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_StencilReadMask",
+     "m_Description": "Stencil Read Mask",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 255.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_ColorMask",
+     "m_Description": "Color Mask",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 15.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_UseUIAlphaClip",
+     "m_Description": "Use Alpha Clip",
+     "m_Attributes": [
+      "Toggle(UNITY_UI_ALPHACLIP)"
+     ],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    }
+   ]
+  },
+  "m_SubShaders": [],
+  "m_KeywordNames": [
+   "STEREO_INSTANCING_ON",
+   "UNITY_SINGLE_PASS_STEREO",
+   "STEREO_MULTIVIEW_ON",
+   "STEREO_CUBEMAP_RENDER_ON",
+   "UNITY_UI_CLIP_RECT",
+   "UNITY_UI_ALPHACLIP"
+  ],
+  "m_KeywordFlags": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "m_Name": "UI/Default Font",
+  "m_CustomEditorName": "",
+  "m_FallbackName": "UI/Default",
+  "m_Dependencies": [],
+  "m_CustomEditorForRenderPipelines": [],
+  "m_DisableNoSubshadersMessage": false
+ },
+ "platforms": [
+  9
+ ],
+ "offsets": [
+  [
+   0
+  ]
+ ],
+ "compressedLengths": [
+  [
+   5
+  ]
+ ],
+ "decompressedLengths": [
+  [
+   4
+  ]
+ ],
+ "compressedBlob": [
+  64,
+  0,
+  0,
+  0,
+  0
+ ],
+ "stageCounts": [
+  1
+ ],
+ "m_Dependencies": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 10770
+  }
+ ],
+ "m_NonModifiableTextures": [],
+ "m_ShaderIsBaked": true,
+ "m_AssetGUID": {
+  "data[0]": 680457282,
+  "data[1]": 1338536176,
+  "data[2]": 1876235406,
+  "data[3]": 4057103608
+ },
+ "m_AssetLocalIdentifierInFile": 4800000
+}

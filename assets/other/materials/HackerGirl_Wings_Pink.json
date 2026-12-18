@@ -1,0 +1,274 @@
+{
+ "m_Name": "HackerGirl Wings Pink",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 353195480813680794
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [
+  "MOTIONVECTORS"
+ ],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_Noise",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": -1630287644446320502
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "unity_Lightmaps",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "unity_LightmapsInd",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "unity_ShadowMasks",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_Alpha_Border",
+    0.15000000596046448
+   ],
+   [
+    "_Appear_Progress",
+    1.0
+   ],
+   [
+    "_Appear_Progress_Custom1_Red",
+    0.5
+   ],
+   [
+    "_Dissolve",
+    0.0
+   ],
+   [
+    "_Dissolve_Custom1_Green",
+    1.0
+   ],
+   [
+    "_Float",
+    1.0
+   ],
+   [
+    "_Float_1",
+    0.5559999942779541
+   ],
+   [
+    "_Progress",
+    1.0
+   ],
+   [
+    "_QueueControl",
+    0.0
+   ],
+   [
+    "_QueueOffset",
+    0.0
+   ],
+   [
+    "_SS_Texture_Constant_Distance",
+    3.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_Alpha_UV_Mask_Lower_Border",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Alpha_UV_Mask_Upper_Border",
+    {
+     "r": 0.10000000149011612,
+     "g": 0.10000000149011612,
+     "b": 0.10000000149011612,
+     "a": 0.05000000074505806
+    }
+   ],
+   [
+    "_Appear_Color_Borders",
+    {
+     "r": -0.20000000298023224,
+     "g": 0.14000000059604645,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Appear_Wave_Color",
+    {
+     "r": 0.6006288528442383,
+     "g": 0.6952167749404907,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Appear_Wave_Color_1",
+    {
+     "r": 0.9804581999778748,
+     "g": 0.9088049530982971,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Appear_Wave_Color_2",
+    {
+     "r": 0.9586701989173889,
+     "g": 0.9276729226112366,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color_1",
+    {
+     "r": 0.9765965938568115,
+     "g": 0.5943394899368286,
+     "b": 1.0,
+     "a": 0.9019607901573181
+    }
+   ],
+   [
+    "_Color_2",
+    {
+     "r": 0.8637875914573669,
+     "g": 0.29245269298553467,
+     "b": 1.0,
+     "a": 0.7490196228027344
+    }
+   ],
+   [
+    "_SS_Texture_Color_1",
+    {
+     "r": 0.6760039329528809,
+     "g": 0.41009047627449036,
+     "b": 0.8993710279464722,
+     "a": 1.0
+    }
+   ],
+   [
+    "_SS_Texture_Color_2",
+    {
+     "r": 0.9179724454879761,
+     "g": 0.8207546472549438,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_SS_Texture_Tiling_And_Speed",
+    {
+     "r": 1.0,
+     "g": 3.0,
+     "b": 0.5,
+     "a": 0.0
+    }
+   ],
+   [
+    "_SS_Texture_UV_Mask_Lower_Border",
+    {
+     "r": 0.20000000298023224,
+     "g": 0.11999999731779099,
+     "b": 0.20000000298023224,
+     "a": 0.20000000298023224
+    }
+   ],
+   [
+    "_SS_Texture_UV_Mask_Upper_Border",
+    {
+     "r": 0.5899999737739563,
+     "g": 0.25,
+     "b": 0.800000011920929,
+     "a": 0.2199999988079071
+    }
+   ],
+   [
+    "_Speed",
+    {
+     "r": 0.0,
+     "g": -0.20000000298023224,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Vector2",
+    {
+     "r": 10.0,
+     "g": 20.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

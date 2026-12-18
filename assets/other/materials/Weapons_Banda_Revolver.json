@@ -1,0 +1,504 @@
+{
+ "m_Name": "Weapons_Banda_Revolver",
+ "m_Shader": {
+  "m_FileID": 2,
+  "m_PathID": -5451901925563544186
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": true,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [
+  [
+   "RenderType",
+   "Opaque"
+  ]
+ ],
+ "disabledShaderPasses": [
+  "MOTIONVECTORS"
+ ],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_BaseMap",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": -7968464424511143253
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": -7968464424511143253
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_AddPrecomputedVelocity",
+    0.0
+   ],
+   [
+    "_AlphaClip",
+    0.0
+   ],
+   [
+    "_AlphaToMask",
+    0.0
+   ],
+   [
+    "_Blend",
+    0.0
+   ],
+   [
+    "_Blend2",
+    1.0
+   ],
+   [
+    "_BlendOp",
+    0.0
+   ],
+   [
+    "_BottomFalloff",
+    0.8399999737739563
+   ],
+   [
+    "_BumpScale",
+    1.0
+   ],
+   [
+    "_ClosestDistance",
+    1000.0
+   ],
+   [
+    "_ConstantWidth",
+    4.25
+   ],
+   [
+    "_CubeStrength",
+    0.12800000607967377
+   ],
+   [
+    "_Cull",
+    2.049999952316284
+   ],
+   [
+    "_CullMode",
+    0.0
+   ],
+   [
+    "_CutOff",
+    1.7799999713897705
+   ],
+   [
+    "_Cutoff",
+    0.5
+   ],
+   [
+    "_Depthpower",
+    1.0
+   ],
+   [
+    "_DetailNormalMapScale",
+    1.0
+   ],
+   [
+    "_Distance",
+    100.0999984741211
+   ],
+   [
+    "_DstBlend",
+    0.0
+   ],
+   [
+    "_DstBlendAlpha",
+    0.0
+   ],
+   [
+    "_DstBlendOutline",
+    10.0
+   ],
+   [
+    "_EffectVerticalOffset",
+    1.4199999570846558
+   ],
+   [
+    "_Emission",
+    1.0
+   ],
+   [
+    "_GlossMapScale",
+    1.0
+   ],
+   [
+    "_Glossiness",
+    0.0
+   ],
+   [
+    "_GlossyReflections",
+    1.0
+   ],
+   [
+    "_GlowStencilOp",
+    0.0
+   ],
+   [
+    "_GlowZTest",
+    4.0
+   ],
+   [
+    "_IlumStrength",
+    1.0
+   ],
+   [
+    "_LightStrength",
+    1.0
+   ],
+   [
+    "_MatCapStrength",
+    1.0
+   ],
+   [
+    "_Metallic",
+    0.0
+   ],
+   [
+    "_MinimumVisibility",
+    1.0
+   ],
+   [
+    "_MixPower",
+    0.5
+   ],
+   [
+    "_Mode",
+    0.0
+   ],
+   [
+    "_OcclusionStrength",
+    1.0
+   ],
+   [
+    "_Offset1",
+    0.0
+   ],
+   [
+    "_Offset2",
+    0.0
+   ],
+   [
+    "_Opacity",
+    0.26499998569488525
+   ],
+   [
+    "_Outline",
+    0.0
+   ],
+   [
+    "_OutlineSize",
+    0.019999999552965164
+   ],
+   [
+    "_OutlineWidth",
+    -0.019999999552965164
+   ],
+   [
+    "_OutlineZTest",
+    4.0
+   ],
+   [
+    "_Parallax",
+    0.019999999552965164
+   ],
+   [
+    "_QueueOffset",
+    0.0
+   ],
+   [
+    "_Radius",
+    6.510000228881836
+   ],
+   [
+    "_SampleGI",
+    0.0
+   ],
+   [
+    "_ScrollSpeed",
+    10.0
+   ],
+   [
+    "_SeeThroughDepthOffset",
+    0.05999999865889549
+   ],
+   [
+    "_SeeThroughMaxDepth",
+    0.05999999865889549
+   ],
+   [
+    "_SeeThroughOrdered",
+    1.2699999809265137
+   ],
+   [
+    "_SeeThroughStencilComp",
+    5.110000133514404
+   ],
+   [
+    "_SeeThroughStencilPassOp",
+    0.4399999976158142
+   ],
+   [
+    "_SeeThroughStencilRef",
+    1.25
+   ],
+   [
+    "_ShineStrength",
+    2.0
+   ],
+   [
+    "_SmoothnessTextureChannel",
+    0.0
+   ],
+   [
+    "_SpecularHighlights",
+    1.0
+   ],
+   [
+    "_SrcBlend",
+    1.0
+   ],
+   [
+    "_SrcBlendAlpha",
+    1.0
+   ],
+   [
+    "_SrcBlendOutline",
+    5.0
+   ],
+   [
+    "_Strength",
+    3.0
+   ],
+   [
+    "_Surface",
+    0.0
+   ],
+   [
+    "_UVSec",
+    0.0
+   ],
+   [
+    "_Usecenterglow",
+    0.0
+   ],
+   [
+    "_Usedepth",
+    0.0
+   ],
+   [
+    "_XRMotionVectorsPass",
+    1.0
+   ],
+   [
+    "_ZSmooth",
+    0.0
+   ],
+   [
+    "_ZTest",
+    0.11999999731779099
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_BaseColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_DistortionSpeedXYPowerZ",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_EmissionColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Glow",
+    {
+     "r": 1.0,
+     "g": 0.02500000037252903,
+     "b": 0.75,
+     "a": 0.5
+    }
+   ],
+   [
+    "_Glow2",
+    {
+     "r": 0.009999999776482582,
+     "g": 1.0,
+     "b": 0.5,
+     "a": 0.0
+    }
+   ],
+   [
+    "_GlowColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_GlowDirection",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_MainColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_OutlineColor",
+    {
+     "r": 1.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_OutlineDirection",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_OverlayBackColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_OverlayColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_OverlayData",
+    {
+     "r": 1.0,
+     "g": 0.5,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_OverlayHitPosData",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Position",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_SeeThroughBorderColor",
+    {
+     "r": 0.6320754289627075,
+     "g": 0.6052420139312744,
+     "b": 0.6052420139312744,
+     "a": 1.0
+    }
+   ],
+   [
+    "_SpeedMainTexUVNoiseZW",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

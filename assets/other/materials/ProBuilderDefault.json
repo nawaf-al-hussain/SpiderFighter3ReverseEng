@@ -1,0 +1,36 @@
+{
+ "m_Name": "ProBuilderDefault",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [
+  "_DISABLE_SSR_TRANSPARENT",
+  "_EMISSION"
+ ],
+ "m_LightmapFlags": 3,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [
+  [
+   "MotionVector",
+   "User"
+  ]
+ ],
+ "disabledShaderPasses": [
+  "MOTIONVECTORS",
+  "TransparentDepthPrepass",
+  "TransparentDepthPostpass",
+  "TransparentBackface",
+  "RayTracingPrepass"
+ ],
+ "m_SavedProperties": {
+  "m_TexEnvs": [],
+  "m_Ints": [],
+  "m_Floats": [],
+  "m_Colors": []
+ },
+ "m_BuildTextureStacks": []
+}

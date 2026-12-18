@@ -1,0 +1,34 @@
+Strider_noir_Spine_1920px.png
+size:2162,1924
+filter:Linear,Linear
+pma:true
+Background
+bounds:2,2,1920,1080
+offsets:1,1,1922,1082
+rotate:90
+Body
+bounds:1463,425,500,493
+offsets:327,159,1348,884
+rotate:90
+Cloak_1
+bounds:1272,398,527,189
+rotate:90
+Cloak_2
+bounds:1084,395,530,186
+offsets:1,0,531,186
+rotate:90
+Foot_1
+bounds:1594,11,403,412
+Foot_2
+bounds:1084,63,508,330
+Had
+bounds:1958,731,199,194
+Hand_1
+bounds:1999,271,458,155
+rotate:90
+Hand_2
+bounds:1084,927,1076,995
+Layer 1
+bounds:1084,18,27,43
+Layer 2
+bounds:1084,18,27,43

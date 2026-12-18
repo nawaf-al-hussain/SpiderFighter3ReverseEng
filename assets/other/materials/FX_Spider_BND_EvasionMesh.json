@@ -1,0 +1,706 @@
+{
+ "m_Name": "FX_Spider_BND_EvasionMesh",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": -521391764017758318
+ },
+ "m_ValidKeywords": [
+  "_ALPHATEST_ON"
+ ],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": 2450,
+ "stringTagMap": [
+  [
+   "RenderType",
+   "TransparentCutout"
+  ]
+ ],
+ "disabledShaderPasses": [
+  "MOTIONVECTORS",
+  "SHADOWCASTER"
+ ],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_DistortionNoise",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": -9124692411549313985
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": -8633686214111605023
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "unity_Lightmaps",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "unity_LightmapsInd",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "unity_ShadowMasks",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_AddPrecomputedVelocity",
+    0.0
+   ],
+   [
+    "_AlphaBalance",
+    -0.11999999731779099
+   ],
+   [
+    "_AlphaClip",
+    1.0
+   ],
+   [
+    "_AlphaMultiplier",
+    1.0
+   ],
+   [
+    "_AlphaToMask",
+    1.0
+   ],
+   [
+    "_Blend",
+    0.0
+   ],
+   [
+    "_BlendDst",
+    0.0
+   ],
+   [
+    "_BlendModePreserveSpecular",
+    1.0
+   ],
+   [
+    "_BlendSrc",
+    1.0
+   ],
+   [
+    "_Brightness",
+    1.0
+   ],
+   [
+    "_BumpScale",
+    1.0
+   ],
+   [
+    "_CastShadows",
+    0.0
+   ],
+   [
+    "_ClearCoatMask",
+    0.0
+   ],
+   [
+    "_ClearCoatSmoothness",
+    0.0
+   ],
+   [
+    "_ClipThreshold",
+    0.10000000149011612
+   ],
+   [
+    "_ColorOffset",
+    0.49000000953674316
+   ],
+   [
+    "_Cull",
+    0.0
+   ],
+   [
+    "_Cutoff",
+    0.5
+   ],
+   [
+    "_DEBUG_VIEW",
+    0.0
+   ],
+   [
+    "_DepthFade",
+    1.0
+   ],
+   [
+    "_DetailAlbedoMapScale",
+    1.0
+   ],
+   [
+    "_DetailNormalMapScale",
+    1.0
+   ],
+   [
+    "_DissolveOffset",
+    0.0
+   ],
+   [
+    "_DissolveValue",
+    -0.18000000715255737
+   ],
+   [
+    "_DistortionAmount",
+    0.10000000149011612
+   ],
+   [
+    "_DstBlend",
+    0.0
+   ],
+   [
+    "_DstBlendAlpha",
+    0.0
+   ],
+   [
+    "_DustScale",
+    0.10000000149011612
+   ],
+   [
+    "_DustScroll",
+    0.0
+   ],
+   [
+    "_Emission",
+    2.0
+   ],
+   [
+    "_EmissionGain",
+    0.5
+   ],
+   [
+    "_EnvironmentReflections",
+    1.0
+   ],
+   [
+    "_FresnelMaskPower",
+    3.0
+   ],
+   [
+    "_Gamma",
+    0.5
+   ],
+   [
+    "_GlossMapScale",
+    0.0
+   ],
+   [
+    "_Glossiness",
+    0.0
+   ],
+   [
+    "_GlossyReflections",
+    0.0
+   ],
+   [
+    "_HighlightAmount",
+    1.0
+   ],
+   [
+    "_HighlightRotation",
+    0.0
+   ],
+   [
+    "_Invert",
+    1.0
+   ],
+   [
+    "_Metallic",
+    0.0
+   ],
+   [
+    "_NoiseScroll",
+    0.0
+   ],
+   [
+    "_OcclusionStrength",
+    1.0
+   ],
+   [
+    "_Parallax",
+    0.004999999888241291
+   ],
+   [
+    "_QueueControl",
+    0.0
+   ],
+   [
+    "_QueueOffset",
+    0.0
+   ],
+   [
+    "_RampOffset",
+    0.33000001311302185
+   ],
+   [
+    "_ReceiveShadows",
+    1.0
+   ],
+   [
+    "_Rotation",
+    0.0
+   ],
+   [
+    "_Sheen_Progress",
+    0.6399999856948853
+   ],
+   [
+    "_Sheen_Rotation",
+    45.0
+   ],
+   [
+    "_Sheen_Up_Offset",
+    0.30000001192092896
+   ],
+   [
+    "_Smoothness",
+    0.5
+   ],
+   [
+    "_SmoothnessTextureChannel",
+    0.0
+   ],
+   [
+    "_SpecularHighlights",
+    1.0
+   ],
+   [
+    "_SrcBlend",
+    1.0
+   ],
+   [
+    "_SrcBlendAlpha",
+    1.0
+   ],
+   [
+    "_Surface",
+    0.0
+   ],
+   [
+    "_TimetoCurve_uv1_w",
+    0.0
+   ],
+   [
+    "_USECOLORING",
+    1.0
+   ],
+   [
+    "_USEDISSOLVE",
+    0.0
+   ],
+   [
+    "_USEDITHERTRANSPARENCY",
+    0.0
+   ],
+   [
+    "_USE_STREAMS_MATERIAL",
+    0.0
+   ],
+   [
+    "_UseAlphaColoring",
+    1.0
+   ],
+   [
+    "_UseCustomData_Color",
+    0.0
+   ],
+   [
+    "_UseStreams",
+    0.0
+   ],
+   [
+    "_WorkflowMode",
+    1.0
+   ],
+   [
+    "_ZTest",
+    4.0
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ],
+   [
+    "_ZWriteControl",
+    0.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_AlphaColor",
+    {
+     "r": 0.028301894664764404,
+     "g": 0.003070489037781954,
+     "b": 0.017678137868642807,
+     "a": 0.0
+    }
+   ],
+   [
+    "_AlphaSmoothstepsLeftRight",
+    {
+     "r": 0.4300000071525574,
+     "g": 0.44999998807907104,
+     "b": 0.0,
+     "a": 0.25
+    }
+   ],
+   [
+    "_AlphaSmoothstepsUpperLower",
+    {
+     "r": 0.4300000071525574,
+     "g": 0.44999998807907104,
+     "b": 0.0,
+     "a": 0.25
+    }
+   ],
+   [
+    "_BaseColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color2",
+    {
+     "r": 1.0,
+     "g": 0.12735849618911743,
+     "b": 0.16187964379787445,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color3",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_ColorDark",
+    {
+     "r": 1.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_ColorHighlight",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_ColoringMask",
+    {
+     "r": 1.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Direction",
+    {
+     "r": 1.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_DissolveMask",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_DistortionSpeed",
+    {
+     "r": 0.5,
+     "g": 0.30000001192092896,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_EmissionColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FresnelColor",
+    {
+     "r": 2.0,
+     "g": 0.03957638144493103,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FresnelFogSmoothsteps",
+    {
+     "r": 0.5,
+     "g": 1.0,
+     "b": 0.5,
+     "a": 1.0
+    }
+   ],
+   [
+    "_MainColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_NoiseRemap",
+    {
+     "r": -0.23000000417232513,
+     "g": 0.4099999964237213,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Sheen_Color",
+    {
+     "r": 1.0,
+     "g": 0.9756399989128113,
+     "b": 0.8270440101623535,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Sheen_Progress_Remap",
+    {
+     "r": -0.44999998807907104,
+     "g": 1.100000023841858,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Sheen_Smoothstep_Widths",
+    {
+     "r": 0.10000000149011612,
+     "g": 0.4000000059604645,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Smoothstep",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_SpecColor",
+    {
+     "r": 0.20000000298023224,
+     "g": 0.20000000298023224,
+     "b": 0.20000000298023224,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Speed",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Speed1",
+    {
+     "r": 0.0,
+     "g": 1.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Speed2",
+    {
+     "r": 0.0,
+     "g": 1.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_SphereMaskLocation",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_SphereMaskRadiusHardness",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_TexRot",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_TexSpeed",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": -2.0
+    }
+   ],
+   [
+    "_UVMask",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_UVMaskBorder",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.5,
+     "a": 0.0
+    }
+   ],
+   [
+    "_UVMaskLowerBorder",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_UVMaskUpperBorder",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.5,
+     "a": 0.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

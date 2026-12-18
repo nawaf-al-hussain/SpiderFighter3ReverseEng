@@ -1,0 +1,220 @@
+{
+ "m_Name": "Sandman_Crystal",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 7923091610157603295
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": 3001,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_BaseTex",
+    {
+     "m_Texture": {
+      "m_FileID": 7,
+      "m_PathID": -1513849421068449690
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_DissolveTex",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": 1207876034157221070
+     },
+     "m_Scale": {
+      "x": 3.0,
+      "y": 3.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_IconTex",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": 8484186350072812093
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_DissolveOffset",
+    0.10000000149011612
+   ],
+   [
+    "_DissolveThreshold",
+    0.012000000104308128
+   ],
+   [
+    "_FresnelColorMaskPower",
+    1.0
+   ],
+   [
+    "_FresnelOpacityMaskPower",
+    3.359999895095825
+   ],
+   [
+    "_GlowIntensity",
+    2.0
+   ],
+   [
+    "_IconNoiseSize",
+    0.3499999940395355
+   ],
+   [
+    "_IconSize",
+    0.30000001192092896
+   ],
+   [
+    "_ParallaxAmount",
+    8.760000228881836
+   ],
+   [
+    "_PulseSpeed",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_BaseColor",
+    {
+     "r": 0.10000000149011612,
+     "g": 0.20000000298023224,
+     "b": 0.30000001192092896,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_DissolveColor",
+    {
+     "r": 1.0,
+     "g": 0.9437045454978943,
+     "b": 0.7389936447143555,
+     "a": 1.0
+    }
+   ],
+   [
+    "_DissolveSpeed",
+    {
+     "r": 0.0,
+     "g": -0.10000000149011612,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_DissolveSpeedSmoothstep",
+    {
+     "r": 0.10000000149011612,
+     "g": -0.20000000298023224,
+     "b": 0.5,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FresnelColor",
+    {
+     "r": 0.7011999487876892,
+     "g": 0.49999988079071045,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_IconColor",
+    {
+     "r": 0.6721608638763428,
+     "g": 0.6431372761726379,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_IconOffset",
+    {
+     "r": 0.0,
+     "g": 1.850000023841858,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_IconTexNoiseTexSmoothstep",
+    {
+     "r": 0.25999999046325684,
+     "g": 0.5,
+     "b": 0.75,
+     "a": 1.0
+    }
+   ],
+   [
+    "_IconTexSmoothstep",
+    {
+     "r": 0.20000000298023224,
+     "g": 0.4000000059604645,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_NoiseColor",
+    {
+     "r": 1.0,
+     "g": 0.29245269298553467,
+     "b": 0.29245269298553467,
+     "a": 1.0
+    }
+   ],
+   [
+    "_ParallaxStrength",
+    {
+     "r": 0.0010000000474974513,
+     "g": 0.0010000000474974513,
+     "b": 0.0010000000474974513,
+     "a": 0.0010000000474974513
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

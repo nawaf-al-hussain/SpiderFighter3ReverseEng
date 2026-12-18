@@ -1,0 +1,25 @@
+Promo_HG_HarleyQuinn_for_Spine2.png
+size:2687,2571
+filter:Linear,Linear
+pma:true
+Back
+bounds:2,2,2567,1612
+rotate:90
+Eye
+bounds:1616,31,146,42
+Eyelids
+bounds:2088,860,228,95
+Grid
+bounds:1616,957,1069,1612
+Had
+bounds:1616,253,702,470
+rotate:90
+Hand 1
+bounds:1616,75,176,441
+rotate:90
+Hand 2
+bounds:2059,45,206,271
+rotate:90
+Handcuffs_1
+bounds:2332,816,139,321
+rotate:90

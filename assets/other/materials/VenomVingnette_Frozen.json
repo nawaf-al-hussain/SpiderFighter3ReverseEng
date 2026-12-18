@@ -1,0 +1,125 @@
+{
+ "m_Name": "VenomVingnette Frozen",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 604
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_Noise2Tex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 234
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_AccentMaskPower",
+    1.0
+   ],
+   [
+    "_BlendDst",
+    10.0
+   ],
+   [
+    "_BlendSrc",
+    5.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_AccentColor",
+    {
+     "r": 1.0,
+     "g": 0.03703703731298447,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_AccentMaskSmoothstep",
+    {
+     "r": 0.20999999344348907,
+     "g": 0.7599999904632568,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Noise1and2Speed",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": -2.0,
+     "a": 0.02500000037252903
+    }
+   ],
+   [
+    "_Noise1and2Strengths",
+    {
+     "r": 0.20000000298023224,
+     "g": 0.5,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Noise1and2StrengthsRadialScaleAndLength",
+    {
+     "r": 0.20000000298023224,
+     "g": 0.800000011920929,
+     "b": 0.15000000596046448,
+     "a": 0.800000011920929
+    }
+   ],
+   [
+    "_RadialScaleAndLengthAndMaskSmoothstep",
+    {
+     "r": 1.0,
+     "g": 6.0,
+     "b": 0.20000000298023224,
+     "a": 0.800000011920929
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

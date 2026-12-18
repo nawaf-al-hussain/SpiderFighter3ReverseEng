@@ -1,0 +1,185 @@
+{
+ "m_Name": "Tornado_Dissolve",
+ "m_Shader": {
+  "m_FileID": 4,
+  "m_PathID": -62045467622214470
+ },
+ "m_ValidKeywords": [
+  "USE_CUSTOM_VERTEX_STREAMS"
+ ],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": 1654044222454286357
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_Tex2",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": -3510689883943133712
+     },
+     "m_Scale": {
+      "x": 2.5,
+      "y": 0.25
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_AlphaToMask",
+    0.0
+   ],
+   [
+    "_BlendDst",
+    10.0
+   ],
+   [
+    "_BlendSrc",
+    5.0
+   ],
+   [
+    "_Cull",
+    1.0
+   ],
+   [
+    "_DissolveOffset",
+    0.8799999952316284
+   ],
+   [
+    "_DissolveProgress",
+    0.0
+   ],
+   [
+    "_DissolveValue",
+    0.4699999988079071
+   ],
+   [
+    "_FresnelMaskPower",
+    2.3299999237060547
+   ],
+   [
+    "_UnveilOffset",
+    0.10000000149011612
+   ],
+   [
+    "_UnveilValue",
+    1.0
+   ],
+   [
+    "_UseStreams",
+    1.0
+   ],
+   [
+    "_UseUVMask",
+    0.0
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_Color2",
+    {
+     "r": 0.6886792182922363,
+     "g": 0.45126643776893616,
+     "b": 0.3151032328605652,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color3",
+    {
+     "r": 0.9433962106704712,
+     "g": 0.7399617433547974,
+     "b": 0.4939480125904083,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FresnelColor",
+    {
+     "r": 0.650943398475647,
+     "g": 0.4380447268486023,
+     "b": 0.2794143855571747,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FresnelFogSmoothsteps",
+    {
+     "r": 0.4000000059604645,
+     "g": -0.27000001072883606,
+     "b": 1.590000033378601,
+     "a": 0.9700000286102295
+    }
+   ],
+   [
+    "_MainColor",
+    {
+     "r": 1.0,
+     "g": 0.8232066035270691,
+     "b": 0.6180000305175781,
+     "a": 1.0
+    }
+   ],
+   [
+    "_TexRot",
+    {
+     "r": 90.0,
+     "g": 90.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_TexSpeed",
+    {
+     "r": -0.029999999329447746,
+     "g": -1.0800000429153442,
+     "b": 0.8199999928474426,
+     "a": 0.9300000071525574
+    }
+   ],
+   [
+    "_UnveilDissolveTargetRemap",
+    {
+     "r": 0.0,
+     "g": 1.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

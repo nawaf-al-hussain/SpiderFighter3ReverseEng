@@ -1,0 +1,61 @@
+Virus_king_Spine2D.png
+size:2044,1894
+filter:Linear,Linear
+pma:true
+Body
+bounds:1205,527,806,986
+offsets:25,0,867,986
+Chair Left
+bounds:979,1704,188,463
+rotate:90
+Chair Rigth
+bounds:2,1636,195,441
+rotate:90
+Fingers 1
+bounds:594,1832,74,60
+Fingers 2
+bounds:2,1862,30,110
+rotate:90
+Fingers 3
+bounds:114,1854,38,109
+rotate:90
+Layer 13
+bounds:441,1833,59,151
+rotate:90
+Layer 14
+bounds:294,1841,51,145
+rotate:90
+Layer 15
+bounds:225,1843,49,67
+rotate:90
+Layer 16
+bounds:670,1811,108,81
+Shadow
+bounds:780,1751,141,197
+rotate:90
+Shine
+bounds:2,2,1101,1080
+Virus_1 Hand
+bounds:1727,1515,377,315
+offsets:0,624,775,939
+rotate:90
+Virus_1 Head
+bounds:1444,1703,189,281
+rotate:90
+Virus_2
+bounds:445,1084,618,758
+rotate:90
+
+Virus_king_Spine2D_2.png
+size:1453,1086
+filter:Linear,Linear
+pma:true
+Back
+bounds:2,2,1449,1082
+
+Virus_king_Spine2D_3.png
+size:1453,1086
+filter:Linear,Linear
+pma:true
+Chair
+bounds:2,2,1449,1082

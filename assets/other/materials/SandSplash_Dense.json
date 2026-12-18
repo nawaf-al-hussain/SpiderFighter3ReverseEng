@@ -1,0 +1,175 @@
+{
+ "m_Name": "SandSplash_Dense",
+ "m_Shader": {
+  "m_FileID": 2,
+  "m_PathID": 5453991501264446967
+ },
+ "m_ValidKeywords": [
+  "USE_CUSTOM_VERTEX_STREAMS",
+  "USE_HORIZONTAL_UNVEIL",
+  "USE_UV_MASK"
+ ],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": 5172384266309572200
+     },
+     "m_Scale": {
+      "x": 1.059999942779541,
+      "y": 1.5
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_AlphaToMask",
+    0.0
+   ],
+   [
+    "_BlendDst",
+    10.0
+   ],
+   [
+    "_BlendSrc",
+    5.0
+   ],
+   [
+    "_DissolveOffset",
+    0.5
+   ],
+   [
+    "_DissolveValue",
+    0.019999999552965164
+   ],
+   [
+    "_StreamsRandomMultiplier",
+    0.10000000149011612
+   ],
+   [
+    "_UnveilOffset",
+    0.009999999776482582
+   ],
+   [
+    "_UnveilValue",
+    0.10999999940395355
+   ],
+   [
+    "_UseHorizontalUnveilMask",
+    1.0
+   ],
+   [
+    "_UseStreams",
+    1.0
+   ],
+   [
+    "_UseUVMask",
+    1.0
+   ],
+   [
+    "_ZWrite",
+    0.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_Color",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color1",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color2",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FirstColor",
+    {
+     "r": 0.6037735939025879,
+     "g": 0.4064582288265228,
+     "b": 0.17372728884220123,
+     "a": 0.0
+    }
+   ],
+   [
+    "_MainTexSpeed",
+    {
+     "r": -30.6200008392334,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_SecondColor",
+    {
+     "r": 0.9716981053352356,
+     "g": 0.8822784423828125,
+     "b": 0.8021093010902405,
+     "a": 1.0
+    }
+   ],
+   [
+    "_UVMaskEdge1",
+    {
+     "r": -0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_UVMaskEdge2",
+    {
+     "r": 0.949999988079071,
+     "g": 0.4699999988079071,
+     "b": 0.2800000011920929,
+     "a": 0.3199999928474426
+    }
+   ],
+   [
+    "_UnveilDissolveTargetRemap",
+    {
+     "r": 0.0,
+     "g": 1.100000023841858,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

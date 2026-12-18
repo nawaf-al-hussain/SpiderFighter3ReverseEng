@@ -1,0 +1,655 @@
+{
+ "m_Name": "RadialSegmentedHealthBarMaterialBuiltIn",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 573
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [
+  "ETC1_EXTERNAL_ALPHA",
+  "_ALIGNBORDERTEXTURE_ON",
+  "_ALIGNEMPTYTEXTURE_ON",
+  "_ALIGNINNERTEXTURE_ON",
+  "_ALIGNSPACETEXTURE_ON",
+  "_BORDERTEXTURESCALEWITHSEGMENTS_ON",
+  "_EMPTYGRADIENTENABLED_ON",
+  "_EMPTYTEXTURESCALEWITHSEGMENTS_ON",
+  "_INNERGRADIENTENABLED_ON",
+  "_INNERTEXTURESCALEWITHSEGMENTS_ON"
+ ],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_BorderTexture",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 314
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_EmptyGradient",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_EmptyTexture",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 373
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_InnerGradient",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_InnerTexture",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 373
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_OverlayTexture",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 481
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_SpaceTexture",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 439
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_VariableWidthCurve",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_AlignBorderTexture",
+    1.0
+   ],
+   [
+    "_AlignEmptyTexture",
+    1.0
+   ],
+   [
+    "_AlignInnerTexture",
+    1.0
+   ],
+   [
+    "_AlignSpaceTexture",
+    1.0
+   ],
+   [
+    "_Arc",
+    0.10000000149011612
+   ],
+   [
+    "_BorderSpacing",
+    0.029999999329447746
+   ],
+   [
+    "_BorderTextureEnabled",
+    0.0
+   ],
+   [
+    "_BorderTextureOpacity",
+    1.0
+   ],
+   [
+    "_BorderTextureScaleWithSegments",
+    1.0
+   ],
+   [
+    "_BorderWidth",
+    0.029999999329447746
+   ],
+   [
+    "_BumpScale",
+    1.0
+   ],
+   [
+    "_ColorMask",
+    15.0
+   ],
+   [
+    "_ContentNoiseEnabled",
+    0.0
+   ],
+   [
+    "_ContentNoiseScale",
+    100.0
+   ],
+   [
+    "_ContentNoiseStrength",
+    1.0
+   ],
+   [
+    "_Cutoff",
+    0.5
+   ],
+   [
+    "_DetailNormalMapScale",
+    1.0
+   ],
+   [
+    "_DstBlend",
+    0.0
+   ],
+   [
+    "_EmptyGradientEnabled",
+    1.0
+   ],
+   [
+    "_EmptyNoiseEnabled",
+    0.0
+   ],
+   [
+    "_EmptyNoiseScale",
+    100.0
+   ],
+   [
+    "_EmptyNoiseStrength",
+    1.0
+   ],
+   [
+    "_EmptyTextureEnabled",
+    0.0
+   ],
+   [
+    "_EmptyTextureOpacity",
+    1.0
+   ],
+   [
+    "_EmptyTextureScaleWithSegments",
+    1.0
+   ],
+   [
+    "_FillClockwise",
+    0.0
+   ],
+   [
+    "_GlossMapScale",
+    1.0
+   ],
+   [
+    "_Glossiness",
+    0.5
+   ],
+   [
+    "_GlossyReflections",
+    1.0
+   ],
+   [
+    "_InnerGradientEnabled",
+    1.0
+   ],
+   [
+    "_InnerTextureEnabled",
+    0.0
+   ],
+   [
+    "_InnerTextureOpacity",
+    1.0
+   ],
+   [
+    "_InnerTextureScaleWithSegments",
+    1.0
+   ],
+   [
+    "_LineWidth",
+    0.05000000074505806
+   ],
+   [
+    "_Metallic",
+    0.0
+   ],
+   [
+    "_Mode",
+    0.0
+   ],
+   [
+    "_OcclusionStrength",
+    1.0
+   ],
+   [
+    "_OverlayNoiseEnabled",
+    0.0
+   ],
+   [
+    "_OverlayNoiseScale",
+    100.0
+   ],
+   [
+    "_OverlayNoiseStrength",
+    1.0
+   ],
+   [
+    "_OverlayTextureEnabled",
+    0.0
+   ],
+   [
+    "_OverlayTextureOpacity",
+    0.33000001311302185
+   ],
+   [
+    "_Parallax",
+    0.019999999552965164
+   ],
+   [
+    "_PulsateWhenLow",
+    0.0
+   ],
+   [
+    "_PulseActivationThreshold",
+    0.5
+   ],
+   [
+    "_PulseSpeed",
+    10.0
+   ],
+   [
+    "_Radius",
+    0.4000000059604645
+   ],
+   [
+    "_RemoveBorder",
+    0.0
+   ],
+   [
+    "_RemoveSegments",
+    1.0
+   ],
+   [
+    "_Rotation",
+    0.0
+   ],
+   [
+    "_SegmentCount",
+    5.0
+   ],
+   [
+    "_SegmentSpacing",
+    0.05999999865889549
+   ],
+   [
+    "_SmoothnessTextureChannel",
+    0.0
+   ],
+   [
+    "_SpaceTextureEnabled",
+    0.0
+   ],
+   [
+    "_SpaceTextureOpacity",
+    1.0
+   ],
+   [
+    "_SpecularHighlights",
+    1.0
+   ],
+   [
+    "_SrcBlend",
+    1.0
+   ],
+   [
+    "_Stencil",
+    0.0
+   ],
+   [
+    "_StencilComp",
+    8.0
+   ],
+   [
+    "_StencilOp",
+    0.0
+   ],
+   [
+    "_StencilReadMask",
+    255.0
+   ],
+   [
+    "_StencilWriteMask",
+    255.0
+   ],
+   [
+    "_TestVar",
+    -5.710000038146973
+   ],
+   [
+    "_UVSec",
+    0.0
+   ],
+   [
+    "_ValueAsGradientTimeEmpty",
+    0.0
+   ],
+   [
+    "_ValueAsGradientTimeInner",
+    0.0
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_BorderColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_BorderTextureOffset",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_BorderTextureTiling",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_ContentNoiseOffset",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_EmissionColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_EmptyColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_EmptyNoiseOffset",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_EmptyTextureOffset",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_EmptyTextureTiling",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_InnerColor",
+    {
+     "r": 2.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_InnerTextureOffset",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_InnerTextureTiling",
+    {
+     "r": 1.0,
+     "g": 9.029999732971191,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Offset",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_OverlayColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_OverlayNoiseOffset",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_OverlayTextureOffset",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_OverlayTextureTiling",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_PulseColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_SpaceColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_SpaceTextureOffset",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_SpaceTextureTiling",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

@@ -1,0 +1,295 @@
+{
+ "m_Name": "HackerGirl_SSClone",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 4942168199909360050
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [
+  "MOTIONVECTORS"
+ ],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_Texture",
+    {
+     "m_Texture": {
+      "m_FileID": 2,
+      "m_PathID": 2187192327304662241
+     },
+     "m_Scale": {
+      "x": 3.0,
+      "y": 3.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "unity_Lightmaps",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "unity_LightmapsInd",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "unity_ShadowMasks",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_Alpha_Clip",
+    0.44999998807907104
+   ],
+   [
+    "_Animation_Progress",
+    0.0
+   ],
+   [
+    "_Dissolve",
+    0.0
+   ],
+   [
+    "_Dissolve_Progress",
+    0.0
+   ],
+   [
+    "_Float",
+    3.0
+   ],
+   [
+    "_Float_1",
+    0.14000000059604645
+   ],
+   [
+    "_Height",
+    0.6100000143051147
+   ],
+   [
+    "_Main_Color_Max_Height",
+    1.25
+   ],
+   [
+    "_Mask_Color_Width",
+    0.07500000298023224
+   ],
+   [
+    "_Mask_Hardness",
+    0.9900000095367432
+   ],
+   [
+    "_Mask_Radius",
+    0.8999999761581421
+   ],
+   [
+    "_QueueControl",
+    0.0
+   ],
+   [
+    "_QueueOffset",
+    0.0
+   ],
+   [
+    "_Target_Constant_Distance",
+    3.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_Border_Fresnel_Texture_And_SolidColor_Smoothstep",
+    {
+     "r": 0.20000000298023224,
+     "g": 0.800000011920929,
+     "b": 0.20000000298023224,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color",
+    {
+     "r": 0.7578615546226501,
+     "g": 0.8592742681503296,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Inner_Color",
+    {
+     "r": 0.5322394967079163,
+     "g": 0.17036503553390503,
+     "b": 0.9182389378547668,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Inner_Texture_Smoothstep_Inner_Texture_Fresnel_Smoothstep",
+    {
+     "r": 0.5,
+     "g": 1.0,
+     "b": 0.8999999761581421,
+     "a": 0.9200000166893005
+    }
+   ],
+   [
+    "_Main_Color",
+    {
+     "r": 0.3698396384716034,
+     "g": 0.0,
+     "b": 0.4968552589416504,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Main_Color_1",
+    {
+     "r": 0.2831667959690094,
+     "g": 0.0,
+     "b": 0.5597484111785889,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Main_Color_2",
+    {
+     "r": 0.14164327085018158,
+     "g": 0.0,
+     "b": 0.3647797703742981,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Main_Color_Max_Height_Smoothstep",
+    {
+     "r": 0.10000000149011612,
+     "g": 0.30000001192092896,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Mask_Hardness_Progress_Smoothstep",
+    {
+     "r": 0.0,
+     "g": 0.10000000149011612,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Mask_Position",
+    {
+     "r": 0.0,
+     "g": -0.10000000149011612,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Outer_Color",
+    {
+     "r": 0.7012578248977661,
+     "g": 0.8191823959350586,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Texture_Speed",
+    {
+     "r": 0.0,
+     "g": 0.20000000298023224,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Texture_Tiling",
+    {
+     "r": 6.0,
+     "g": 6.0,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Texture_Tiling_and_Speed",
+    {
+     "r": 6.0,
+     "g": 6.0,
+     "b": 0.0,
+     "a": 0.20000000298023224
+    }
+   ],
+   [
+    "_Vector2",
+    {
+     "r": 0.8999999761581421,
+     "g": 0.9200000166893005,
+     "b": 0.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Vector4",
+    {
+     "r": 0.20000000298023224,
+     "g": 0.800000011920929,
+     "b": 0.20000000298023224,
+     "a": 1.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}
