@@ -1,0 +1,60 @@
+{
+ "engine": "Unity 6000.3.25f1",
+ "metadata_version": 39,
+ "vs_v39_6000_3_20": {
+  "widened_u16_to_i32": [
+   "typeDefinitions.byvalTypeIndex/declaringTypeIndex/parentIndex",
+   "methods.returnType",
+   "fields.typeIndex",
+   "parameters.typeIndex",
+   "fieldDefaultValues.typeIndex",
+   "parameterDefaultValues.typeIndex",
+   "events.typeIndex",
+   "fieldRefs.typeIndex",
+   "arrays: interfaces, genericParameterConstraints, unresolvedVirtualCallParameterTypes"
+  ],
+  "field_order": "unchanged everywhere",
+  "returnParameterToken": "i32, constant 0x08000000 (Param row 0)",
+  "new_semantics": "events.add/remove are methodStart-relative accessor offsets (not global method indices)",
+  "type_index_width_inference": "Il2CppDumper typeIndexSize39 from interfaceOffsets pair size (8 -> i32)"
+ },
+ "strides": {
+  "events": 24,
+  "properties": 20,
+  "methods": 32,
+  "parameterDefaultValues": 12,
+  "fieldDefaultValues": 12,
+  "fieldMarshaledSizes": 12,
+  "parameters": 12,
+  "fields": 12,
+  "genericParameters": 14,
+  "genericContainers": 16,
+  "interfaceOffsets": 8,
+  "typeDefinitions": 82,
+  "images": 36,
+  "assemblies": 68,
+  "fieldRefs": 8,
+  "attributeDataRange": 8,
+  "unresolvedVirtualCallParameterRanges": 8,
+  "genericParameterConstraints": 4,
+  "interfaces": 4,
+  "nestedTypes": 4,
+  "vtableMethods": 4,
+  "referencedAssemblies": 4,
+  "exportedTypeDefinitions": 4,
+  "unresolvedVirtualCallParameterTypes": 4,
+  "stringLiteral": 4
+ },
+ "counts": {
+  "typeDefinitions": 29641,
+  "methods": 184194,
+  "fields": 121987,
+  "parameters": 183688,
+  "events": 948,
+  "images": 172,
+  "assemblies": 172,
+  "properties": 34767,
+  "stringLiteral": 26487
+ },
+ "stringLiterals": 26486
+}
