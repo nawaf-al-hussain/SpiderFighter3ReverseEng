@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 86100672512
+ },
+ "m_Name": "LandingMovementSettings_Wolverine",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "skillsToResetCooldown": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17821
+  }
+ ],
+ "landing": {
+  "parameterName": "Landing",
+  "parameterValue": 70515
+ },
+ "speedDecrease": 0.25099998712539673
+}

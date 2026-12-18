@@ -1,0 +1,62 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Sounds",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -6086545192335641320
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086537384760502431
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086574521452305466
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086525386883366142
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086333642837914017
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086563135865335083
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086576223336396845
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086611923367980763
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

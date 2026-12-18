@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Tanos",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -6174566867583234695
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174581590206163583
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174703790827426275
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174635226256081039
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

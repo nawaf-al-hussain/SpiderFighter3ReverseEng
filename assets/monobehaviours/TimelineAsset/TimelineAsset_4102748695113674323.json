@@ -1,0 +1,77 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "Sandman_Appear_CutsceneTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102685343938099647
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102506063268206082
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102585977101197632
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102667304880928937
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102656396692666279
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102638286802466843
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102668337727716404
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102511560861523778
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102660906394111467
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102760475649817293
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102697514431723714
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102731915068052912
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4102708515149239917
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

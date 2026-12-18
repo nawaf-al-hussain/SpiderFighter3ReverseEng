@@ -1,0 +1,790 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8422918210080210944
+ },
+ "m_Name": "Cinemachine Track",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 3468653743927385898
+ },
+ "m_Children": [],
+ "m_Clips": [
+  {
+   "m_Version": 1,
+   "m_Start": 0.0,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468674630166024626
+   },
+   "m_Duration": 3.066666666666667,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_1"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 3.066666666666667,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468875584330782151
+   },
+   "m_Duration": 1.2666666666666662,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_2"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 4.333333333333333,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468657321194696315
+   },
+   "m_Duration": 1.0,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_3"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 5.333333333333333,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468809280587934637
+   },
+   "m_Duration": 7.166666666666667,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_2"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 12.5,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468778042285574318
+   },
+   "m_Duration": 2.9999999999999947,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_4"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 15.50000000000005,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468663621986683523
+   },
+   "m_Duration": 3.1666666666666643,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_2"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 18.66666666666674,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468879771975556816
+   },
+   "m_Duration": 1.1666666666666536,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": 0.08333333333333215,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_3"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 20.83333333333341,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468631387240384466
+   },
+   "m_Duration": 1.9999999999999858,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": 0.3333333333333357,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_4"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 24.666666666666725,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468659827090297520
+   },
+   "m_Duration": 4.250000000000018,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_5"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 19.75000000000006,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468691644824491077
+   },
+   "m_Duration": 1.0833333333333464,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 0.08333333333333215,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_3 (1)"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 22.50000000000006,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468735042046752603
+   },
+   "m_Duration": 1.3333333333333321,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 0.3333333333333357,
+   "m_BlendOutDuration": 0.5833333333333321,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_4 (1)"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 23.25000000000006,
+   "m_ClipIn": 0.0,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 3468679609775134501
+   },
+   "m_Duration": 1.4166666666666643,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 3468744245889570075
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 0.5833333333333321,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Shot_4"
+  }
+ ],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

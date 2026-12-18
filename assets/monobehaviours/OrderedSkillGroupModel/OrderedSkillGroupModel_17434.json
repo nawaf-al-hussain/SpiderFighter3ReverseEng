@@ -1,0 +1,59 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 154451050496
+ },
+ "m_Name": "HulkThrowingSkillGroup",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "hulk_throwing_skill_group",
+ "skillFamily": 6,
+ "maxCharges": 1,
+ "chargeCooldown": 5.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 5,
+ "useButtonTrigger": 8,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17202
+ },
+ "extraSearchConfigs": [],
+ "_orderedSkillModelsList": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17436
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17438
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17446
+  }
+ ]
+}

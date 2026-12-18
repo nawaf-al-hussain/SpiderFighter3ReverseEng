@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4655
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39543898112
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16384
+ },
+ "eliteEnemyHealthView": {
+  "m_FileID": 0,
+  "m_PathID": 4655
+ },
+ "icon": {
+  "m_FileID": 0,
+  "m_PathID": 21488
+ },
+ "nameLabel": {
+  "m_FileID": 0,
+  "m_PathID": 22336
+ },
+ "nameLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 24905
+ },
+ "healthView": {
+  "m_FileID": 0,
+  "m_PathID": 21057
+ },
+ "absorbHealthViews": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 22832
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20814
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20131
+  }
+ ]
+}

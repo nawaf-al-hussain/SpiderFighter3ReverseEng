@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5973
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9948889088
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16364
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 21404
+ },
+ "icon": {
+  "m_FileID": 0,
+  "m_PathID": 25538
+ },
+ "selectBorder": {
+  "m_FileID": 0,
+  "m_PathID": 3677
+ },
+ "lockIcon": {
+  "m_FileID": 0,
+  "m_PathID": 4084
+ },
+ "squadNumberWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 2545
+ },
+ "squadNumberText": {
+  "m_FileID": 0,
+  "m_PathID": 22859
+ },
+ "emptyWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 6230
+ }
+}

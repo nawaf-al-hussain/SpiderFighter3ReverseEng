@@ -1,0 +1,60 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4473
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 169986752512
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16382
+ },
+ "vehicleInputGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5544
+ },
+ "nonVehicleInputGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4439
+ },
+ "joystick": {
+  "m_FileID": 0,
+  "m_PathID": 22164
+ },
+ "rotationJoystick": {
+  "m_FileID": 0,
+  "m_PathID": 22508
+ },
+ "performanceTrackingData": {
+  "m_FileID": 0,
+  "m_PathID": 22828
+ },
+ "vehicleInputView": {
+  "m_FileID": 0,
+  "m_PathID": 22375
+ },
+ "singleButtonInputView": {
+  "m_FileID": 0,
+  "m_PathID": 22255
+ },
+ "inputLayoutVariants": [
+  {
+   "_id": "default",
+   "_view": {
+    "m_FileID": 0,
+    "m_PathID": 23142
+   }
+  },
+  {
+   "_id": "titanic",
+   "_view": {
+    "m_FileID": 0,
+    "m_PathID": 20565
+   }
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 11760828416
+ },
+ "m_Name": "CaptainJumpAndHitGroundStrong",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "captain_jump_and_hit_strong",
+ "skillFamily": 3,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 1,
+ "buttonReloadType": 0,
+ "breakPriority": 5,
+ "useButtonTrigger": 4,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17182
+ },
+ "extraSearchConfigs": [],
+ "combo": {
+  "m_FileID": 0,
+  "m_PathID": 17179
+ },
+ "splashDamageRadius": 5.0,
+ "prepareAttackDuration": 0.20000000298023224,
+ "jumpDuration": 0.6000000238418579,
+ "jumpHorizontalCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "noTargetJumpOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 3.0
+ },
+ "splashDamageBone": 0,
+ "splashOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ }
+}

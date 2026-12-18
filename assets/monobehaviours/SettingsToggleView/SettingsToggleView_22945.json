@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2843
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 83902857216
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "triggers": {
+  "m_FileID": 0,
+  "m_PathID": 20208
+ },
+ "onState": {
+  "m_FileID": 0,
+  "m_PathID": 6450
+ },
+ "offState": {
+  "m_FileID": 0,
+  "m_PathID": 6404
+ }
+}

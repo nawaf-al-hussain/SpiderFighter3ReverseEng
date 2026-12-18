@@ -1,0 +1,68 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5102
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 151917690880
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16551
+ },
+ "missionIcon": {
+  "m_FileID": 0,
+  "m_PathID": 21099
+ },
+ "coloredImages": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 24227
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25448
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21099
+  }
+ ],
+ "notificationLabelLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 25080
+ },
+ "coloredTexts": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 21400
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25470
+  }
+ ],
+ "horizontalLayoutGroup": {
+  "m_FileID": 0,
+  "m_PathID": 21686
+ },
+ "_progressText": {
+  "m_FileID": 0,
+  "m_PathID": 21400
+ },
+ "_slider": {
+  "m_FileID": 0,
+  "m_PathID": 24730
+ },
+ "_sliderFill": {
+  "m_FileID": 0,
+  "m_PathID": 24620
+ },
+ "_sliderBackground": {
+  "m_FileID": 0,
+  "m_PathID": 21742
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -3798182232913346560
+ },
+ "m_Name": "",
+ "_sounds": [
+  {
+   "SfxName": "Wolverine_Paws_Back_01",
+   "PeakTime": 0.14499999582767487
+  },
+  {
+   "SfxName": "Wolverine_Paws_Back_02",
+   "PeakTime": 0.1550000011920929
+  }
+ ],
+ "_minMoveForward": 0.20000000298023224,
+ "_runMoveForward": 1.5,
+ "_walkSteps": [],
+ "_runSteps": [
+  0.47920000553131104,
+  0.979200005531311
+ ]
+}

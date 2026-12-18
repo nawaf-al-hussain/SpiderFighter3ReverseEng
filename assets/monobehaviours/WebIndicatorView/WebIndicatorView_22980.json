@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5237
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 110326972416
+ },
+ "m_Name": "",
+ "rectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 15527
+ },
+ "generalStyle": {
+  "m_FileID": 0,
+  "m_PathID": 4547
+ },
+ "missionStyle": {
+  "m_FileID": 0,
+  "m_PathID": 6151
+ }
+}

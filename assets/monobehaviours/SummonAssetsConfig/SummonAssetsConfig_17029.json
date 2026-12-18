@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 122557562880
+ },
+ "m_Name": "SummonAssetsConfig",
+ "items": [
+  {
+   "_id": "BlackHole",
+   "_assetReference": {
+    "m_AssetGUID": "e8db70e73158f5547aba307cba8be354",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "HackerGirlHologram",
+   "_assetReference": {
+    "m_AssetGUID": "2c58656569577844ba218abd1388b6ef",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "StunTurret",
+   "_assetReference": {
+    "m_AssetGUID": "4c4c07e281613784cb23af595769f04d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "RangeSphere",
+   "_assetReference": {
+    "m_AssetGUID": "d5bdeefa1c8fdc2498f82b5213b35761",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "FireflyDrone",
+   "_assetReference": {
+    "m_AssetGUID": "025e09e83c7ca744fbf19bd1c690f637",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  }
+ ]
+}

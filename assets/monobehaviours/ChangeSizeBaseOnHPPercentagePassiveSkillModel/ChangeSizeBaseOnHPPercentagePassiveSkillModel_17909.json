@@ -1,0 +1,55 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10536091648
+ },
+ "m_Name": "ChangeAnimatorSizeBaseOnHPPercentage_Boss",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "common_changesize_onhp",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "UnitSizeMin": 0.10000000149011612,
+ "UnitSizeMax": 1.0,
+ "SizeModificationCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 1.0,
+    "outSlope": 1.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 1.0,
+    "outSlope": 1.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ }
+}

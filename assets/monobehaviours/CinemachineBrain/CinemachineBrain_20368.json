@@ -1,0 +1,67 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2637
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 77779173376
+ },
+ "m_Name": "",
+ "m_ShowDebugText": 0,
+ "m_ShowCameraFrustum": 0,
+ "m_IgnoreTimeScale": 1,
+ "m_WorldUpOverride": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_UpdateMethod": 1,
+ "m_BlendUpdateMethod": 1,
+ "m_DefaultBlend": {
+  "m_Style": 1,
+  "m_Time": 2.0,
+  "m_CustomCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  }
+ },
+ "m_CustomBlends": {
+  "m_FileID": 0,
+  "m_PathID": 16767
+ },
+ "m_CameraCutEvent": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "m_CameraActivatedEvent": {
+  "m_PersistentCalls": {
+   "m_Calls": [
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 21070
+     },
+     "m_TargetAssemblyTypeName": "Project.Scripts.CameraThirdPerson.AbstractCameraManager, Game.Scripts",
+     "m_MethodName": "ActivateCamera",
+     "m_Mode": 0,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    }
+   ]
+  }
+ }
+}

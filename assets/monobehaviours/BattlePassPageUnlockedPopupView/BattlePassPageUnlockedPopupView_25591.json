@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6493
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14277410816
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_pageNumberParams": {
+  "m_FileID": 0,
+  "m_PathID": 21915
+ },
+ "_openBattlePassButton": {
+  "m_FileID": 0,
+  "m_PathID": 25606
+ },
+ "_closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 25631
+ }
+}

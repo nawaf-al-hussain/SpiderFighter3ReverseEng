@@ -1,0 +1,122 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 151464706048
+ },
+ "m_Name": "Universal Render Pipeline Asset_Renderer",
+ "debugShaders": {
+  "debugReplacementPS": {
+   "m_FileID": 0,
+   "m_PathID": 32
+  },
+  "hdrDebugViewPS": {
+   "m_FileID": 0,
+   "m_PathID": 23
+  }
+ },
+ "probeVolumeResources": {
+  "probeVolumeDebugShader": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeVolumeFragmentationDebugShader": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeVolumeOffsetDebugShader": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeVolumeSamplingDebugShader": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeSamplingDebugMesh": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeSamplingDebugTexture": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeVolumeBlendStatesCS": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "m_RendererFeatures": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 10389
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 10385
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 10369
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 10375
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 10366
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 10374
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 10365
+  }
+ ],
+ "m_RendererFeatureMap": [
+  7077460664444742262,
+  5205911433426907758,
+  -3709810614533556734,
+  -88339313100774156,
+  -4989193812292579285,
+  -682619532909152398,
+  -6258873871562848339
+ ],
+ "m_UseNativeRenderPass": 0,
+ "postProcessData": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_AssetVersion": 3,
+ "m_PrepassLayerMask": {
+  "m_Bits": 4294967295
+ },
+ "m_OpaqueLayerMask": {
+  "m_Bits": 4294967295
+ },
+ "m_TransparentLayerMask": {
+  "m_Bits": 4294967295
+ },
+ "m_DefaultStencilState": {
+  "overrideStencilState": 0,
+  "stencilReference": 0,
+  "stencilCompareFunction": 8,
+  "passOperation": 2,
+  "failOperation": 0,
+  "zFailOperation": 0
+ },
+ "m_ShadowTransparentReceive": 0,
+ "m_RenderingMode": 0,
+ "m_DepthPrimingMode": 0,
+ "m_CopyDepthMode": 1,
+ "m_DepthAttachmentFormat": 0,
+ "m_DepthTextureFormat": 0,
+ "m_AccurateGbufferNormals": 0,
+ "m_IntermediateTextureMode": 0
+}

@@ -1,0 +1,77 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6346
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 153427640320
+ },
+ "m_Name": "",
+ "unitTeam": 2,
+ "movement": {
+  "m_FileID": 0,
+  "m_PathID": 22921
+ },
+ "input": {
+  "m_FileID": 0,
+  "m_PathID": 18788
+ },
+ "combat": {
+  "m_FileID": 0,
+  "m_PathID": 21427
+ },
+ "weapons": {
+  "m_FileID": 0,
+  "m_PathID": 23649
+ },
+ "statsStorage": {
+  "m_FileID": 0,
+  "m_PathID": 20679
+ },
+ "shadow": {
+  "m_FileID": 0,
+  "m_PathID": 20544
+ },
+ "body": {
+  "m_FileID": 0,
+  "m_PathID": 20408
+ },
+ "detector": {
+  "m_FileID": 0,
+  "m_PathID": 18784
+ },
+ "heroSenseDetector": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "equipment": {
+  "m_FileID": 0,
+  "m_PathID": 18781
+ },
+ "health": {
+  "m_FileID": 0,
+  "m_PathID": 21390
+ },
+ "sounds": {
+  "m_FileID": 0,
+  "m_PathID": 22911
+ },
+ "collectablesCollector": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "enemyController": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "magicJumpController": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "animatorController": {
+  "m_FileID": 0,
+  "m_PathID": 19932
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 92979331072
+ },
+ "m_Name": "FreePlayStatusConfig",
+ "notFreePlayUnitAttributes": [
+  {
+   "name": "InBattle"
+  },
+  {
+   "name": "CinematicPlaying"
+  },
+  {
+   "name": "InDelivery"
+  },
+  {
+   "name": "MissionCarTargetLocked"
+  },
+  {
+   "name": "ChasingEnemy"
+  }
+ ],
+ "freePlayScenes": [
+  {
+   "value": "New-York_4x_Test_China"
+  }
+ ],
+ "notFreePlayViews": [
+  {
+   "value": "LoadingScreenViewMediator"
+  },
+  {
+   "value": "PremiumSubscriptionDailyRewardViewMediator"
+  },
+  {
+   "value": "RespawnViewMediator"
+  },
+  {
+   "value": "HeroesScreenViewMediator"
+  },
+  {
+   "value": "ShopPopupViewMediator"
+  },
+  {
+   "value": "SettingsPopupViewMediator"
+  },
+  {
+   "value": "ConversationScreenViewMediator"
+  },
+  {
+   "value": "HyperCasualGraffitiViewMediator"
+  },
+  {
+   "value": "BattlePassScreenViewMediator"
+  },
+  {
+   "value": "BattlePassPageUnlockedPopupViewMediator"
+  }
+ ]
+}

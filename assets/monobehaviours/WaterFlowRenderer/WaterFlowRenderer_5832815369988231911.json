@@ -1,0 +1,83 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5832814584278345826
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7015165318066601984
+ },
+ "m_Name": "",
+ "LineRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 5832847057793696906
+ },
+ "PointCount": 10,
+ "Height": 2.0,
+ "MinCurveDistance": 4.0,
+ "AnimationCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 2.0,
+    "outSlope": 2.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.5,
+    "value": 1.0,
+    "inSlope": 0.9770466089248657,
+    "outSlope": 0.9770466089248657,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -5.485349178314209,
+    "outSlope": -5.485349178314209,
+    "weightedMode": 0,
+    "inWeight": 0.07500004768371582,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "DissolveTimePercent": 0.800000011920929,
+ "DissolveAnimationCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 2.0,
+    "outSlope": 2.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "target": {
+  "m_FileID": 0,
+  "m_PathID": 5832921865180644627
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32128368640
+ },
+ "m_Name": "KeyboardInputNew",
+ "keyboardControls": [
+  {
+   "ActionId": "Attack",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18750
+   }
+  },
+  {
+   "ActionId": "Evasion",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18752
+   }
+  },
+  {
+   "ActionId": "Ultimate",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18757
+   }
+  },
+  {
+   "ActionId": "Skill2",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16621
+   }
+  },
+  {
+   "ActionId": "Skill1",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18756
+   }
+  },
+  {
+   "ActionId": "Jump",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16625
+   }
+  },
+  {
+   "ActionId": "Interaction",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18753
+   }
+  },
+  {
+   "ActionId": "HeroSense",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16602
+   }
+  },
+  {
+   "ActionId": "AltitudeReduction",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18756
+   }
+  },
+  {
+   "ActionId": "Hero1",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16619
+   }
+  },
+  {
+   "ActionId": "Hero2",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16612
+   }
+  },
+  {
+   "ActionId": "Hero3",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16629
+   }
+  },
+  {
+   "ActionId": "Hero4",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16615
+   }
+  },
+  {
+   "ActionId": "Hero5",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18765
+   }
+  },
+  {
+   "ActionId": "Hero6",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16620
+   }
+  },
+  {
+   "ActionId": "Hero7",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18751
+   }
+  },
+  {
+   "ActionId": "Hero8",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18748
+   }
+  },
+  {
+   "ActionId": "Hero9",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18758
+   }
+  },
+  {
+   "ActionId": "Hero0",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18747
+   }
+  },
+  {
+   "ActionId": "HideUI",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16609
+   }
+  },
+  {
+   "ActionId": "OpenShop",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16604
+   }
+  },
+  {
+   "ActionId": "OpenSettings",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16613
+   }
+  },
+  {
+   "ActionId": "OpenHeroes",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18749
+   }
+  },
+  {
+   "ActionId": "TestQTE",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16618
+   }
+  },
+  {
+   "ActionId": "Cheats",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16608
+   }
+  },
+  {
+   "ActionId": "NextHero",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18759
+   }
+  },
+  {
+   "ActionId": "PreviousHero",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16622
+   }
+  },
+  {
+   "ActionId": "ResetCursorPosition",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 18755
+   }
+  },
+  {
+   "ActionId": "ToggleCursor",
+   "InputActionReference": {
+    "m_FileID": 0,
+    "m_PathID": 16626
+   }
+  }
+ ],
+ "moveAction": {
+  "m_FileID": 0,
+  "m_PathID": 16627
+ },
+ "lookAction": {
+  "m_FileID": 0,
+  "m_PathID": 16614
+ },
+ "unityAttackAction": {
+  "m_FileID": 0,
+  "m_PathID": 16602
+ }
+}

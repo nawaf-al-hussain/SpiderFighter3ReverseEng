@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5563
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 49425678336
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_activeSkillFrame": {
+  "m_FileID": 0,
+  "m_PathID": 5564
+ },
+ "_activeSkillFrameBig": {
+  "m_FileID": 0,
+  "m_PathID": 4054
+ },
+ "_skillLinks": [],
+ "_button": {
+  "m_FileID": 0,
+  "m_PathID": 23962
+ },
+ "_skillBackgroundFx": {
+  "m_FileID": 0,
+  "m_PathID": 23985
+ },
+ "_skillLevelUpAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 7442
+ },
+ "_skillUpgradeIndicator": {
+  "m_FileID": 0,
+  "m_PathID": 5560
+ },
+ "_skillIconView": {
+  "m_FileID": 0,
+  "m_PathID": 24616
+ },
+ "_levelTransform": {
+  "m_FileID": 0,
+  "m_PathID": 6787
+ },
+ "_levelText": {
+  "m_FileID": 0,
+  "m_PathID": 24098
+ },
+ "_unavailableSkillLinkColor": {
+  "r": 0.772549033164978,
+  "g": 0.8156862854957581,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "_availableSkillLinkColor": {
+  "r": 0.772549033164978,
+  "g": 0.8156862854957581,
+  "b": 1.0,
+  "a": 1.0
+ }
+}

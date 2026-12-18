@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 125527130112
+ },
+ "m_Name": "AdjustEventsConfig",
+ "appToken": "yypucqxkbu9s",
+ "inAppPurchaseEventToken": "f8kmc5",
+ "watched10RewardedInFirstDayEventToken": "8a2ezj",
+ "productEventToken": "5a71p2",
+ "controlGroupEventToken": "3kxpe4",
+ "cameraManuallyRotatedToken": "gsjfjy",
+ "debugTechFunnelEventToken": "p4jra2",
+ "complete6LevelEventToken": "j5g8pg",
+ "unlockHeroIronEventToken": "dzx1uk",
+ "unlockAnyStriderAbilityEventToken": "svk0t1",
+ "paintAnyGraffityEventToken": "3rf67b",
+ "unlockHeroVenomEventToken": "o7jxlk",
+ "unlockAnyVenomAbilityEventToken": "c8e2ne"
+}

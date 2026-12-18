@@ -1,0 +1,51 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 145861115904
+ },
+ "m_Name": "DefaultConsoleSelectedRow",
+ "_keys": [
+  "Console_Entry_BG"
+ ],
+ "_styles": [
+  {
+   "ActiveColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "DisabledColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "HoverColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "Image": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "NormalColor": {
+    "r": 0.24313725531101227,
+    "g": 0.37254902720451355,
+    "b": 0.5843137502670288,
+    "a": 0.8235294222831726
+   }
+  }
+ ],
+ "Parent": {
+  "m_FileID": 0,
+  "m_PathID": 18712
+ }
+}

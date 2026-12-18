@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -2140496662009741312
+ },
+ "m_Name": "ControlPlayableAsset(Clone)(Clone)(Clone)",
+ "sourceGameObject": {
+  "exposedName": {
+   "id": "623027054"
+  },
+  "defaultValue": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "prefabGameObject": {
+  "m_FileID": 3,
+  "m_PathID": -6590087123219873558
+ },
+ "updateParticle": 1,
+ "particleRandomSeed": 8165,
+ "updateDirector": 1,
+ "updateITimeControl": 1,
+ "searchHierarchy": 0,
+ "active": 1,
+ "postPlayback": 2,
+ "directorOnClipEnd": 0
+}

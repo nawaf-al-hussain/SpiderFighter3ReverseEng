@@ -1,0 +1,81 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 116215775232
+ },
+ "m_Name": "CaptainVerticalDash",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "captain_vertical_dash",
+ "skillFamily": 4,
+ "maxCharges": 1,
+ "chargeCooldown": 3.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 1,
+ "useButtonTrigger": 1,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17198
+ },
+ "extraSearchConfigs": [],
+ "isGlidingFlightSkill": 1,
+ "dashAnimation": {
+  "parameterName": "Jump",
+  "parameterValue": 50511
+ },
+ "useHeight": 0,
+ "height": 0.0,
+ "movementCurve": {
+  "m_Curve": [
+   {
+    "time": -0.0011138916015625,
+    "value": 0.0,
+    "inSlope": 3.407094955444336,
+    "outSlope": 3.407094955444336,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.025583980605006218
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "preservedHorizontalVelocity": 1.0,
+ "velocityScale": 2.0,
+ "minimalVelocityToDash": 15.0,
+ "tricks": []
+}

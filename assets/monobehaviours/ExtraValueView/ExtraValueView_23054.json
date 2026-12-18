@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3418
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32430358528
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "extraValueResourceIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "extraValueLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 24735
+ },
+ "extraValueParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 24160
+ },
+ "useDotSeparatedNumbersFormat": 1
+}

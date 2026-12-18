@@ -1,0 +1,135 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6480
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1442840576
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 24546
+ },
+ "_restoreButton": {
+  "m_FileID": 0,
+  "m_PathID": 23710
+ },
+ "_subscribeButton": {
+  "m_FileID": 0,
+  "m_PathID": 25120
+ },
+ "_privacyPolicyButton": {
+  "m_FileID": 0,
+  "m_PathID": 25081
+ },
+ "_weeklyButton": {
+  "m_FileID": 0,
+  "m_PathID": 24331
+ },
+ "_weeklyPlanContainer": {
+  "m_FileID": 0,
+  "m_PathID": 4767
+ },
+ "_yearlyButton": {
+  "m_FileID": 0,
+  "m_PathID": 20168
+ },
+ "_yearlyPlanContainer": {
+  "m_FileID": 0,
+  "m_PathID": 3338
+ },
+ "_termOfUseButton": {
+  "m_FileID": 0,
+  "m_PathID": 20460
+ },
+ "_dailyCashTextLocalizedString": {
+  "mTerm": "offer_screen/PremiumSub_Text1_v2",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "_tryWeeklyTextsLocalizedString": {
+  "mTerm": "offer_screen/PremiumSub_Try_v2",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "_tryWeeklyTextLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 22024
+ },
+ "_tryWeeklyTextLocalizationParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 20403
+ },
+ "_tryYearlyTextsLocalizedString": {
+  "mTerm": "offer_screen/PremiumSub_Try_Yearly",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "_tryYearlyTextLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 21360
+ },
+ "_tryYearlyTextLocalizationParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 20704
+ },
+ "_processingSpinnerGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4384
+ },
+ "_buttonButtonText": {
+  "m_FileID": 0,
+  "m_PathID": 3991
+ },
+ "_videoPlayer": {
+  "m_FileID": 0,
+  "m_PathID": 16556
+ },
+ "_privacePolicyTextLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 20537
+ },
+ "_privacePolicyIosTextsLocalizedString": {
+  "mTerm": "offer_screen/PremiumSub_FullPolicy",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "_privacePolicyAndroidTextsLocalizedString": {
+  "mTerm": "offer_screen/PremiumSub_FullPolicy_Android",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "_rewardResourcesViews": [
+  {
+   "_key": 0,
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 5431
+   }
+  },
+  {
+   "_key": 3,
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 3286
+   }
+  }
+ ]
+}

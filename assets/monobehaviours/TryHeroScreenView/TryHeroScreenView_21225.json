@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6499
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 134905593856
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16446
+ },
+ "_watchAdProcessingButton": {
+  "m_FileID": 0,
+  "m_PathID": 19942
+ },
+ "_tryButton": {
+  "m_FileID": 0,
+  "m_PathID": 22236
+ },
+ "_backButton": {
+  "m_FileID": 0,
+  "m_PathID": 24853
+ }
+}

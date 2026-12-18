@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -7922508352839724197
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7479063826030133248
+ },
+ "m_Name": "",
+ "spawnEffectId": {
+  "value": "FX_SwapHero"
+ },
+ "animator": {
+  "m_FileID": 0,
+  "m_PathID": -7922553142943301209
+ },
+ "petKeepDistanceConfig": {
+  "rightShoulderBase": {
+   "x": 0.38999998569488525,
+   "y": 1.0,
+   "z": -0.05000000074505806
+  },
+  "leftShoulderBase": {
+   "x": -0.38999998569488525,
+   "y": 1.0,
+   "z": -0.05000000074505806
+  },
+  "hoverRadius": 0.30000001192092896,
+  "hoverHeight": 0.5,
+  "targetChangeInterval": 5.0,
+  "switchShoulderInterval": 10.0,
+  "maxMoveSpeed": 10.0,
+  "rotationSmooth": 0.5,
+  "maxDistance": 8.0,
+  "teleportDistance": 30.0,
+  "randomAnimations": [
+   {
+    "parameterName": "MiniSandman",
+    "parameterValue": 1
+   },
+   {
+    "parameterName": "MiniSandman",
+    "parameterValue": 2
+   }
+  ],
+  "animationTriggerInterval": 20.0
+ },
+ "trailRenderer": {
+  "m_FileID": 0,
+  "m_PathID": -7922563177741403919
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1931
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 156078440448
+ },
+ "m_Name": "SR_",
+ "Canvas": {
+  "m_FileID": 0,
+  "m_PathID": 11141
+ },
+ "TapHoldButton": {
+  "m_FileID": 0,
+  "m_PathID": 19082
+ },
+ "TriggerTransform": {
+  "m_FileID": 0,
+  "m_PathID": 11549
+ },
+ "ErrorNotifier": {
+  "m_FileID": 0,
+  "m_PathID": 20064
+ },
+ "TripleTapButton": {
+  "m_FileID": 0,
+  "m_PathID": 19212
+ }
+}

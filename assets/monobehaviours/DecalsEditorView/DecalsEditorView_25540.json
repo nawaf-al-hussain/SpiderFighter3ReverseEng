@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3291
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 158494359552
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16380
+ },
+ "_decalsBarView": {
+  "m_FileID": 0,
+  "m_PathID": 20588
+ },
+ "_decalsEquippingBarView": {
+  "m_FileID": 0,
+  "m_PathID": 25224
+ },
+ "_decalControlsView": {
+  "m_FileID": 0,
+  "m_PathID": 24419
+ }
+}

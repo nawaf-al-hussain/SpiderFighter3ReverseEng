@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 171026939904
+ },
+ "m_Name": "UIButtons/Hero7",
+ "m_Asset": {
+  "m_FileID": 1,
+  "m_PathID": 10373
+ },
+ "m_ActionId": "2b2147c7-4a86-4273-87c9-c1e6e1da2b93"
+}

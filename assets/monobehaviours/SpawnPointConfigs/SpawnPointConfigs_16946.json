@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 112726114304
+ },
+ "m_Name": "NewYork_Apocaliptic_Event_SpawnPointConfigs",
+ "points": [
+  {
+   "id": "BrandNewDayEvent_Apocalypse_01",
+   "position": {
+    "x": 97.08999633789062,
+    "y": 3.49920654296875,
+    "z": -151.47999572753906
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "BrandNewDayEvent_Apocalypse_02",
+   "position": {
+    "x": 93.7300033569336,
+    "y": 3.348806381225586,
+    "z": -135.0800018310547
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "BrandNewDayEvent_Apocalypse_04",
+   "position": {
+    "x": 54.79999923706055,
+    "y": 3.4992103576660156,
+    "z": -199.60000610351562
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "BrandNewDayEvent_Apocalypse_05",
+   "position": {
+    "x": 93.9800033569336,
+    "y": 3.3488082885742188,
+    "z": -149.44000244140625
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  }
+ ]
+}

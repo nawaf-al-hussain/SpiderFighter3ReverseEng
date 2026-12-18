@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3367132095450671945
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9144213073492443136
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_button": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_buttonContentRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3367180324920179694
+ },
+ "_processingRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3367082067258655992
+ }
+}

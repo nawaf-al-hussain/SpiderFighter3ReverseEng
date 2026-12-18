@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7935610248590123180
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 2219801899576590336
+ },
+ "m_Name": "",
+ "rigidBody": {
+  "m_FileID": 0,
+  "m_PathID": 7935522154279856462
+ },
+ "collider": {
+  "m_FileID": 0,
+  "m_PathID": 7935425066539553723
+ },
+ "visuals": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 7935378785799778714
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7935560957374670035
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7935504866576808958
+  }
+ ],
+ "destroyEffectId": {
+  "value": "FX_Barrel_Explosion"
+ },
+ "destroyEffectContainer": {
+  "m_FileID": 0,
+  "m_PathID": 7935395815143840133
+ }
+}

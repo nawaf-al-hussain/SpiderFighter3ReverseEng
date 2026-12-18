@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 15279
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 132405788672
+ },
+ "m_Name": "",
+ "lanes": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 81685
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 79570
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 78103
+  }
+ ],
+ "roadside": {
+  "m_FileID": 0,
+  "m_PathID": 78343
+ }
+}

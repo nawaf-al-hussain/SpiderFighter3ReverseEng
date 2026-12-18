@@ -1,0 +1,90 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Walk_01",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 7591457571905925978
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591593729743004327
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591587487728903653
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591468927800577761
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591656622969091465
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591545855223799741
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591658707223185458
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591515353134122011
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591492992324337358
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591404876630970360
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591554041018921552
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591591522913031326
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591443515278777478
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591630553535446265
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7591641399416636289
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

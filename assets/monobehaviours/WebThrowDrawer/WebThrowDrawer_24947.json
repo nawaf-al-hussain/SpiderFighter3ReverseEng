@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6345
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 104756936704
+ },
+ "m_Name": "",
+ "radius": 0.0,
+ "baseColor": {
+  "r": 0.0,
+  "g": 1.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "startThrowColor": {
+  "r": 0.0,
+  "g": 0.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "endThrowColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "throwPosition": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "targetDirection": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "throwedObjectDirection": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "rotateAngle": 0.0,
+ "rotateToThrowAngle": 0.0
+}

@@ -1,0 +1,57 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "01A_ChineT_GangBoss_Timeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038642455810616412
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038537905605934963
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038775391830503665
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038553018421200910
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038626949844032303
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038687726701905741
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038635386445589340
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038557901323027187
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": -3038770822949138134
+ }
+}

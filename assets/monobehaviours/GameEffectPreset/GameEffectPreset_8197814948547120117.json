@@ -1,0 +1,98 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6420292290459205632
+ },
+ "m_Name": "CameraPreset_Dead_SlowMo_Hard",
+ "zoom": 0,
+ "zoomConfig": {
+  "zoomInDuration": 0.0,
+  "zoomInCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "zoomDuration": 0.0,
+  "zoomOutDuration": 0.0,
+  "zoomOutCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "zoom": 0.0
+ },
+ "slowMotion": 1,
+ "SlowMotionConfig": {
+  "duration": 0.30000001192092896,
+  "scaleCurve": {
+   "m_Curve": [
+    {
+     "time": -0.0019083889201283455,
+     "value": 1.0056556463241577,
+     "inSlope": -1.6284078359603882,
+     "outSlope": -1.6284078359603882,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.1070745661854744
+    },
+    {
+     "time": 0.06577586382627487,
+     "value": 0.33268558979034424,
+     "inSlope": -0.9921351671218872,
+     "outSlope": 0.0017833091551437974,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.06734208017587662
+    },
+    {
+     "time": 0.9725586175918579,
+     "value": 0.3343026638031006,
+     "inSlope": 0.0017833091551437974,
+     "outSlope": 0.24113908410072327,
+     "weightedMode": 0,
+     "inWeight": 0.10882629454135895,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 1.4782075881958008,
+     "outSlope": 1.4782075881958008,
+     "weightedMode": 0,
+     "inWeight": 0.0936901718378067,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  }
+ },
+ "shake": 1,
+ "shakeIntence": 1.0,
+ "HapticEffectPreset": {
+  "AndroidPreset": {
+   "IsEnabled": 0,
+   "HapticClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "HapticPreset": 0
+  },
+  "IosPreset": {
+   "IsEnabled": 0,
+   "HapticClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "HapticPreset": 0
+  }
+ }
+}

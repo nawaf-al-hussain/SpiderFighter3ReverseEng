@@ -1,0 +1,130 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 65447919616
+ },
+ "m_Name": "Fatality_KickTossUKick",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "fatalityContinue",
+ "skillFamily": 3,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 1,
+ "buttonReloadType": 0,
+ "breakPriority": 6,
+ "useButtonTrigger": 1,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17672
+ },
+ "extraSearchConfigs": [],
+ "combo": {
+  "m_FileID": 0,
+  "m_PathID": 17121
+ },
+ "DashMinimalDistance": 1.5,
+ "Dash": {
+  "m_FileID": 0,
+  "m_PathID": 17668
+ },
+ "slideOffset": 0.15000000596046448,
+ "slideDuration": 0.20000000298023224,
+ "EnemyMoveCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": -0.12999999523162842,
+    "inSlope": -0.5000002980232239,
+    "outSlope": -0.5000002980232239,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.019999999552965164,
+    "value": -0.14000000059604645,
+    "inSlope": -61.750003814697266,
+    "outSlope": -61.750003814697266,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.029999999329447746,
+    "value": -1.3700000047683716,
+    "inSlope": -136.0,
+    "outSlope": -136.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.03999999910593033,
+    "value": -2.859999895095825,
+    "inSlope": -125.5,
+    "outSlope": -125.5,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.05000000074505806,
+    "value": -3.880000114440918,
+    "inSlope": -3.327252149581909,
+    "outSlope": -3.327252149581909,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 1.0
+   },
+   {
+    "time": 0.07000000029802322,
+    "value": -4.369999885559082,
+    "inSlope": -4.793380260467529,
+    "outSlope": -4.793380260467529,
+    "weightedMode": 0,
+    "inWeight": 1.0,
+    "outWeight": 0.1577060967683792
+   },
+   {
+    "time": 1.0,
+    "value": -5.659999847412109,
+    "inSlope": -4.124722003936768,
+    "outSlope": -4.124722003936768,
+    "weightedMode": 0,
+    "inWeight": 0.17921148240566254,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "HitAnimation": {
+  "parameterName": "Hit",
+  "parameterValue": 92
+ }
+}

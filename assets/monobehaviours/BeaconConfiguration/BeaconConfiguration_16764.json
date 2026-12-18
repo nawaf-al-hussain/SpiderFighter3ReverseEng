@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 65800241152
+ },
+ "m_Name": "BeaconConfiguration",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "_beaconConfigs": {
+  "m_FileID": 0,
+  "m_PathID": 16765
+ },
+ "_beaconPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 21154
+ },
+ "excludedTypeIds": [
+  {
+   "value": "ChaseCar"
+  }
+ ]
+}

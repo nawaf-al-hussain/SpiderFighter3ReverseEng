@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "WolfRazor",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -2572428397187916519
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572482964468169886
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572416625683100850
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572506365454862044
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572578470064818648
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

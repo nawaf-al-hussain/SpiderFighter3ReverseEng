@@ -1,0 +1,651 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5114391196782327516
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7931238099672104960
+ },
+ "m_Name": "",
+ "_glitchCurve": {
+  "m_Curve": [
+   {
+    "time": -0.000720977783203125,
+    "value": 0.43788543343544006,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.019471073523163795,
+    "value": 0.7522999048233032,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.03926903009414673
+   },
+   {
+    "time": 0.022590573877096176,
+    "value": 0.15045230090618134,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.02570609375834465,
+    "value": 0.7516903877258301,
+    "inSlope": -0.0042566945776343346,
+    "outSlope": 41.288394927978516,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.05721259117126465
+   },
+   {
+    "time": 0.0285201333463192,
+    "value": 0.24888533353805542,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.01890958473086357
+   },
+   {
+    "time": 0.031199822202324867,
+    "value": 0.7955884337425232,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.023056795820593834
+   },
+   {
+    "time": 0.033631063997745514,
+    "value": 0.1399640440940857,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.03616710752248764,
+    "value": 0.43942657113075256,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.03937532752752304,
+    "value": 0.4429120421409607,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.043153442442417145,
+    "value": 0.6983441710472107,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.04577130824327469,
+    "value": 0.4021100401878357,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.048806145787239075,
+    "value": 0.4374111592769623,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.2677685618400574,
+    "value": 0.12818053364753723,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.2723919153213501,
+    "value": 0.7084988355636597,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.2772165536880493,
+    "value": 0.16528591513633728,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.28396350145339966,
+    "value": 0.7249783277511597,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.28803011775016785,
+    "value": 0.18179592490196228,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.2920263707637787,
+    "value": 0.6652096509933472,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.30101922154426575,
+    "value": 0.4373980462551117,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.5039749145507812,
+    "value": 0.15058010816574097,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.507668137550354,
+    "value": 0.4374111592769623,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.510566234588623,
+    "value": 0.25046414136886597,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.5139255523681641,
+    "value": 0.7670740485191345,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.5172138214111328,
+    "value": 0.32928019762039185,
+    "inSlope": -7.590017795562744,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 1.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.5187788605690002,
+    "value": 0.861199676990509,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.5203438401222229,
+    "value": 0.03814727067947388,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.523473858833313,
+    "value": 0.43742600083351135,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6063309907913208,
+    "value": 0.15621542930603027,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6083571910858154,
+    "value": 0.7734944820404053,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6095513105392456,
+    "value": 0.14257407188415527,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6111682653427124,
+    "value": 0.8354408144950867,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6141414642333984,
+    "value": 0.19548392295837402,
+    "inSlope": -6.399488925933838,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 1.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6158901453018188,
+    "value": 0.8793599605560303,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6194311380386353,
+    "value": 0.18212953209877014,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6225526332855225,
+    "value": 0.4384245276451111,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7103361487388611,
+    "value": 0.7098242044448853,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7137570381164551,
+    "value": 0.14523744583129883,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7163941264152527,
+    "value": 0.8216290473937988,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7203013896942139,
+    "value": 0.21966981887817383,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7221553921699524,
+    "value": 0.7647137641906738,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7247032523155212,
+    "value": 0.28320741653442383,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7265791296958923,
+    "value": 0.43725648522377014,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7885130047798157,
+    "value": 0.6380417346954346,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7915005087852478,
+    "value": 0.12793397903442383,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.79348224401474,
+    "value": 0.8788233995437622,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7963396906852722,
+    "value": 0.22104310989379883,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7982099652290344,
+    "value": 0.6942449808120728,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8010695576667786,
+    "value": 0.16273432970046997,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.803244411945343,
+    "value": 0.7395901083946228,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8052017092704773,
+    "value": 0.43725356459617615,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8467382192611694,
+    "value": 0.25000983476638794,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8495925664901733,
+    "value": 0.795299768447876,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.853003740310669,
+    "value": 0.19571059942245483,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8563297986984253,
+    "value": 0.9032606482505798,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8575439453125,
+    "value": 0.25616592168807983,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8603214025497437,
+    "value": 0.8488172888755798,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8632814884185791,
+    "value": 0.43488436937332153,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8933050632476807,
+    "value": 0.23515573143959045,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8961842060089111,
+    "value": 0.9128586649894714,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8983680009841919,
+    "value": 0.27319496870040894,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9002963900566101,
+    "value": 0.6905991435050964,
+    "inSlope": Infinity,
+    "outSlope": -Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.9017735123634338,
+    "value": 0.15936440229415894,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.904007613658905,
+    "value": 0.7936028838157654,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9065208435058594,
+    "value": 0.44124817848205566,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9428941011428833,
+    "value": 0.13324207067489624,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9455562829971313,
+    "value": 0.9429748058319092,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9480951428413391,
+    "value": 0.3278205394744873,
+    "inSlope": Infinity,
+    "outSlope": Infinity,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9500583410263062,
+    "value": 0.6096808910369873,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -12.20786190032959,
+    "outSlope": -12.20786190032959,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_renderer": {
+  "m_FileID": 0,
+  "m_PathID": 5114224924906593005
+ },
+ "_duration": 33.0,
+ "_initialColor": {
+  "r": 0.3137255012989044,
+  "g": 0.800000011920929,
+  "b": 0.8784313797950745,
+  "a": 0.20000000298023224
+ }
+}

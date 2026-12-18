@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 139049566208
+ },
+ "m_Name": "HackerGirl_LiveStreamCamera",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "hacker_girl_live_stream_camera",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "prefab": {
+  "m_AssetGUID": "307e18384c953c14fb286ffdbfabf692",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "attachToBone": 0,
+ "bone": 0,
+ "position": {
+  "x": 0.0,
+  "y": 1.399999976158142,
+  "z": -3.0
+ },
+ "rotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "scale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ }
+}

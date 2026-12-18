@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 147085852672
+ },
+ "m_Name": "MMDefaultURPProfile",
+ "components": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 16610
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16623
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16603
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16616
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18745
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18762
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18763
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16607
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16605
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18761
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16611
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 82208358400
+ },
+ "m_Name": "CityCrowdUnitConfiguration_Woman_1",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [
+   45,
+   1,
+   21,
+   0,
+   0,
+   0,
+   97,
+   0,
+   118,
+   0,
+   97,
+   0,
+   105,
+   0,
+   108,
+   0,
+   97,
+   0,
+   98,
+   0,
+   105,
+   0,
+   108,
+   0,
+   105,
+   0,
+   116,
+   0,
+   121,
+   0,
+   67,
+   0,
+   111,
+   0,
+   110,
+   0,
+   100,
+   0,
+   105,
+   0,
+   116,
+   0,
+   105,
+   0,
+   111,
+   0,
+   110,
+   0
+  ],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "_unitReference": {
+  "m_AssetGUID": "c59da8aef768c47d3bcbe8210dccbf42",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "_walkSpeed": 2.0,
+ "_runSpeed": 3.0,
+ "_angularSpeed": 240.0,
+ "_collisionRadius": 1.100000023841858,
+ "_panicRadius": 7.0,
+ "_leavePanicRadius": 15.0,
+ "_viewDistance": 5.0,
+ "_viewAngle": 60.0,
+ "_noticeRadius": 25.0,
+ "_watchRadius": {
+  "x": 10.0,
+  "y": 20.0
+ },
+ "_winFightAnimationDuration": 5.0,
+ "_isFemale": 1,
+ "_playerGroundCollisionStateDuration": 1.0,
+ "_playerAirCollisionStateDuration": 4.0,
+ "_playerCollisionHeight": 2.0,
+ "_distanceToCompletePath": 1.0,
+ "_possibleWalkDistance": {
+  "x": 60.0,
+  "y": 100.0
+ },
+ "_sampleRadius": 60.0,
+ "_isSuperfan": 0,
+ "minPlayerDistance": {
+  "x": 0.0,
+  "y": 0.0
+ }
+}

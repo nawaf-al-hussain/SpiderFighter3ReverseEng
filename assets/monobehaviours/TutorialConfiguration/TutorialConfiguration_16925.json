@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 94405394432
+ },
+ "m_Name": "TutorialConfiguration",
+ "meta": {
+  "m_FileID": 0,
+  "m_PathID": 16906
+ },
+ "skills": {
+  "m_FileID": 0,
+  "m_PathID": 16917
+ }
+}

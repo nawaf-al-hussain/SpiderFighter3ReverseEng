@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -1404241829663229621
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5092713978245677056
+ },
+ "m_Name": "",
+ "_car": {
+  "m_FileID": 0,
+  "m_PathID": -1404174302064554463
+ },
+ "_speedThreshold": 20.0,
+ "_vfx": {
+  "m_FileID": 0,
+  "m_PathID": -1404205640259646078
+ }
+}

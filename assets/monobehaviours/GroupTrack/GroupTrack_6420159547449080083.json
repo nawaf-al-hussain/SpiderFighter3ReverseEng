@@ -1,0 +1,62 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Cocon",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 6420089927816952532
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 6419915127484720335
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6420086806722103422
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6420127218827897114
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6420128581614082379
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6419913776448152522
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6420046075076449187
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6419918277634084016
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

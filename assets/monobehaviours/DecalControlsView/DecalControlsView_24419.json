@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4015
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 74876715008
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16367
+ },
+ "_applyControlView": {
+  "m_FileID": 0,
+  "m_PathID": 24689
+ },
+ "_removeControlView": {
+  "m_FileID": 0,
+  "m_PathID": 25480
+ },
+ "_moveControlView": {
+  "m_FileID": 0,
+  "m_PathID": 21005
+ },
+ "_rotateControlView": {
+  "m_FileID": 0,
+  "m_PathID": 22595
+ },
+ "_scaleControlView": {
+  "m_FileID": 0,
+  "m_PathID": 23164
+ },
+ "_reflectControlView": {
+  "m_FileID": 0,
+  "m_PathID": 22430
+ }
+}

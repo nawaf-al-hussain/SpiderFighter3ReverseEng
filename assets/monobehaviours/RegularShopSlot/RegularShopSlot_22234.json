@@ -1,0 +1,160 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2807
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 160339853312
+ },
+ "m_Name": "",
+ "frame": {
+  "m_FileID": 0,
+  "m_PathID": 21598
+ },
+ "priceRect": {
+  "m_FileID": 0,
+  "m_PathID": 21251
+ },
+ "discountWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "resourcePriceIcon": {
+  "m_FileID": 0,
+  "m_PathID": 23172
+ },
+ "discountText": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "oldPriceText": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 25716
+ },
+ "processingSpinnerGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5541
+ },
+ "priceCanvasGroups": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 16499
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16418
+  }
+ ],
+ "labelText": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "labelLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 22179
+ },
+ "descriptionRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3785
+ },
+ "priceLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 23378
+ },
+ "priceParams": {
+  "m_FileID": 0,
+  "m_PathID": 22071
+ },
+ "priceInfoLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 21304
+ },
+ "priceInfoParams": {
+  "m_FileID": 0,
+  "m_PathID": 20358
+ },
+ "promoText": {
+  "m_FileID": 0,
+  "m_PathID": 25310
+ },
+ "promo": {
+  "m_FileID": 0,
+  "m_PathID": 5965
+ },
+ "background": {
+  "m_FileID": 0,
+  "m_PathID": 20747
+ },
+ "preview": {
+  "m_FileID": 0,
+  "m_PathID": 25312
+ },
+ "rectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 13533
+ },
+ "descriptionLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 25713
+ },
+ "descriptionParams": {
+  "m_FileID": 0,
+  "m_PathID": 24878
+ },
+ "adsRoot": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "adsButton": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "adsNotCollected": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "adsCollected": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "adsTimer": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "collectedFrameColor": {
+  "r": 0.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "adsTimerCollectedSprite": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "watchAdProcessingButton": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "extraValueView": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "adRewardsRoot": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "adRewardSteps": [],
+ "adRewardClaimedIconColor": {
+  "r": 0.3499999940395355,
+  "g": 0.3499999940395355,
+  "b": 0.3499999940395355,
+  "a": 1.0
+ },
+ "adsButtonLabels": []
+}

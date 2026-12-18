@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 2936012800
+ },
+ "m_Name": "Wolverine_FatalityPurchaseOffer",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "wolverine_fatality_purchase_offer",
+ "skillFamily": 3,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 1,
+ "breakPriority": 3,
+ "useButtonTrigger": 2,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "extraSearchConfigs": [],
+ "offerId": {
+  "value": "Offer_Skin_Wolverine_Beast"
+ }
+}

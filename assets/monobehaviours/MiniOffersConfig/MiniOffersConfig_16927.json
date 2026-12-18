@@ -1,0 +1,64 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 124554051584
+ },
+ "m_Name": "MiniOffersConfig",
+ "collectRewardTime": 15.0,
+ "minCooldownTime": 45.0,
+ "maxCooldownTime": 90.0,
+ "positionOffsetX": 200.0,
+ "positionOffsetY": -320.0,
+ "scale": 1.0,
+ "types": [
+  {
+   "typeId": {
+    "value": "TimedEffects"
+   },
+   "visualPrefabId": {
+    "value": "MiniOffer_TimedEffect"
+   }
+  },
+  {
+   "typeId": {
+    "value": "CrossPromos"
+   },
+   "visualPrefabId": {
+    "value": "MiniOffer_CarsRoyale"
+   }
+  },
+  {
+   "typeId": {
+    "value": "Offers"
+   },
+   "visualPrefabId": {
+    "value": "MiniOffer_Offers"
+   }
+  }
+ ],
+ "rotation": [
+  {
+   "typeId": {
+    "value": "TimedEffects"
+   },
+   "weight": 2
+  },
+  {
+   "typeId": {
+    "value": "CrossPromos"
+   },
+   "weight": 1
+  },
+  {
+   "typeId": {
+    "value": "Offers"
+   },
+   "weight": 10
+  }
+ ]
+}

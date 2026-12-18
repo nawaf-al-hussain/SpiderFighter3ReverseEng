@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 171026939904
+ },
+ "m_Name": "UI/ResetCursorPosition",
+ "m_Asset": {
+  "m_FileID": 1,
+  "m_PathID": 10373
+ },
+ "m_ActionId": "54757e4f-06b1-43a4-b21d-3df491caf9f3"
+}

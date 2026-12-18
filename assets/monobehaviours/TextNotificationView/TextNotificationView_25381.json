@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5100
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 45147488256
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16549
+ },
+ "missionIcon": {
+  "m_FileID": 0,
+  "m_PathID": 25711
+ },
+ "coloredImages": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 24225
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25711
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21719
+  }
+ ],
+ "notificationLabelLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 22423
+ },
+ "coloredTexts": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 20697
+  }
+ ],
+ "horizontalLayoutGroup": {
+  "m_FileID": 0,
+  "m_PathID": 21684
+ }
+}

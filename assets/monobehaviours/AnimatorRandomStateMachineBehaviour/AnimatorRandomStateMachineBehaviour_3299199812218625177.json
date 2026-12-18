@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 2387539112719548416
+ },
+ "m_Name": "",
+ "_animatorController": {
+  "m_FileID": 0,
+  "m_PathID": 3299445255186188820
+ },
+ "_triggerName": "Greeting",
+ "_statesNames": [
+  1321809495,
+  1967699536
+ ]
+}

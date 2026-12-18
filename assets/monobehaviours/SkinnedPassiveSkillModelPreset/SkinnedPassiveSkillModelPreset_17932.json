@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 159316443136
+ },
+ "m_Name": "SkinnedElementalSkillModelPreset",
+ "defaultPassiveSkillModel": {
+  "m_FileID": 0,
+  "m_PathID": 17929
+ },
+ "passiveSkillModelBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "sandman_air"
+   },
+   "PassiveSkillModel": {
+    "m_FileID": 0,
+    "m_PathID": 17926
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_gold"
+   },
+   "PassiveSkillModel": {
+    "m_FileID": 0,
+    "m_PathID": 17928
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_lava"
+   },
+   "PassiveSkillModel": {
+    "m_FileID": 0,
+    "m_PathID": 17927
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_water"
+   },
+   "PassiveSkillModel": {
+    "m_FileID": 0,
+    "m_PathID": 17930
+   }
+  }
+ ]
+}

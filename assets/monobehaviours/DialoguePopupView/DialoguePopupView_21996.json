@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6490
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 99824435200
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16406
+ },
+ "authorColor": {
+  "r": 0.9764705896377563,
+  "g": 0.6627451181411743,
+  "b": 0.14901961386203766,
+  "a": 1.0
+ },
+ "message": {
+  "m_FileID": 0,
+  "m_PathID": 24867
+ },
+ "revealDuration": 0.5,
+ "hideDuration": 0.20000000298023224,
+ "messagePanel": {
+  "m_FileID": 0,
+  "m_PathID": 16414
+ }
+}

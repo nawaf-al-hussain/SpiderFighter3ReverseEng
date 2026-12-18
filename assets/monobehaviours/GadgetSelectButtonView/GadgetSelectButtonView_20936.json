@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4612
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 94959042560
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "selectButton": {
+  "m_FileID": 0,
+  "m_PathID": 20451
+ },
+ "icon": {
+  "m_FileID": 0,
+  "m_PathID": 20721
+ },
+ "selectedImages": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3763
+  }
+ ],
+ "emptyGadgetSlotImages": {
+  "m_FileID": 0,
+  "m_PathID": 6278
+ },
+ "equippedGadgetSlotBackgroundImages": {
+  "m_FileID": 0,
+  "m_PathID": 6278
+ },
+ "gadgetSlotImages": {
+  "m_FileID": 0,
+  "m_PathID": 4440
+ },
+ "upgradeProgress": {
+  "m_FileID": 0,
+  "m_PathID": 25523
+ }
+}

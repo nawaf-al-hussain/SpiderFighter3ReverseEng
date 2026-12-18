@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31977373696
+ },
+ "m_Name": "Deadpool_Fatality",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "deadpool_fatality",
+ "skillFamily": 3,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 1,
+ "buttonReloadType": 0,
+ "breakPriority": 6,
+ "useButtonTrigger": 8,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17234
+ },
+ "extraSearchConfigs": [],
+ "weaponForEquip": {
+  "m_FileID": 0,
+  "m_PathID": 18684
+ },
+ "shootCombo": {
+  "m_FileID": 0,
+  "m_PathID": 17233
+ },
+ "equipEvent": "equipWeapon",
+ "unequipEvent": "unequipWeapon",
+ "shouldSlideToTarget": 1,
+ "slideTriggerInfo": {
+  "parameterName": "HandsSkill",
+  "parameterValue": 2431
+ },
+ "distanceToSlide": 1.5,
+ "slideDuration": 0.10000000149011612,
+ "addEvasion": 1,
+ "SpreadRadius": 0.18000000715255737,
+ "SpreadDistance": 7.0,
+ "ProjectileKeyId": {
+  "value": "bulletProjectile"
+ },
+ "ProjectileSpeed": 55.0,
+ "ProjectileRotateSpeed": 130.0
+}

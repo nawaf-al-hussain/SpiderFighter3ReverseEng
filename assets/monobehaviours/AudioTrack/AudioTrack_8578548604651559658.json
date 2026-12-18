@@ -1,0 +1,896 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5632858077439983616
+ },
+ "m_Name": "Audio Track",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 8578720213535640498
+ },
+ "m_Children": [],
+ "m_Clips": [
+  {
+   "m_Version": 1,
+   "m_Start": 6.983333333333333,
+   "m_ClipIn": 0.033333333333333215,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578562751234820805
+   },
+   "m_Duration": 0.2666666666666666,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Forging_Metal_on_Anvil_70"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 8.25,
+   "m_ClipIn": 0.033333333333333215,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578752040824496729
+   },
+   "m_Duration": 0.2666666666666666,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Forging_Metal_on_Anvil_70"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 8.75,
+   "m_ClipIn": 0.09999999999999964,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578555488395442894
+   },
+   "m_Duration": 1.25,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Steampunk_Weapons_-_Firestorm_Flamer_-_set_5"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 4.033333333333333,
+   "m_ClipIn": 0.09999999999999964,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578759439371184583
+   },
+   "m_Duration": 0.39931972789115644,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "SPORT_BOXING_Punching_Bag_Hit_Hard_06"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 4.43265306122449,
+   "m_ClipIn": 0.09999999999999964,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578549858997366497
+   },
+   "m_Duration": 0.2340136054421773,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "SPORT_BOXING_Punching_Bag_Hit_Hard_06"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 4.666666666666667,
+   "m_ClipIn": 0.09999999999999964,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578533183016815263
+   },
+   "m_Duration": 0.583333333333333,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "SPORT_BOXING_Punching_Bag_Hit_Hard_06"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 23.266666666666666,
+   "m_ClipIn": 0.09143323547517213,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578653720378401189
+   },
+   "m_Duration": 0.9833333333333343,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Air Puff Explosion 02 Short"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 12.0,
+   "m_ClipIn": 0.8666666666666671,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578696900724150911
+   },
+   "m_Duration": 2.0,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Keyboard 1"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 10.183333333333334,
+   "m_ClipIn": 0.0494784580498866,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578558688748708357
+   },
+   "m_Duration": 0.8833333333333329,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Orc_Dialogue_Take_Him"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 14.0,
+   "m_ClipIn": 0.05000000000000071,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578589488776732210
+   },
+   "m_Duration": 1.4128437499999993,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Pojarnaa-signalka-2 (mp3cut.net)"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 15.416666666666666,
+   "m_ClipIn": 0.05000000000000071,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578562933059266510
+   },
+   "m_Duration": 1.4128437499999993,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Pojarnaa-signalka-2 (mp3cut.net)"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 18.25,
+   "m_ClipIn": 0.05000000000000071,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578675975503198275
+   },
+   "m_Duration": 1.4128437499999993,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Pojarnaa-signalka-2 (mp3cut.net)"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 16.833333333333332,
+   "m_ClipIn": 0.05000000000000071,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 8578570081962989082
+   },
+   "m_Duration": 1.4128437499999993,
+   "m_TimeScale": 1.0,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": 8578548604651559658
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 0,
+   "m_PreExtrapolationMode": 0,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Pojarnaa-signalka-2 (mp3cut.net)"
+  }
+ ],
+ "m_Markers": {
+  "m_Objects": []
+ },
+ "m_TrackProperties": {
+  "volume": 1.0,
+  "stereoPan": 0.0,
+  "spatialBlend": 0.0
+ }
+}

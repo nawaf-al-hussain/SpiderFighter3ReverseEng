@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4042
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 64592281600
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "parent": {
+  "m_FileID": 0,
+  "m_PathID": 14823
+ },
+ "lockedCharacterSlotButton": {
+  "m_FileID": 0,
+  "m_PathID": 6964
+ }
+}

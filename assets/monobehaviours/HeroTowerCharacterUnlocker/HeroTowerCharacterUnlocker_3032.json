@@ -1,0 +1,43 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 795
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 153377308672
+ },
+ "m_Name": "",
+ "characterId": {
+  "value": "Venom"
+ },
+ "lockedPrefabs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 177
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 732
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 486
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 172
+  }
+ ],
+ "unlockedPrefab": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 564
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 749
+  }
+ ]
+}

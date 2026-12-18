@@ -1,0 +1,51 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 106199777280
+ },
+ "m_Name": "Golem_AirClap_SkillModel_Golem",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "hulk_air_clap",
+ "skillFamily": 1,
+ "maxCharges": 1,
+ "chargeCooldown": 1.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 5,
+ "useButtonTrigger": 4,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17275
+ },
+ "extraSearchConfigs": [],
+ "comboModel": {
+  "m_FileID": 0,
+  "m_PathID": 17274
+ },
+ "attackBone": 18,
+ "attackRadius": 2.5
+}

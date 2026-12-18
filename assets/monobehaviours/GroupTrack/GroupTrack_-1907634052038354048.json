@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Kingpin",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -1907705634195280877
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -1907619770286767763
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1907667984797889672
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1907807180590951568
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

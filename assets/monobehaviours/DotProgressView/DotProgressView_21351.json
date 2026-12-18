@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3398
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25937575936
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16451
+ },
+ "_dotsContainer": {
+  "m_FileID": 0,
+  "m_PathID": 14884
+ },
+ "_dotFilledPrototype": {
+  "m_FileID": 0,
+  "m_PathID": 6416
+ },
+ "_dotEmptyPrototype": {
+  "m_FileID": 0,
+  "m_PathID": 3751
+ }
+}

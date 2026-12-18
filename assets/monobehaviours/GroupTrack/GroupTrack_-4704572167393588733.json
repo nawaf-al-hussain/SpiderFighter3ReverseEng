@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Locomotion",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -4704387839123670380
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4704454729962849754
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4704409392041243139
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4704438086000815079
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4704477418653282899
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4704383223209772410
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

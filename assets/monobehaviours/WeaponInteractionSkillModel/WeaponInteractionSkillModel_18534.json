@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24998051840
+ },
+ "m_Name": "WeaponInteraction Fisk",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "drop_equip_weapon",
+ "skillFamily": 0,
+ "maxCharges": 2,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 2,
+ "useButtonTrigger": 1,
+ "allowRun": 1,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 18538
+ },
+ "extraSearchConfigs": [],
+ "DropAnimation": {
+  "parameterName": "Interaction",
+  "parameterValue": 3
+ },
+ "DropForce": 4.0,
+ "DropVerticalForce": 0.3100000023841858,
+ "PickUpAnimation": {
+  "parameterName": "Interaction",
+  "parameterValue": 0
+ },
+ "PickUpStrangeWeapon": 1
+}

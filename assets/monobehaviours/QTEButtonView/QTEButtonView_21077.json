@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5721
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 118195486720
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "rectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 13415
+ },
+ "icon": {
+  "m_FileID": 0,
+  "m_PathID": 24175
+ },
+ "tapHint": {
+  "m_FileID": 0,
+  "m_PathID": 4324
+ },
+ "tapActiveAnimations": {
+  "m_FileID": 0,
+  "m_PathID": 5495
+ },
+ "canvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16502
+ },
+ "progressImage": {
+  "m_FileID": 0,
+  "m_PathID": 22101
+ },
+ "clickButton": {
+  "m_FileID": 0,
+  "m_PathID": 25674
+ },
+ "animator": {
+  "m_FileID": 0,
+  "m_PathID": 7430
+ },
+ "successAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 654
+ },
+ "failAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 652
+ }
+}

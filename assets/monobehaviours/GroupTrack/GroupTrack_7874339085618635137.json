@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Gangboss",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 7874282308017635689
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874379291468273530
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874493274463779519
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874294885695064395
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874465430402518793
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874435265399918981
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874375187133857234
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874324829244295307
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874483963358130771
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874370678948801191
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874378896682787432
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

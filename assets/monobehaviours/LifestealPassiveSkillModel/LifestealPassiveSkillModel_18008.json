@@ -1,0 +1,78 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 49157242880
+ },
+ "m_Name": "Wolverine_Beast_Lifesteal",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "wolverine_beast_lifesteal",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "healFactor": 0.10000000149011612,
+ "sourceSkills": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17788
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17789
+  }
+ ],
+ "selfEffect": {
+  "m_FileID": 0,
+  "m_PathID": 16730
+ },
+ "rimAmountCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.525146484375,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.11122436821460724,
+    "value": 0.7458057403564453,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "rimDuration": 0.800000011920929
+}

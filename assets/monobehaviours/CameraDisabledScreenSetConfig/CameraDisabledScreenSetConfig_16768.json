@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 160541179904
+ },
+ "m_Name": "CameraDisabledScreenSetConfig",
+ "items": [
+  "ShopPopupViewMediator",
+  "SettingsPopupViewMediator",
+  "DistrictProgressionViewMediator",
+  "HeroesScreenViewMediator",
+  "UnlockChinatownProgressionViewMediator",
+  "UnlockBusinessProgressionViewMediator",
+  "BattlePassScreenViewMediator",
+  "CurrencyUpsellingPopupViewMediator"
+ ]
+}

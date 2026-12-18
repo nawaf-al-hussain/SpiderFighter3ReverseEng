@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -1207849869888044841
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 491890622794301440
+ },
+ "m_Name": "",
+ "_animator": {
+  "m_FileID": 0,
+  "m_PathID": -1207896424760116948
+ },
+ "_navMeshAgent": {
+  "m_FileID": 0,
+  "m_PathID": -1208045809553268094
+ },
+ "_collider": {
+  "m_FileID": 0,
+  "m_PathID": -1208032057082021738
+ },
+ "_state": {}
+}

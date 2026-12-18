@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "RoboHand",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -6391027776108527236
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -6390988463230316730
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6390921522979860072
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6390940458075605721
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6391036670382501304
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6390943623917148471
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6391106543381362709
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6390917729872547325
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6391103201926513325
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6391016972637152108
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6390950071915276875
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

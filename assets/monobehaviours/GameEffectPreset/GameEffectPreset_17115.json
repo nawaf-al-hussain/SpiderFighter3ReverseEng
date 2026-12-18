@@ -1,0 +1,89 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 169349218304
+ },
+ "m_Name": "GameEffectPreset",
+ "zoom": 1,
+ "zoomConfig": {
+  "zoomInDuration": 0.0,
+  "zoomInCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "zoomDuration": 0.0,
+  "zoomOutDuration": 0.0,
+  "zoomOutCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "zoom": -4.0
+ },
+ "slowMotion": 1,
+ "SlowMotionConfig": {
+  "duration": 2.0,
+  "scaleCurve": {
+   "m_Curve": [
+    {
+     "time": 0.000949859619140625,
+     "value": 1.0041618347167969,
+     "inSlope": -4.446303844451904,
+     "outSlope": -4.446303844451904,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 0.20034372806549072,
+     "value": 0.11759614944458008,
+     "inSlope": 0.46205973625183105,
+     "outSlope": 0.46205973625183105,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.26034578680992126
+    },
+    {
+     "time": 1.0,
+     "value": 1.0047852993011475,
+     "inSlope": 2.1028196811676025,
+     "outSlope": 2.1028196811676025,
+     "weightedMode": 0,
+     "inWeight": 0.09947405755519867,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  }
+ },
+ "shake": 0,
+ "shakeIntence": 0.0,
+ "HapticEffectPreset": {
+  "AndroidPreset": {
+   "IsEnabled": 0,
+   "HapticClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "HapticPreset": 0
+  },
+  "IosPreset": {
+   "IsEnabled": 0,
+   "HapticClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "HapticPreset": 0
+  }
+ }
+}

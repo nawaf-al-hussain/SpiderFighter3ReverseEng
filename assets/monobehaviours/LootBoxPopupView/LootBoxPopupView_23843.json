@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4472
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 126500208640
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16426
+ },
+ "_openLootBoxButton": {
+  "m_FileID": 0,
+  "m_PathID": 24212
+ },
+ "_watchAdProcessingButton": {
+  "m_FileID": 0,
+  "m_PathID": 25022
+ },
+ "_cash": {
+  "m_FileID": 0,
+  "m_PathID": 24847
+ },
+ "_resourceIcon": {
+  "m_FileID": 0,
+  "m_PathID": 24595
+ },
+ "_sandHeap": {
+  "m_FileID": 0,
+  "m_PathID": 21632
+ },
+ "_cashRoot": {
+  "m_FileID": 0,
+  "m_PathID": 15291
+ },
+ "_headOffset": {
+  "x": 0.0,
+  "y": 300.0,
+  "z": 0.0
+ }
+}

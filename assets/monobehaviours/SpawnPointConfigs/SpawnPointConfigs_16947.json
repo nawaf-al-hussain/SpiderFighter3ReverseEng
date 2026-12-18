@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 112726114304
+ },
+ "m_Name": "SafeHouse_Event_SpawnPointConfigs",
+ "points": [
+  {
+   "id": "NoirEventMission02_Garage",
+   "position": {
+    "x": 26.1299991607666,
+    "y": 0.0,
+    "z": -14.270000457763672
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "BrandNewDayEvent03_Start",
+   "position": {
+    "x": 29.5,
+    "y": 0.0,
+    "z": -14.5
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  }
+ ]
+}

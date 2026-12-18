@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 121668370432
+ },
+ "m_Name": "SpawnCompanionsSkinnedEffectPreset",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 16651
+ },
+ "effectPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "sandman_air"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 16650
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_lava"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 16652
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_water"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 16653
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_gold"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 16651
+   }
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 112726114304
+ },
+ "m_Name": "SafeHouse_SpawnPointConfigs",
+ "points": [
+  {
+   "id": "NoirEventMission02_01_Interact",
+   "position": {
+    "x": -0.2199999988079071,
+    "y": 0.0,
+    "z": 4.190000057220459
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "NoirEventMission02_02_Interact",
+   "position": {
+    "x": 0.7599999904632568,
+    "y": 0.0,
+    "z": -6.53000020980835
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "NoirEventMission02_03_Interact",
+   "position": {
+    "x": -7.909999847412109,
+    "y": 0.0,
+    "z": 4.050000190734863
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "BrandNewDay_Mission03_TargetPoint",
+   "position": {
+    "x": -2.57794189453125,
+    "y": 0.0,
+    "z": -1.7473888397216797
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  }
+ ]
+}

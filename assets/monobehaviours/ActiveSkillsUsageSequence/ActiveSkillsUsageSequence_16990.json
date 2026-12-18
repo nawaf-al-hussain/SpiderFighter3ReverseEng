@@ -1,0 +1,186 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 85916123136
+ },
+ "m_Name": "ActiveSkillsUsageSequence Wolverine",
+ "skillsExecutionOrderByFamily": [
+  {
+   "SkillFamily": 1,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17812
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17781
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17796
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17788
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17782
+    }
+   ]
+  },
+  {
+   "SkillFamily": 4,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17809
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17821
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17794
+    }
+   ]
+  },
+  {
+   "SkillFamily": 2,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17799
+    }
+   ]
+  },
+  {
+   "SkillFamily": 3,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17820
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17818
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17819
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17817
+    }
+   ]
+  },
+  {
+   "SkillFamily": 5,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17805
+    }
+   ]
+  },
+  {
+   "SkillFamily": 8,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17216
+    }
+   ]
+  },
+  {
+   "SkillFamily": 9,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17215
+    }
+   ]
+  }
+ ],
+ "skillRunsAsSequence": [
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17781
+   },
+   "nextAvailableSkills": []
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17788
+   },
+   "nextAvailableSkills": []
+  }
+ ],
+ "skillInterruptors": [
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17796
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17799
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17781
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17799
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17788
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17799
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17798
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17794
+    }
+   ]
+  }
+ ]
+}

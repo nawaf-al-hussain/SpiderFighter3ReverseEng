@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -1960905423078483655
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6902041283984883712
+ },
+ "m_Name": "",
+ "text": {
+  "m_FileID": 0,
+  "m_PathID": -1960756335441513033
+ },
+ "fontId": {
+  "value": "SingleSleeve_BlueShadowAndOpacity"
+ }
+}

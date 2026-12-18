@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 144871260160
+ },
+ "m_Name": "SuitcaseConfig",
+ "lifeTimeSeconds": 300.0,
+ "disappearDistance": 100,
+ "isAdsEnabled": 1
+}

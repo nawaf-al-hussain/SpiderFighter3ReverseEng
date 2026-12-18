@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Banelings",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -4722248069971533936
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4722086458708953828
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4722294885385259332
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4722185509054906460
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4722238923246740867
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4722132702565060647
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4722130373282526293
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4722176092620989419
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4722073625149353228
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4722047245068078524
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4722036783218869141
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

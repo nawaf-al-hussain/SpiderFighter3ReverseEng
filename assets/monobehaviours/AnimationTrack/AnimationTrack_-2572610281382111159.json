@@ -1,0 +1,746 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5695000981872312320
+ },
+ "m_Name": "Animation Track",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -2572533918345804513
+ },
+ "m_Children": [],
+ "m_Clips": [
+  {
+   "m_Version": 1,
+   "m_Start": 12.18333333333333,
+   "m_ClipIn": 4.896666666666665,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": -2572510969749390728
+   },
+   "m_Duration": 4.2500000000000036,
+   "m_TimeScale": 0.047940237102798995,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": -2572610281382111159
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 0.5500000000000043,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 1,
+   "m_PreExtrapolationMode": 2,
+   "m_PostExtrapolationTime": Infinity,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Cut_Scene_GH_TakeHIts_1"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 9.016666666666667,
+   "m_ClipIn": 2.0427898550724617,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": -2572563664212854898
+   },
+   "m_Duration": 0.7833333333333332,
+   "m_TimeScale": 0.9326086956521739,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": -2572610281382111159
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 0.08333333333333393,
+   "m_BlendOutDuration": 0.31666666666667,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 1,
+   "m_PreExtrapolationMode": 2,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Cut_Scene_GH_TakeHIts_1"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 9.48333333333333,
+   "m_ClipIn": 2.7340625,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": -2572470535854354771
+   },
+   "m_Duration": 0.75,
+   "m_TimeScale": 0.7854166666666691,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": -2572610281382111159
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 0.31666666666667,
+   "m_BlendOutDuration": 0.1666666666666643,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 1,
+   "m_PreExtrapolationMode": 2,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Cut_Scene_GH_TakeHIts_1"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 10.666666666666666,
+   "m_ClipIn": 4.313870056497174,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": -2572433850590158966
+   },
+   "m_Duration": 0.13333333333333108,
+   "m_TimeScale": 2.4705493975494344,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": -2572610281382111159
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 1,
+   "m_PreExtrapolationMode": 2,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Cut_Scene_GH_TakeHIts_1"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 10.8,
+   "m_ClipIn": 4.620753119054243,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": -2572430540461960532
+   },
+   "m_Duration": 1.9333333333333336,
+   "m_TimeScale": 0.27028269781287667,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": -2572610281382111159
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": 0.5500000000000043,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 1,
+   "m_PreExtrapolationMode": 2,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Cut_Scene_GH_TakeHIts_1"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 10.066666666666666,
+   "m_ClipIn": 3.401666666666666,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": -2572429651659812326
+   },
+   "m_Duration": 0.5999999999999996,
+   "m_TimeScale": 1.5203389830508471,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": -2572610281382111159
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 0.1666666666666643,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 1,
+   "m_PreExtrapolationMode": 2,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Cut_Scene_GH_TakeHIts_1"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 8.016666666666667,
+   "m_ClipIn": 1.3095374058327736,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": -2572674760079625135
+   },
+   "m_Duration": 1.083333333333334,
+   "m_TimeScale": 0.5273304989930608,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": -2572610281382111159
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": 0.7833333333333332,
+   "m_BlendOutDuration": 0.08333333333333393,
+   "m_MixInCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 1,
+   "m_PreExtrapolationMode": 2,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Cut_Scene_GH_TakeHIts_1"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 8.016666666666667,
+   "m_ClipIn": 2.0427898550724617,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": -2572596687901548253
+   },
+   "m_Duration": 0.7833333333333332,
+   "m_TimeScale": 0.9326086956521739,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": -2572610281382111159
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": 0.7833333333333332,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 1,
+   "m_PreExtrapolationMode": 2,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 0.0,
+   "m_DisplayName": "Cut_Scene_GH_TakeHIts_1"
+  },
+  {
+   "m_Version": 1,
+   "m_Start": 7.233333333333334,
+   "m_ClipIn": 2.0427898550724617,
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": -2572477568517816899
+   },
+   "m_Duration": 0.7833333333333332,
+   "m_TimeScale": 0.9326086956521739,
+   "m_ParentTrack": {
+    "m_FileID": 0,
+    "m_PathID": -2572610281382111159
+   },
+   "m_EaseInDuration": 0.0,
+   "m_EaseOutDuration": 0.0,
+   "m_BlendInDuration": -1.0,
+   "m_BlendOutDuration": -1.0,
+   "m_MixInCurve": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_MixOutCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "m_BlendInCurveMode": 0,
+   "m_BlendOutCurveMode": 0,
+   "m_ExposedParameterNames": [],
+   "m_AnimationCurves": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Recordable": 0,
+   "m_PostExtrapolationMode": 1,
+   "m_PreExtrapolationMode": 2,
+   "m_PostExtrapolationTime": 0.0,
+   "m_PreExtrapolationTime": 7.233333333333334,
+   "m_DisplayName": "Cut_Scene_GH_TakeHIts_1"
+  }
+ ],
+ "m_Markers": {
+  "m_Objects": []
+ },
+ "m_InfiniteClipPreExtrapolation": 0,
+ "m_InfiniteClipPostExtrapolation": 0,
+ "m_InfiniteClipOffsetPosition": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_InfiniteClipOffsetEulerAngles": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_InfiniteClipTimeOffset": 0.0,
+ "m_InfiniteClipRemoveOffset": 0,
+ "m_InfiniteClipApplyFootIK": 1,
+ "mInfiniteClipLoop": 0,
+ "m_MatchTargetFields": 63,
+ "m_Position": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_EulerAngles": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_AvatarMask": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_ApplyAvatarMask": 1,
+ "m_TrackOffset": 0,
+ "m_InfiniteClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_OpenClipOffsetRotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "w": 1.0
+ },
+ "m_Rotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "w": 1.0
+ },
+ "m_ApplyOffsets": 0
+}

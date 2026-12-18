@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 88097161216
+ },
+ "m_Name": "ServiceData",
+ "privacyUrl": "https://starplay.games/policy.html#PRIVACY_POLICY",
+ "termsUrl": "https://starplay.games/policy.html#TERMS_OF_USE",
+ "cancelSubscriptionUrl": "https://myaccount.google.com/subscriptions",
+ "facebookUrl": "https://www.facebook.com/profile.php?id=100090734658614",
+ "instagramUrl": "https://www.instagram.com/starplaystudios/",
+ "telegramUrl": "https://t.me/starplaygames",
+ "discordUrl": "https://discord.gg/Z8C64QEd",
+ "appstoreUrl": "https://apps.apple.com/us/app/super-fighter-3-open-city/id1659408861",
+ "playmarketUrl": "https://play.google.com/store/apps/details?id=com.starplay.spider.fighter.openworld",
+ "enableGDPRScreen": 0,
+ "countriesWithGDPR": "BY AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE GB",
+ "affiliateToken": "1000l33UD",
+ "appleId": "1558452075",
+ "leaderboardId": ""
+}

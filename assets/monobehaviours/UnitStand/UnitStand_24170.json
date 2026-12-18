@@ -1,0 +1,47 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4103
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 113162321920
+ },
+ "m_Name": "",
+ "standCamera": {
+  "m_FileID": 0,
+  "m_PathID": 7162
+ },
+ "orbitCamera": {
+  "m_FileID": 0,
+  "m_PathID": 20175
+ },
+ "characterRoot": {
+  "m_FileID": 0,
+  "m_PathID": 7097
+ },
+ "halo": {
+  "m_FileID": 0,
+  "m_PathID": 5236
+ },
+ "weaponStyle": 1,
+ "elementsToDeactivate": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3103
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3485
+  }
+ ],
+ "progressionCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 2664
+ },
+ "blackout": {
+  "m_FileID": 0,
+  "m_PathID": 17
+ }
+}

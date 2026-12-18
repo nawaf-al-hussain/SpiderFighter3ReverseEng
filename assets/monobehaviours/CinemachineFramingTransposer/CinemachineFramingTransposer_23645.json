@@ -1,0 +1,47 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3897
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 72309800960
+ },
+ "m_Name": "",
+ "m_TrackedObjectOffset": {
+  "x": 0.0,
+  "y": 2.0,
+  "z": 0.0
+ },
+ "m_LookaheadTime": 0.0,
+ "m_LookaheadSmoothing": 0.0,
+ "m_LookaheadIgnoreY": 0,
+ "m_XDamping": 1.0,
+ "m_YDamping": 1.0,
+ "m_ZDamping": 1.0,
+ "m_TargetMovementOnly": 1,
+ "m_ScreenX": 0.5,
+ "m_ScreenY": 0.5,
+ "m_CameraDistance": 5.0,
+ "m_DeadZoneWidth": 0.0,
+ "m_DeadZoneHeight": 0.0,
+ "m_DeadZoneDepth": 0.0,
+ "m_UnlimitedSoftZone": 0,
+ "m_SoftZoneWidth": 0.800000011920929,
+ "m_SoftZoneHeight": 0.800000011920929,
+ "m_BiasX": 0.0,
+ "m_BiasY": 0.0,
+ "m_CenterOnActivate": 1,
+ "m_GroupFramingMode": 2,
+ "m_AdjustmentMode": 0,
+ "m_GroupFramingSize": 0.800000011920929,
+ "m_MaxDollyIn": 5000.0,
+ "m_MaxDollyOut": 5000.0,
+ "m_MinimumDistance": 1.0,
+ "m_MaximumDistance": 5000.0,
+ "m_MinimumFOV": 3.0,
+ "m_MaximumFOV": 60.0,
+ "m_MinimumOrthoSize": 1.0,
+ "m_MaximumOrthoSize": 5000.0
+}

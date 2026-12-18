@@ -1,0 +1,59 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 115813122048
+ },
+ "m_Name": "ChangeSizeBaseOnUnitState",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "sandman_skin_size_passive_skill",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "SizeByHealthCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.5,
+    "inSlope": 0.5,
+    "outSlope": 0.5,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.5,
+    "outSlope": 0.5,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "BounceDuration": 0.699999988079071,
+ "YOvershoot": 1.350000023841858,
+ "YSquash": 1.0,
+ "SquashTimeFactor": 0.10000000149011612,
+ "StretchTimeFactor": 0.30000001192092896,
+ "HapticPresetType": 5
+}

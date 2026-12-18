@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3545
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 161732362240
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_inAppPriceBlock": {
+  "m_FileID": 0,
+  "m_PathID": 22487
+ },
+ "_resourceBlockView": {
+  "m_FileID": 0,
+  "m_PathID": 20548
+ }
+}

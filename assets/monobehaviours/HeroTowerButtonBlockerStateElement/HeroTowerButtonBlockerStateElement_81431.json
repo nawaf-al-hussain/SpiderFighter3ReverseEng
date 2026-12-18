@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 13852
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 103918075904
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 82583
+ },
+ "DefaultState": {
+  "IsEnabled": 0,
+  "ExceptCompanions": 0
+ },
+ "States": [
+  {
+   "Name": "Without_Sand",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "ExceptCompanions": 0
+   }
+  },
+  {
+   "Name": "Sand_0",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "ExceptCompanions": 0
+   }
+  },
+  {
+   "Name": "Sand_1",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "ExceptCompanions": 0
+   }
+  },
+  {
+   "Name": "Sand_2",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "ExceptCompanions": 0
+   }
+  },
+  {
+   "Name": "Sand_3",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "ExceptCompanions": 0
+   }
+  },
+  {
+   "Name": "Sand_4",
+   "IsDefault": 0,
+   "Data": {
+    "IsEnabled": 1,
+    "ExceptCompanions": 0
+   }
+  }
+ ],
+ "_collider": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

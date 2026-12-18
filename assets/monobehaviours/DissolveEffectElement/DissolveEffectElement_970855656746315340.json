@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 970811629010051369
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3084043301754503168
+ },
+ "m_Name": "",
+ "ParticleSystems": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 970961945889781994
+  }
+ ],
+ "Renderers": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 970807885943625202
+  }
+ ],
+ "LineRenderers": [],
+ "DissolveTime": 5.0,
+ "IsDestroyAfterDissolve": 1
+}

@@ -1,0 +1,101 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "17_SandMan_EndGame_IntroTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 7148971178443620099
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149032313388625557
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149133417350840592
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149028493015156570
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149167586967075372
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149014541046184325
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149027682052214820
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7148971779118678532
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149056395969937928
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149033912229510726
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149070619228113593
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7148995845472096424
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149147475893907793
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149099655224523722
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149047031272861274
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149048557942641950
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149007315088568891
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7148995812701785382
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7149144914296696509
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

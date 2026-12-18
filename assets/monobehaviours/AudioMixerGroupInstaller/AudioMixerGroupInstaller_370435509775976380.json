@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 370601214214343827
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -4625757316799528960
+ },
+ "m_Name": "",
+ "_audioSource": {
+  "m_FileID": 0,
+  "m_PathID": 370677716412466429
+ },
+ "_audioMixerGroupId": {
+  "value": "SFX"
+ }
+}

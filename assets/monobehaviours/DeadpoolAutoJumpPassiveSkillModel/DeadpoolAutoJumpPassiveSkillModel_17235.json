@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 34913386496
+ },
+ "m_Name": "DeadpoolAutoJump",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "deadpool_autoJump",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "minimalVelocityToJump": 10.0,
+ "distanceToEdgeToJump": 3.0,
+ "jumpSkillModel": {
+  "m_FileID": 0,
+  "m_PathID": 17236
+ }
+}

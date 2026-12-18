@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5360
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24914165760
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16359
+ },
+ "contentBlock": {
+  "m_FileID": 0,
+  "m_PathID": 15717
+ },
+ "contentIcon": {
+  "m_FileID": 0,
+  "m_PathID": 24740
+ },
+ "collectedIndicators": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3797
+  }
+ ],
+ "isNextIndicators": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3822
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6487
+  }
+ ],
+ "skillIcon": {
+  "m_FileID": 0,
+  "m_PathID": 19903
+ },
+ "skillName": {
+  "m_FileID": 0,
+  "m_PathID": 25133
+ },
+ "videoPlayerComponent": {
+  "m_FileID": 0,
+  "m_PathID": 20483
+ }
+}

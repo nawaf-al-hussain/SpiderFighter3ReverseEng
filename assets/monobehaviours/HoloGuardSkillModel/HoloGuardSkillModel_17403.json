@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 93113548800
+ },
+ "m_Name": "HoloGuardSkill",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "hacker_girl_holo_guard",
+ "skillFamily": 6,
+ "maxCharges": 1,
+ "chargeCooldown": 10.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 5,
+ "useButtonTrigger": 8,
+ "allowRun": 1,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17804
+ },
+ "extraSearchConfigs": [],
+ "animation": {
+  "parameterName": "Gwen",
+  "parameterValue": 17
+ },
+ "_holoGuard": {
+  "m_FileID": 0,
+  "m_PathID": 17875
+ }
+}

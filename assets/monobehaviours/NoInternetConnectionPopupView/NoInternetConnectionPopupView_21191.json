@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3032
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 84691386368
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "indicator1": {
+  "m_FileID": 0,
+  "m_PathID": 21700
+ },
+ "indicator2": {
+  "m_FileID": 0,
+  "m_PathID": 24016
+ }
+}

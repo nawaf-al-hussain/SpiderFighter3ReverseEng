@@ -1,0 +1,206 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "Captain Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "CaptainEvasion"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17170
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapFatality"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17171
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapDashEscape"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17190
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapShieldRain"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17194
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapBouncingShield"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17193
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapPowerSplash"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17162
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapGrandFatality"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17181
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapThrowShield"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17196
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapLightningHammer"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17183
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapStormHammer"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17185
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapStormSpreader"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17855
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "CapAccelerator"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17859
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

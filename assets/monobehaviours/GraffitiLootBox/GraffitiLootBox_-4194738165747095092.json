@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -4194811002766505231
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4822257313135984640
+ },
+ "m_Name": "",
+ "_id": 11,
+ "_colliders": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4194805883259491203
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4194782579528306640
+  }
+ ],
+ "_blockersVisual": [],
+ "_collectedStateGameObjects": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4194672374386851466
+  }
+ ],
+ "_notCollectedStateGameObjects": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4194558522253008605
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4194816996739055529
+  }
+ ],
+ "_graffitiConfig": {
+  "m_FileID": 2,
+  "m_PathID": 8695427768222901659
+ },
+ "_collider": {
+  "m_FileID": 0,
+  "m_PathID": -4194782579528306640
+ },
+ "_beacon": {
+  "m_FileID": 0,
+  "m_PathID": -4194804187246351895
+ },
+ "_completeVFXPrefab": {
+  "m_FileID": 2,
+  "m_PathID": -294031721207441494
+ },
+ "_completeVFXAnchor": {
+  "m_FileID": 0,
+  "m_PathID": -4194549483688606043
+ },
+ "_spawnVFXtimes": 3,
+ "_vfxScale": 5,
+ "_graffitiSprite": {
+  "m_FileID": 3,
+  "m_PathID": 6249199637653093467
+ },
+ "_tagSprite": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

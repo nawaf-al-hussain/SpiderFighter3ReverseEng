@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28739371008
+ },
+ "m_Name": "Add_BodySize_4",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "Add_BodySize_4",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "_simpleStats": [
+  {
+   "simpleStatId": {
+    "value": "BodySizeSimpleStat"
+   },
+   "value": 4.0
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3290
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 75782684672
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_gadgetUpgradeView": {
+  "m_FileID": 0,
+  "m_PathID": 24569
+ },
+ "_gadgetDetailsView": {
+  "m_FileID": 0,
+  "m_PathID": 21348
+ },
+ "_gadgetFamilySelectView": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 25128
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24384
+  }
+ ]
+}

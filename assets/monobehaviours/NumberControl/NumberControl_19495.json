@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2101
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 50818187264
+ },
+ "m_Name": "SR_",
+ "SelectionModeToggle": {
+  "m_FileID": 0,
+  "m_PathID": 19344
+ },
+ "DisableOnReadOnly": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2104
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2106
+  }
+ ],
+ "DownNumberButton": {
+  "m_FileID": 0,
+  "m_PathID": 19561
+ },
+ "NumberSpinner": {
+  "m_FileID": 0,
+  "m_PathID": 19559
+ },
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 19555
+ },
+ "UpNumberButton": {
+  "m_FileID": 0,
+  "m_PathID": 19562
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "04_Fall_StriderTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343326160669569777
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343427928563274695
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343470184044111651
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343298609639062313
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343408493282301920
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343509277264094724
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343442975022339219
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

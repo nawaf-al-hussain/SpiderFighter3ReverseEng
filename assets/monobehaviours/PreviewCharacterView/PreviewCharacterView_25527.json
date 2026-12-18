@@ -1,0 +1,359 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4361
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 102441680896
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "nameObtainLabel": {
+  "m_FileID": 0,
+  "m_PathID": 25313
+ },
+ "nameAvailableLabel": {
+  "m_FileID": 0,
+  "m_PathID": 24791
+ },
+ "descriptionObtainLabel": {
+  "m_FileID": 0,
+  "m_PathID": 21332
+ },
+ "descriptionAvailableLabel": {
+  "m_FileID": 0,
+  "m_PathID": 20716
+ },
+ "stateAvailableLabel": {
+  "m_FileID": 0,
+  "m_PathID": 23350
+ },
+ "stateAvailableParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 20201
+ },
+ "videoPlayerComponent": {
+  "m_FileID": 0,
+  "m_PathID": 20170
+ },
+ "obtainObjects": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 4561
+  }
+ ],
+ "unlockBoost": {
+  "m_FileID": 0,
+  "m_PathID": 21432
+ },
+ "boostButton": {
+  "m_FileID": 0,
+  "m_PathID": 22830
+ },
+ "boostProcessingButton": {
+  "m_FileID": 0,
+  "m_PathID": 21792
+ },
+ "adsNotCollected": {
+  "m_FileID": 0,
+  "m_PathID": 3383
+ },
+ "adsCollected": {
+  "m_FileID": 0,
+  "m_PathID": 4800
+ },
+ "adsTimer": {
+  "m_FileID": 0,
+  "m_PathID": 23032
+ },
+ "percentText": {
+  "m_FileID": 0,
+  "m_PathID": 24287
+ },
+ "percentScale": {
+  "x": 1.5,
+  "y": 1.5,
+  "z": 1.5
+ },
+ "scaleDuration": 0.25,
+ "disappearDuration": 0.4000000059604645,
+ "battlePassPremiumPriceView": {
+  "m_FileID": 0,
+  "m_PathID": 20391
+ },
+ "battlePassFreeStateString": {
+  "mTerm": "battle_pass/GetPremiumBattlePass",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "battlePassPremiumStateString": {
+  "mTerm": "battle_pass/GetOnLevelTitle",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "battlePassButton": {
+  "m_FileID": 0,
+  "m_PathID": 21123
+ },
+ "battlePassFreeButton": {
+  "m_FileID": 0,
+  "m_PathID": 21661
+ },
+ "battlePassFreeText": {
+  "m_FileID": 0,
+  "m_PathID": 25736
+ },
+ "battlePassFreeParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 24427
+ },
+ "battlePassPremiumButton": {
+  "m_FileID": 0,
+  "m_PathID": 24121
+ },
+ "battlePassPremiumText": {
+  "m_FileID": 0,
+  "m_PathID": 25698
+ },
+ "battlePassPremiumParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 21276
+ },
+ "battlePassButtonLevelString": {
+  "mTerm": "battle_pass/GetOnLevelButton",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "findInWorldButton": {
+  "m_FileID": 0,
+  "m_PathID": 20810
+ },
+ "buttonText": {
+  "m_FileID": 0,
+  "m_PathID": 25065
+ },
+ "buttonImage": {
+  "m_FileID": 0,
+  "m_PathID": 25729
+ },
+ "characterSelectionObjects": [
+  {
+   "characterId": {
+    "value": "IronMan"
+   },
+   "gameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2702
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 3383
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6745
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 3255
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2938
+    }
+   ]
+  },
+  {
+   "characterId": {
+    "value": "Hulk"
+   },
+   "gameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 2702
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 3383
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6745
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 3255
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2938
+    }
+   ]
+  },
+  {
+   "characterId": {
+    "value": "Sandman"
+   },
+   "gameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 3880
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6745
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2702
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2938
+    }
+   ]
+  },
+  {
+   "characterId": {
+    "value": "Wolverine"
+   },
+   "gameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 3880
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6745
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2702
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2938
+    }
+   ]
+  },
+  {
+   "characterId": {
+    "value": "Venom"
+   },
+   "gameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 3880
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6745
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2702
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2938
+    }
+   ]
+  },
+  {
+   "characterId": {
+    "value": "Captain"
+   },
+   "gameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 6745
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2702
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2938
+    }
+   ]
+  },
+  {
+   "characterId": {
+    "value": "Deadpool"
+   },
+   "gameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 6745
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2702
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2938
+    }
+   ]
+  },
+  {
+   "characterId": {
+    "value": "HackerGirl"
+   },
+   "gameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 3880
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6745
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2702
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2938
+    }
+   ]
+  },
+  {
+   "characterId": {
+    "value": "Spider_BND"
+   },
+   "gameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 3880
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6745
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2702
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 2938
+    }
+   ]
+  }
+ ]
+}

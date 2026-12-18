@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 90647298048
+ },
+ "m_Name": "Wolverine_HealthBoost",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "wolverine_health_boost",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "baseHealth": 0,
+ "changedHealth": 0,
+ "useMultiplier": 1,
+ "healthMultiplier": 2.0
+}

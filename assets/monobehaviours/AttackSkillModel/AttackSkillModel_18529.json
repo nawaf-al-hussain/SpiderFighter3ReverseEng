@@ -1,0 +1,55 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 117994160128
+ },
+ "m_Name": "AttacksPreset_PunchUppercutSlow_attackSkill Fisk",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "AttacksPreset_PunchUppercutSlow",
+ "skillFamily": 1,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 2,
+ "useButtonTrigger": 1,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 18537
+ },
+ "extraSearchConfigs": [],
+ "usageRange": {
+  "x": 0.0,
+  "y": 0.699999988079071
+ },
+ "continueFirstAttack": 0,
+ "finalAttackDuration": 0.0,
+ "combo": {
+  "m_FileID": 0,
+  "m_PathID": 18522
+ }
+}

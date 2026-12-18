@@ -1,0 +1,4117 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -1911189148971040768
+ },
+ "m_Name": "RoadsMask_Business_Mission_Path",
+ "roadsMask": [
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "laneAvailabilityMask": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "connectorMask": [
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "laneConnectionMasks": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "laneConnectionMasks": []
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "roadLanesConnectionMasks": [
+    {
+     "laneConnectionMasks": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}

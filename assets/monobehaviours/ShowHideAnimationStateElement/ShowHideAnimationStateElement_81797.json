@@ -1,0 +1,121 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 19166
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 92643786752
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 82583
+ },
+ "DefaultState": {
+  "IsShow": 0
+ },
+ "States": [
+  {
+   "Name": "Without_Sand",
+   "IsDefault": 1,
+   "Data": {
+    "IsShow": 0
+   }
+  },
+  {
+   "Name": "Sand_0",
+   "IsDefault": 1,
+   "Data": {
+    "IsShow": 0
+   }
+  },
+  {
+   "Name": "Sand_1",
+   "IsDefault": 1,
+   "Data": {
+    "IsShow": 0
+   }
+  },
+  {
+   "Name": "Sand_2",
+   "IsDefault": 1,
+   "Data": {
+    "IsShow": 0
+   }
+  },
+  {
+   "Name": "Sand_3",
+   "IsDefault": 1,
+   "Data": {
+    "IsShow": 0
+   }
+  },
+  {
+   "Name": "Sand_4",
+   "IsDefault": 0,
+   "Data": {
+    "IsShow": 1
+   }
+  }
+ ],
+ "Objects": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 78868
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 78413
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 82328
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 82555
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81396
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 78563
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 82859
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81175
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 77708
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81714
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 80540
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81492
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 78444
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81378
+  }
+ ]
+}

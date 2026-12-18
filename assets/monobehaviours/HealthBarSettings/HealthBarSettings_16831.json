@@ -1,0 +1,3143 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 153259868160
+ },
+ "m_Name": "HealthBarSettings",
+ "player": {
+  "healthPattern": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 0.43925195932388306,
+     "outSlope": 0.43925195932388306,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.07907743006944656
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 1.6127642393112183,
+     "outSlope": 1.6127642393112183,
+     "weightedMode": 0,
+     "inWeight": 0.028839707374572754,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "playInitializeAnimation": 1,
+  "initializeAnimation": {
+   "animationDuration": 0.800000011920929,
+   "color": {
+    "key0": {
+     "r": 0.16470588743686676,
+     "g": 0.6431372761726379,
+     "b": 0.125490203499794,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 0.2862745225429535,
+     "g": 0.8509804010391235,
+     "b": 0.21960784494876862,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   },
+   "fillHealthPattern": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.43925195932388306,
+      "outSlope": 0.43925195932388306,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.07907743006944656
+     },
+     {
+      "time": 0.8510729670524597,
+      "value": 0.9885950088500977,
+      "inSlope": 2.2821857929229736,
+      "outSlope": 0.07658106833696365,
+      "weightedMode": 0,
+      "inWeight": 0.03357182815670967,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.07658106833696365,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "panelScale": {
+    "x": 0.20000000298023224,
+    "y": 0.20000000298023224,
+    "z": 0.20000000298023224
+   },
+   "scalePattern": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7983839511871338,
+      "value": 0.006390643306076527,
+      "inSlope": 0.006038788240402937,
+      "outSlope": 0.006038788240402937,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.24150343239307404
+     },
+     {
+      "time": 0.8501986265182495,
+      "value": 2.498878240585327,
+      "inSlope": -4.147161960601807,
+      "outSlope": -4.147161960601807,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.2133696973323822
+     },
+     {
+      "time": 1.000304102897644,
+      "value": -0.5101718306541443,
+      "inSlope": -16.275388717651367,
+      "outSlope": -0.1337919384241104,
+      "weightedMode": 0,
+      "inWeight": 0.06974641233682632,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "separatorScale": {
+    "x": 1.5,
+    "y": 0.6399999856948853,
+    "z": 0.0
+   },
+   "separatorScalePattern": {
+    "m_Curve": [
+     {
+      "time": 0.003294892841950059,
+      "value": -0.0018281536176800728,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.10708402097225189,
+      "value": 0.998171865940094,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7990115284919739,
+      "value": 0.9926874041557312,
+      "inSlope": -0.02438877895474434,
+      "outSlope": -0.02438877895474434,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0065897703170776,
+      "value": -0.0018281536176800728,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   }
+  },
+  "defaultAlpha": 0.0,
+  "takeHitAlpha": 1.0,
+  "impactMainDuration": 0.20000000298023224,
+  "impactDelay": 0.5,
+  "impactShowDuration": 0.30000001192092896,
+  "separatorScale": {
+   "x": 1.5,
+   "y": 0.6399999856948853,
+   "z": 0.0
+  },
+  "healthBarScale": {
+   "x": 1.350000023841858,
+   "y": 1.350000023841858,
+   "z": 1.0
+  },
+  "separatorScalePattern": {
+   "m_Curve": [
+    {
+     "time": -0.0018022959120571613,
+     "value": -0.0025070304982364178,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 0.03390170633792877,
+     "value": 1.0013701915740967,
+     "inSlope": -7.206954614957795e-05,
+     "outSlope": -7.206954614957795e-05,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.030929844826459885
+    },
+    {
+     "time": 0.8104735016822815,
+     "value": 0.9981149435043335,
+     "inSlope": -0.02545221522450447,
+     "outSlope": -2.059098482131958,
+     "weightedMode": 0,
+     "inWeight": 0.09497124701738358,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 0.9949604272842407,
+     "value": 0.004615189507603645,
+     "inSlope": -2.184272289276123,
+     "outSlope": -0.5934855341911316,
+     "weightedMode": 0,
+     "inWeight": 0.07297813147306442,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "healthColor": {
+   "key0": {
+    "r": 0.16470588743686676,
+    "g": 0.6431372761726379,
+    "b": 0.125490203499794,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.2862745225429535,
+    "g": 0.8509804010391235,
+    "b": 0.21960784494876862,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "healthImpactColor": {
+   "key0": {
+    "r": 0.5215686559677124,
+    "g": 0.0,
+    "b": 0.09803921729326248,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.5215686559677124,
+    "g": 0.0,
+    "b": 0.09803921729326248,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "lowHealthAnimation": {
+   "isActive": 1,
+   "healthCondition": 0.30000001192092896,
+   "blinkDuration": 0.5,
+   "colorLoop": {
+    "key0": {
+     "r": 0.16470588743686676,
+     "g": 0.6431372761726379,
+     "b": 0.125490203499794,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 0.686274528503418,
+     "g": 0.027450980618596077,
+     "b": 0.14509804546833038,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.686274528503418,
+     "g": 0.027450980618596077,
+     "b": 0.14509804546833038,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.16470588743686676,
+     "g": 0.6431372761726379,
+     "b": 0.125490203499794,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 13107,
+    "ctime2": 26214,
+    "ctime3": 65535,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 4,
+    "m_NumAlphaKeys": 2
+   }
+  },
+  "lowHealthValue": 0.30000001192092896,
+  "lowHealthAlphaValue": 1.0,
+  "distanceToHide": 100.0
+ },
+ "enemy": {
+  "healthPattern": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 0.9709780812263489,
+     "outSlope": 0.9709780812263489,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.07907743006944656
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 0.967421293258667,
+     "outSlope": 0.967421293258667,
+     "weightedMode": 0,
+     "inWeight": 0.0642504096031189,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "playInitializeAnimation": 0,
+  "initializeAnimation": {
+   "animationDuration": 0.0,
+   "color": {
+    "key0": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   },
+   "fillHealthPattern": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "panelScale": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "scalePattern": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "separatorScale": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "separatorScalePattern": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   }
+  },
+  "defaultAlpha": 0.0,
+  "takeHitAlpha": 1.0,
+  "impactMainDuration": 0.20000000298023224,
+  "impactDelay": 0.5,
+  "impactShowDuration": 0.30000001192092896,
+  "separatorScale": {
+   "x": 1.5,
+   "y": 0.6399999856948853,
+   "z": 0.0
+  },
+  "healthBarScale": {
+   "x": 1.0,
+   "y": 1.0,
+   "z": 1.0
+  },
+  "separatorScalePattern": {
+   "m_Curve": [
+    {
+     "time": -0.0018022959120571613,
+     "value": -0.0025070304982364178,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 0.020721927285194397,
+     "value": 0.9958845973014832,
+     "inSlope": -7.206954614957795e-05,
+     "outSlope": -7.206954614957795e-05,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.030929844826459885
+    },
+    {
+     "time": 0.790695071220398,
+     "value": 0.9907986521720886,
+     "inSlope": -0.051333047449588776,
+     "outSlope": -2.059098482131958,
+     "weightedMode": 0,
+     "inWeight": 0.09485199302434921,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 0.9949604272842407,
+     "value": 0.004615189507603645,
+     "inSlope": -2.184272289276123,
+     "outSlope": -0.5934855341911316,
+     "weightedMode": 0,
+     "inWeight": 0.07297813147306442,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "healthColor": {
+   "key0": {
+    "r": 0.686274528503418,
+    "g": 0.027450980618596077,
+    "b": 0.14509804546833038,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.9215686321258545,
+    "g": 0.21960784494876862,
+    "b": 0.3450980484485626,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "healthImpactColor": {
+   "key0": {
+    "r": 0.5215686559677124,
+    "g": 0.0,
+    "b": 0.09803921729326248,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.5215686559677124,
+    "g": 0.0,
+    "b": 0.09803921729326248,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "lowHealthAnimation": {
+   "isActive": 0,
+   "healthCondition": 0.0,
+   "blinkDuration": 0.0,
+   "colorLoop": {
+    "key0": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   }
+  },
+  "lowHealthValue": 0.9900000095367432,
+  "lowHealthAlphaValue": 0.5,
+  "distanceToHide": 20.0
+ },
+ "enemyShield": {
+  "healthPattern": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 0.9709780812263489,
+     "outSlope": 0.9709780812263489,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.07907743006944656
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 0.967421293258667,
+     "outSlope": 0.967421293258667,
+     "weightedMode": 0,
+     "inWeight": 0.0642504096031189,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "playInitializeAnimation": 0,
+  "initializeAnimation": {
+   "animationDuration": 0.0,
+   "color": {
+    "key0": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   },
+   "fillHealthPattern": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "panelScale": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "scalePattern": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "separatorScale": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "separatorScalePattern": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   }
+  },
+  "defaultAlpha": 0.0,
+  "takeHitAlpha": 1.0,
+  "impactMainDuration": 0.20000000298023224,
+  "impactDelay": 0.5,
+  "impactShowDuration": 0.30000001192092896,
+  "separatorScale": {
+   "x": 1.5,
+   "y": 0.6399999856948853,
+   "z": 0.0
+  },
+  "healthBarScale": {
+   "x": 1.0,
+   "y": 1.0,
+   "z": 1.0
+  },
+  "separatorScalePattern": {
+   "m_Curve": [
+    {
+     "time": -0.0018022959120571613,
+     "value": -0.0025070304982364178,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 0.020721927285194397,
+     "value": 0.9958845973014832,
+     "inSlope": -7.206954614957795e-05,
+     "outSlope": -7.206954614957795e-05,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.030929844826459885
+    },
+    {
+     "time": 0.790695071220398,
+     "value": 0.9907986521720886,
+     "inSlope": -0.051333047449588776,
+     "outSlope": -2.059098482131958,
+     "weightedMode": 0,
+     "inWeight": 0.09485199302434921,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 0.9949604272842407,
+     "value": 0.004615189507603645,
+     "inSlope": -2.184272289276123,
+     "outSlope": -0.5934855341911316,
+     "weightedMode": 0,
+     "inWeight": 0.07297813147306442,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "healthColor": {
+   "key0": {
+    "r": 0.16470588743686676,
+    "g": 0.7137255072593689,
+    "b": 0.8274510502815247,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.34117648005485535,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "healthImpactColor": {
+   "key0": {
+    "r": 0.0,
+    "g": 0.250980406999588,
+    "b": 0.2549019753932953,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.0,
+    "g": 0.2392157018184662,
+    "b": 0.24705883860588074,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "lowHealthAnimation": {
+   "isActive": 0,
+   "healthCondition": 0.0,
+   "blinkDuration": 0.0,
+   "colorLoop": {
+    "key0": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   }
+  },
+  "lowHealthValue": 1.100000023841858,
+  "lowHealthAlphaValue": 1.0,
+  "distanceToHide": 20.0
+ },
+ "car": {
+  "healthPattern": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 0.9709780812263489,
+     "outSlope": 0.9709780812263489,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.07907743006944656
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 0.967421293258667,
+     "outSlope": 0.967421293258667,
+     "weightedMode": 0,
+     "inWeight": 0.0642504096031189,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "playInitializeAnimation": 0,
+  "initializeAnimation": {
+   "animationDuration": 0.0,
+   "color": {
+    "key0": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   },
+   "fillHealthPattern": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "panelScale": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "scalePattern": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "separatorScale": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "separatorScalePattern": {
+    "m_Curve": [],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   }
+  },
+  "defaultAlpha": 0.0,
+  "takeHitAlpha": 1.0,
+  "impactMainDuration": 0.20000000298023224,
+  "impactDelay": 0.5,
+  "impactShowDuration": 0.30000001192092896,
+  "separatorScale": {
+   "x": 1.5,
+   "y": 0.6399999856948853,
+   "z": 0.0
+  },
+  "healthBarScale": {
+   "x": 1.0,
+   "y": 1.0,
+   "z": 1.0
+  },
+  "separatorScalePattern": {
+   "m_Curve": [
+    {
+     "time": -0.0018022959120571613,
+     "value": -0.0025070304982364178,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 0.020721927285194397,
+     "value": 0.9958845973014832,
+     "inSlope": -7.206954614957795e-05,
+     "outSlope": -7.206954614957795e-05,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.030929844826459885
+    },
+    {
+     "time": 0.790695071220398,
+     "value": 0.9907986521720886,
+     "inSlope": -0.051333047449588776,
+     "outSlope": -2.059098482131958,
+     "weightedMode": 0,
+     "inWeight": 0.09485199302434921,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 0.9949604272842407,
+     "value": 0.004615189507603645,
+     "inSlope": -2.184272289276123,
+     "outSlope": -0.5934855341911316,
+     "weightedMode": 0,
+     "inWeight": 0.07297813147306442,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "healthColor": {
+   "key0": {
+    "r": 0.686274528503418,
+    "g": 0.027450980618596077,
+    "b": 0.14509804546833038,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.9215686321258545,
+    "g": 0.21960784494876862,
+    "b": 0.3450980484485626,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "healthImpactColor": {
+   "key0": {
+    "r": 0.5215686559677124,
+    "g": 0.0,
+    "b": 0.09803921729326248,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.5215686559677124,
+    "g": 0.0,
+    "b": 0.09803921729326248,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "lowHealthAnimation": {
+   "isActive": 0,
+   "healthCondition": 0.0,
+   "blinkDuration": 0.0,
+   "colorLoop": {
+    "key0": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   }
+  },
+  "lowHealthValue": 0.9900000095367432,
+  "lowHealthAlphaValue": 0.5,
+  "distanceToHide": 100.0
+ },
+ "character": {
+  "healthPattern": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 0.43925195932388306,
+     "outSlope": 0.43925195932388306,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.07907743006944656
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 1.6127642393112183,
+     "outSlope": 1.6127642393112183,
+     "weightedMode": 0,
+     "inWeight": 0.028839707374572754,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "playInitializeAnimation": 1,
+  "initializeAnimation": {
+   "animationDuration": 0.800000011920929,
+   "color": {
+    "key0": {
+     "r": 0.16470588743686676,
+     "g": 0.6431372761726379,
+     "b": 0.125490203499794,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 0.2862745225429535,
+     "g": 0.8509804010391235,
+     "b": 0.21960784494876862,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   },
+   "fillHealthPattern": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.43925195932388306,
+      "outSlope": 0.43925195932388306,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.07907743006944656
+     },
+     {
+      "time": 0.8510729670524597,
+      "value": 0.9885950088500977,
+      "inSlope": 2.2821857929229736,
+      "outSlope": 0.07658106833696365,
+      "weightedMode": 0,
+      "inWeight": 0.03357182815670967,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.07658106833696365,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "panelScale": {
+    "x": 0.20000000298023224,
+    "y": 0.20000000298023224,
+    "z": 0.20000000298023224
+   },
+   "scalePattern": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7983839511871338,
+      "value": 0.006390643306076527,
+      "inSlope": 0.006038788240402937,
+      "outSlope": 0.006038788240402937,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.24150343239307404
+     },
+     {
+      "time": 0.8501986265182495,
+      "value": 2.498878240585327,
+      "inSlope": -4.147161960601807,
+      "outSlope": -4.147161960601807,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.2133696973323822
+     },
+     {
+      "time": 1.000304102897644,
+      "value": -0.5101718306541443,
+      "inSlope": -16.275388717651367,
+      "outSlope": -0.1337919384241104,
+      "weightedMode": 0,
+      "inWeight": 0.06974641233682632,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "separatorScale": {
+    "x": 1.5,
+    "y": 0.6399999856948853,
+    "z": 0.0
+   },
+   "separatorScalePattern": {
+    "m_Curve": [
+     {
+      "time": 0.003294892841950059,
+      "value": -0.0018281536176800728,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.10708402097225189,
+      "value": 0.998171865940094,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7990115284919739,
+      "value": 0.9926874041557312,
+      "inSlope": -0.02438877895474434,
+      "outSlope": -0.02438877895474434,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0065897703170776,
+      "value": -0.0018281536176800728,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   }
+  },
+  "defaultAlpha": 0.0,
+  "takeHitAlpha": 1.0,
+  "impactMainDuration": 0.20000000298023224,
+  "impactDelay": 0.5,
+  "impactShowDuration": 0.30000001192092896,
+  "separatorScale": {
+   "x": 1.5,
+   "y": 0.6399999856948853,
+   "z": 0.0
+  },
+  "healthBarScale": {
+   "x": 1.0,
+   "y": 1.0,
+   "z": 1.0
+  },
+  "separatorScalePattern": {
+   "m_Curve": [
+    {
+     "time": -0.0018022959120571613,
+     "value": -0.0025070304982364178,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 0.03390170633792877,
+     "value": 1.0013701915740967,
+     "inSlope": -7.206954614957795e-05,
+     "outSlope": -7.206954614957795e-05,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.030929844826459885
+    },
+    {
+     "time": 0.8104735016822815,
+     "value": 0.9981149435043335,
+     "inSlope": -0.02545221522450447,
+     "outSlope": -2.059098482131958,
+     "weightedMode": 0,
+     "inWeight": 0.09497124701738358,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 0.9949604272842407,
+     "value": 0.004615189507603645,
+     "inSlope": -2.184272289276123,
+     "outSlope": -0.5934855341911316,
+     "weightedMode": 0,
+     "inWeight": 0.07297813147306442,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "healthColor": {
+   "key0": {
+    "r": 0.16470588743686676,
+    "g": 0.6431372761726379,
+    "b": 0.125490203499794,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.2862745225429535,
+    "g": 0.8509804010391235,
+    "b": 0.21960784494876862,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "healthImpactColor": {
+   "key0": {
+    "r": 0.5215686559677124,
+    "g": 0.0,
+    "b": 0.09803921729326248,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.5215686559677124,
+    "g": 0.0,
+    "b": 0.09803921729326248,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "lowHealthAnimation": {
+   "isActive": 1,
+   "healthCondition": 0.30000001192092896,
+   "blinkDuration": 0.5,
+   "colorLoop": {
+    "key0": {
+     "r": 0.686274528503418,
+     "g": 0.027450980618596077,
+     "b": 0.14509804546833038,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 0.9215686321258545,
+     "g": 0.21960784494876862,
+     "b": 0.3450980484485626,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   }
+  },
+  "lowHealthValue": 0.30000001192092896,
+  "lowHealthAlphaValue": 1.0,
+  "distanceToHide": 100.0
+ },
+ "companion": {
+  "healthPattern": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 0.43925195932388306,
+     "outSlope": 0.43925195932388306,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.07907743006944656
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 1.6127642393112183,
+     "outSlope": 1.6127642393112183,
+     "weightedMode": 0,
+     "inWeight": 0.028839707374572754,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "playInitializeAnimation": 0,
+  "initializeAnimation": {
+   "animationDuration": 0.800000011920929,
+   "color": {
+    "key0": {
+     "r": 0.16470588743686676,
+     "g": 0.6431372761726379,
+     "b": 0.125490203499794,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 0.2862745225429535,
+     "g": 0.8509804010391235,
+     "b": 0.21960784494876862,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   },
+   "fillHealthPattern": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.43925195932388306,
+      "outSlope": 0.43925195932388306,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.07907743006944656
+     },
+     {
+      "time": 0.8510729670524597,
+      "value": 0.9885950088500977,
+      "inSlope": 2.2821857929229736,
+      "outSlope": 0.07658106833696365,
+      "weightedMode": 0,
+      "inWeight": 0.03357182815670967,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.07658106833696365,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "panelScale": {
+    "x": 0.20000000298023224,
+    "y": 0.20000000298023224,
+    "z": 0.20000000298023224
+   },
+   "scalePattern": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7983839511871338,
+      "value": 0.006390643306076527,
+      "inSlope": 0.006038788240402937,
+      "outSlope": 0.006038788240402937,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.24150343239307404
+     },
+     {
+      "time": 0.8501986265182495,
+      "value": 2.498878240585327,
+      "inSlope": -4.147161960601807,
+      "outSlope": -4.147161960601807,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.2133696973323822
+     },
+     {
+      "time": 1.000304102897644,
+      "value": -0.5101718306541443,
+      "inSlope": -16.275388717651367,
+      "outSlope": -0.1337919384241104,
+      "weightedMode": 0,
+      "inWeight": 0.06974641233682632,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "separatorScale": {
+    "x": 1.5,
+    "y": 0.6399999856948853,
+    "z": 0.0
+   },
+   "separatorScalePattern": {
+    "m_Curve": [
+     {
+      "time": 0.003294892841950059,
+      "value": -0.0018281536176800728,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.10708402097225189,
+      "value": 0.998171865940094,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7990115284919739,
+      "value": 0.9926874041557312,
+      "inSlope": -0.02438877895474434,
+      "outSlope": -0.02438877895474434,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0065897703170776,
+      "value": -0.0018281536176800728,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   }
+  },
+  "defaultAlpha": 1.0,
+  "takeHitAlpha": 1.0,
+  "impactMainDuration": 0.20000000298023224,
+  "impactDelay": 0.5,
+  "impactShowDuration": 0.30000001192092896,
+  "separatorScale": {
+   "x": 1.5,
+   "y": 0.6399999856948853,
+   "z": 0.0
+  },
+  "healthBarScale": {
+   "x": 1.0,
+   "y": 1.0,
+   "z": 1.0
+  },
+  "separatorScalePattern": {
+   "m_Curve": [
+    {
+     "time": -0.0018022959120571613,
+     "value": -0.0025070304982364178,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 0.03390170633792877,
+     "value": 1.0013701915740967,
+     "inSlope": -7.206954614957795e-05,
+     "outSlope": -7.206954614957795e-05,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.030929844826459885
+    },
+    {
+     "time": 0.8104735016822815,
+     "value": 0.9981149435043335,
+     "inSlope": -0.02545221522450447,
+     "outSlope": -2.059098482131958,
+     "weightedMode": 0,
+     "inWeight": 0.09497124701738358,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 0.9949604272842407,
+     "value": 0.004615189507603645,
+     "inSlope": -2.184272289276123,
+     "outSlope": -0.5934855341911316,
+     "weightedMode": 0,
+     "inWeight": 0.07297813147306442,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "healthColor": {
+   "key0": {
+    "r": 0.16470588743686676,
+    "g": 0.6431372761726379,
+    "b": 0.125490203499794,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.2862745225429535,
+    "g": 0.8509804010391235,
+    "b": 0.21960784494876862,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "healthImpactColor": {
+   "key0": {
+    "r": 0.5215686559677124,
+    "g": 0.0,
+    "b": 0.09803921729326248,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 0.5215686559677124,
+    "g": 0.0,
+    "b": 0.09803921729326248,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "lowHealthAnimation": {
+   "isActive": 1,
+   "healthCondition": 0.30000001192092896,
+   "blinkDuration": 0.5,
+   "colorLoop": {
+    "key0": {
+     "r": 0.686274528503418,
+     "g": 0.027450980618596077,
+     "b": 0.14509804546833038,
+     "a": 1.0
+    },
+    "key1": {
+     "r": 0.9215686321258545,
+     "g": 0.21960784494876862,
+     "b": 0.3450980484485626,
+     "a": 1.0
+    },
+    "key2": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key3": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key4": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key5": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key6": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "key7": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0
+    },
+    "ctime0": 0,
+    "ctime1": 65535,
+    "ctime2": 0,
+    "ctime3": 0,
+    "ctime4": 0,
+    "ctime5": 0,
+    "ctime6": 0,
+    "ctime7": 0,
+    "atime0": 0,
+    "atime1": 65535,
+    "atime2": 0,
+    "atime3": 0,
+    "atime4": 0,
+    "atime5": 0,
+    "atime6": 0,
+    "atime7": 0,
+    "m_Mode": 0,
+    "m_ColorSpace": -1,
+    "m_NumColorKeys": 2,
+    "m_NumAlphaKeys": 2
+   }
+  },
+  "lowHealthValue": 0.30000001192092896,
+  "lowHealthAlphaValue": 1.0,
+  "distanceToHide": 40.0
+ },
+ "elite": {
+  "portraits": [
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18567
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1384
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18558
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1029
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18581
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1451
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18586
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1168
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18576
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1381
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18353
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1228
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18354
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1267
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18355
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1381
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18356
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 931
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18357
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1461
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18358
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1228
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18359
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1267
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18360
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1381
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18361
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 931
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18362
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1461
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18363
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1461
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18364
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1228
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18365
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1267
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18366
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1381
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18367
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 931
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18368
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1461
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18369
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1461
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18276
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1404
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18663
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 949
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18662
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 949
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18568
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1553
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18569
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1553
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18580
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1451
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18218
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1035
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18227
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1291
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18235
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 947
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18248
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 759
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18240
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 949
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18227
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1291
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18559
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1029
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18582
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1451
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18298
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 788
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18300
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 788
+    }
+   },
+   {
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18670
+    },
+    "UnitPortrait": {
+     "m_FileID": 0,
+     "m_PathID": 1524
+    }
+   }
+  ],
+  "DistanceToHide": 55.0
+ }
+}

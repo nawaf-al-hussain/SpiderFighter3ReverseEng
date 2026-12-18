@@ -1,0 +1,73 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "Iron_Timeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506785486615209570
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506621751406036489
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506875572714960739
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506712406125498560
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506758698271166490
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506745022547326749
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506747674645320522
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506637101322977207
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506863349005473194
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506632175063106510
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506680545390234801
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3506718889069170554
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 30.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

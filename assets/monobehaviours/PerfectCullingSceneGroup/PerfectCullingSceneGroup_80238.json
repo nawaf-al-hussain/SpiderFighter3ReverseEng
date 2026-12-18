@@ -1,0 +1,244 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7823
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 116886863872
+ },
+ "m_Name": "",
+ "restrictToBehaviours": [],
+ "renderers": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 46891
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 49052
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 50041
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48047
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48440
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47854
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47311
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47308
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47507
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47538
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47560
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 46988
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 51125
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 51103
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 52635
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48545
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 49931
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 49926
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 49903
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 49885
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48152
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48189
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48197
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47844
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 50215
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 52704
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 50192
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47999
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 53008
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 50311
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 49179
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 49213
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 52382
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 52350
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47661
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47631
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45945
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45799
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 46691
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44985
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 46793
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45754
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44758
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 46427
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45179
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44357
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44940
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 46794
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45872
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45923
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 46597
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 46759
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44536
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45929
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45636
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45029
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 46244
+  }
+ ],
+ "behaviours": []
+}

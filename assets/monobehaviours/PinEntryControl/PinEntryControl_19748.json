@@ -1,0 +1,97 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2198
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 116953972736
+ },
+ "m_Name": "SR_",
+ "Background": {
+  "m_FileID": 0,
+  "m_PathID": 19854
+ },
+ "CanCancel": 1,
+ "CancelButton": {
+  "m_FileID": 0,
+  "m_PathID": 19728
+ },
+ "CancelButtonText": {
+  "m_FileID": 0,
+  "m_PathID": 19727
+ },
+ "CanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16334
+ },
+ "DotAnimator": {
+  "m_FileID": 0,
+  "m_PathID": 7246
+ },
+ "NumberButtons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 19810
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19800
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19770
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19841
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19766
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19754
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19837
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19821
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19789
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19781
+  }
+ ],
+ "NumberDots": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 19850
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19847
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19758
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19843
+  }
+ ],
+ "PromptText": {
+  "m_FileID": 0,
+  "m_PathID": 19851
+ }
+}

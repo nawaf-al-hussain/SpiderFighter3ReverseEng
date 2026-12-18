@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "Wolverine_Beast_CutScene_5_Timeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918494451555536190
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918413563466792262
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918396835046180388
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918490077212808309
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918318930557353061
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918423250787734729
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918507675062767937
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

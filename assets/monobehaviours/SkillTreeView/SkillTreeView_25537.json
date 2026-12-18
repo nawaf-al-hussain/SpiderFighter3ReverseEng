@@ -1,0 +1,310 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4799
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20484980736
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_viewRectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 13305
+ },
+ "_root": {
+  "m_FileID": 0,
+  "m_PathID": 13303
+ },
+ "_linksRoot": {
+  "m_FileID": 0,
+  "m_PathID": 12175
+ },
+ "_skillDetails": {
+  "m_FileID": 0,
+  "m_PathID": 21388
+ },
+ "_masterySkill": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_skillLink": {
+  "m_FileID": 0,
+  "m_PathID": 2583
+ },
+ "_linkWidth": 6.0,
+ "_enableOnShow": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 6281
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6604
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4930
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5503
+  }
+ ],
+ "_disableOnShow": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5145
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6197
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3290
+  }
+ ],
+ "_characterSkillTreeAnchors": [],
+ "_gadgetSkillTreeAnchors": [
+  {
+   "_skillOwnerId": {
+    "value": "SpiderGadgetWebShot"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 14939
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12401
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14499
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15088
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15618
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "SpiderGadgetStunTurret"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 15277
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14056
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14764
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13107
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14337
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "SpiderGadgetBrassKnuckles"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 15551
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12986
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12357
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12323
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14300
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "IronGadgetEnergeticShield"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 14626
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15458
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14598
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13142
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12833
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "IronGadgetFireflyDrone"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 11819
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13174
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12008
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15253
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12729
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "SandmanGadgetCloneBooster"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 14316
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12132
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11786
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12187
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12421
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15571
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14070
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14267
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14151
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13042
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  }
+ ],
+ "_skillsBackGround": {
+  "m_FileID": 0,
+  "m_PathID": 24860
+ },
+ "_skillsAnimatedView": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_backButton": {
+  "m_FileID": 0,
+  "m_PathID": 22951
+ },
+ "_bigBackButton": {
+  "m_FileID": 0,
+  "m_PathID": 25018
+ }
+}

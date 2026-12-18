@@ -1,0 +1,173 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 85916123136
+ },
+ "m_Name": "ActiveSkillsUsageSequence Captain",
+ "skillsExecutionOrderByFamily": [
+  {
+   "SkillFamily": 1,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17162
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17167
+    }
+   ]
+  },
+  {
+   "SkillFamily": 2,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17190
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17170
+    }
+   ]
+  },
+  {
+   "SkillFamily": 3,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17181
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17175
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17180
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17171
+    }
+   ]
+  },
+  {
+   "SkillFamily": 5,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17185
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17183
+    }
+   ]
+  },
+  {
+   "SkillFamily": 6,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17193
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17194
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17196
+    }
+   ]
+  },
+  {
+   "SkillFamily": 4,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17176
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17197
+    }
+   ]
+  },
+  {
+   "SkillFamily": 8,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17216
+    }
+   ]
+  },
+  {
+   "SkillFamily": 9,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17215
+    }
+   ]
+  }
+ ],
+ "skillRunsAsSequence": [
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17170
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17167
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17167
+   },
+   "nextAvailableSkills": []
+  }
+ ],
+ "skillInterruptors": [
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17167
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17170
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17196
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17194
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 134821707776
+ },
+ "m_Name": "Deadpool_AutoHulkJump",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "Deadpool_AutoHulkJump",
+ "skillFamily": 0,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 3,
+ "useButtonTrigger": 1,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17429
+ },
+ "extraSearchConfigs": [],
+ "standstillJump": {
+  "pushAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 50030
+  },
+  "playTransition": 1,
+  "transitionToFlyAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 50031
+  },
+  "locomotionFallName": "Fall",
+  "locomotionFallIndex": 4003
+ },
+ "moveJump": {
+  "pushAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 50010
+  },
+  "playTransition": 1,
+  "transitionToFlyAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 50011
+  },
+  "locomotionFallName": "Fall",
+  "locomotionFallIndex": 4003
+ },
+ "wallLeftJump": {
+  "pushAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 50012
+  },
+  "playTransition": 1,
+  "transitionToFlyAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 50022
+  },
+  "locomotionFallName": "Fall",
+  "locomotionFallIndex": 4003
+ },
+ "wallRightJump": {
+  "pushAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 50013
+  },
+  "playTransition": 1,
+  "transitionToFlyAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 50023
+  },
+  "locomotionFallName": "Fall",
+  "locomotionFallIndex": 4003
+ },
+ "velocityToExit": 100.0,
+ "MinJumpHeight": 5.0,
+ "MaxJumpHeight": 5.0,
+ "HighJumpHoldTime": 1.5,
+ "enableInputControls": 1,
+ "rotateSpeed": 80.0,
+ "joystickExtraSpeed": 0.10000000149011612,
+ "AccelerateSettings": {
+  "m_FileID": 0,
+  "m_PathID": 17093
+ },
+ "enableStickBasedJumpDirection": 1,
+ "stickHorizontalSpeed": 10.0,
+ "enableFloatInAirObjects": 0
+}

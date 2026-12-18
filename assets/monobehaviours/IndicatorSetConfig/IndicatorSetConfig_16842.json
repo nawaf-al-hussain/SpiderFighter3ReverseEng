@@ -1,0 +1,2416 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 105394470912
+ },
+ "m_Name": "IndicatorSetConfig",
+ "indicatorSettingsList": [
+  {
+   "id": "Fight",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 793
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 817
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "EnemyAlert",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1303
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 0,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.24705882370471954,
+    "b": 0.32549020648002625,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.0313725508749485,
+    "b": 0.07450980693101883,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": 40.0
+   },
+   "ShowDistanceOffScreen": 0,
+   "ShowIconOffScreen": 0,
+   "MinDistanceShowDistance": 40.0
+  },
+  {
+   "id": "ChaseCar",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1191
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 910
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 0.30000001192092896
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "ChestLootBox",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1650
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 636
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.1882352977991104,
+    "g": 0.9137254953384399,
+    "b": 0.3019607961177826,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.1882352977991104,
+    "g": 0.9137254953384399,
+    "b": 0.3019607961177826,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.1882352977991104,
+    "g": 0.9137254953384399,
+    "b": 0.3019607961177826,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "Medkit",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1158
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 636
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.1882352977991104,
+    "g": 0.9137254953384399,
+    "b": 0.3019607961177826,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.1882352977991104,
+    "g": 0.9137254953384399,
+    "b": 0.3019607961177826,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.1882352977991104,
+    "g": 0.9137254953384399,
+    "b": 0.3019607961177826,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "Encounter",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1051
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1383
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 0.9725490808486938,
+    "g": 0.2666666805744171,
+    "b": 0.34117648005485535,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.24705883860588074,
+    "b": 0.32549020648002625,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.24705883860588074,
+    "b": 0.32549020648002625,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "FiskCamp",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 855
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.0,
+    "b": 0.7450980544090271,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.0,
+    "b": 0.7450980544090271,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.0,
+    "b": 0.7450980544090271,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "Suitcase",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 997
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.2705882489681244,
+    "g": 0.9411764740943909,
+    "b": 0.9725490212440491,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.2705882489681244,
+    "g": 0.9411764740943909,
+    "b": 0.9725490212440491,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.2705882489681244,
+    "g": 0.9411764740943909,
+    "b": 0.9725490212440491,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "Graffiti",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1190
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.1882352977991104,
+    "g": 0.9137254953384399,
+    "b": 0.3019607961177826,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.1882352977991104,
+    "g": 0.9137254953384399,
+    "b": 0.3019607961177826,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.1882352977991104,
+    "g": 0.9137254953384399,
+    "b": 0.3019607961177826,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "BeachBasket",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 999
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.27843138575553894,
+    "g": 0.7843137383460999,
+    "b": 0.9960784316062927,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.27843138575553894,
+    "g": 0.7843137383460999,
+    "b": 0.9960784316062927,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.27843138575553894,
+    "g": 0.7843137383460999,
+    "b": 0.9960784316062927,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "Portal",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1323
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 7.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.3960784375667572,
+    "b": 0.003921568859368563,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.3960784375667572,
+    "b": 0.003921568859368563,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.3960784375667572,
+    "b": 0.003921568859368563,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "HeroBox",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1589
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 5.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.8117647171020508,
+    "g": 0.9137254953384399,
+    "b": 0.1882352977991104,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.8117647171020508,
+    "g": 0.9137254953384399,
+    "b": 0.1882352977991104,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.8117647171020508,
+    "g": 0.9137254953384399,
+    "b": 0.1882352977991104,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "VenomBase",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 890
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 3.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 10.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.8117647171020508,
+    "g": 1.0,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.8117647171020508,
+    "g": 1.0,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.8117647171020508,
+    "g": 1.0,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "AcceptedPortal",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1323
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.3960784375667572,
+    "b": 0.003921568859368563,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.3960784375667572,
+    "b": 0.003921568859368563,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.3960784375667572,
+    "b": 0.003921568859368563,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "VenomBaseCampaign",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 890
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1370
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "SnowBaseCampaign",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1403
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1363
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "SnowBase",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1403
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 0.27843138575553894,
+    "g": 0.7843137383460999,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.27843138575553894,
+    "g": 0.7843137383460999,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.27843138575553894,
+    "g": 0.7843137383460999,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "ValentineDay",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1270
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.1882352977991104,
+    "b": 0.501960813999176,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.1882352977991104,
+    "b": 0.501960813999176,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.1882352977991104,
+    "b": 0.501960813999176,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "SandManCrystalCamp",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1580
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.501960813999176,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.501960813999176,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.501960813999176,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 5.0
+  },
+  {
+   "id": "SandManCrystalGlobalGoal",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1270
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.40392160415649414,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.40392160415649414,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.40392160415649414,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "SkomorohBase",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1440
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 0.8470588326454163,
+    "g": 0.1568627506494522,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.8470588326454163,
+    "g": 0.1568627506494522,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.8470588326454163,
+    "g": 0.1568627506494522,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "ChaseEnemy",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1132
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 3.5
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.5,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 0,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 635
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 632
+   },
+   "PlayHighlightAnimation": 0,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.0313725508749485,
+    "b": 0.07450980693101883,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.0313725508749485,
+    "b": 0.07450980693101883,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": 40.0
+   },
+   "ShowDistanceOffScreen": 0,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 40.0
+  },
+  {
+   "id": "ChaseEnemyReachPoint",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 793
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "SandmanCrystalCampaign",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1580
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 15.0
+  },
+  {
+   "id": "PortalCampaign",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1323
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "HackerGirlMission",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 939
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 0.5568627715110779,
+    "g": 0.239215686917305,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.5568627715110779,
+    "g": 0.239215686917305,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.5568627715110779,
+    "g": 0.239215686917305,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 5.0
+  },
+  {
+   "id": "SandBase",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 742
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.40392157435417175,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.40392157435417175,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.40392157435417175,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "SandHeap",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 963
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "Snowman",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1591
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.27843138575553894,
+    "g": 0.7843137383460999,
+    "b": 0.9960784316062927,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.27843138575553894,
+    "g": 0.7843137383460999,
+    "b": 0.9960784316062927,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.27843138575553894,
+    "g": 0.7843137383460999,
+    "b": 0.9960784316062927,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "WheelOfFortune",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 863
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 1.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.501960813999176,
+    "g": 1.0,
+    "b": 0.95686274766922,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.501960813999176,
+    "g": 1.0,
+    "b": 0.95686274766922,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.501960813999176,
+    "g": 1.0,
+    "b": 0.95686274766922,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "LoveTriangle",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 829
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.1882352977991104,
+    "b": 0.501960813999176,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.1882352977991104,
+    "b": 0.501960813999176,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.1882352977991104,
+    "b": 0.501960813999176,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "MicroActivity",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1467
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 0.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.501960813999176,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.501960813999176,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.501960813999176,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "FansFeelings",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1474
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.3960784375667572,
+    "b": 0.003921568859368563,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.3960784375667572,
+    "b": 0.003921568859368563,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.3960784375667572,
+    "b": 0.003921568859368563,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "NoirIndicator",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1304
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "BrandNewDayIndicator",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1486
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1696
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.9411764740943909,
+    "g": 0.03921568766236305,
+    "b": 0.16078431904315948,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.9411764740943909,
+    "g": 0.03921568766236305,
+    "b": 0.16078431904315948,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.9411764740943909,
+    "g": 0.03921568766236305,
+    "b": 0.16078431904315948,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "BrandNewDayPortal",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 1428
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 5.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 0.7921568751335144,
+    "g": 0.4627451002597809,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.7921568751335144,
+    "g": 0.4627451002597809,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.7921568751335144,
+    "g": 0.4627451002597809,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -50.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  {
+   "id": "WolverineBeastIndicator",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 830
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1658
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 4.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 10.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 1,
+   "PlayIconAnimation": 1,
+   "IconColor": {
+    "r": 0.33725491166114807,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 0.33725491166114807,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 0.33725491166114807,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  }
+ ],
+ "bossIndicatorSettings": {
+  "common": {
+   "id": "Boss",
+   "Icon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "HighlightIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1084
+   },
+   "JournalIcon": {
+    "m_FileID": 0,
+    "m_PathID": 945
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "RootOffset": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "ScaleMultiplier": 1.0,
+   "MinIndicatorShowDistance": 15.0,
+   "ShowArrow": 1,
+   "HighlighAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   },
+   "IconAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   },
+   "PlayHighlightAnimation": 1,
+   "PlayAppearAnimation": 0,
+   "PlayIconAnimation": 0,
+   "IconColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "HighlightColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "ArrowColor": {
+    "r": 1.0,
+    "g": 0.8274509906768799,
+    "b": 0.30980393290519714,
+    "a": 1.0
+   },
+   "DistancePosition": {
+    "x": 0.0,
+    "y": -75.0
+   },
+   "ShowDistanceOffScreen": 1,
+   "ShowIconOffScreen": 1,
+   "MinDistanceShowDistance": 0.0
+  },
+  "bosses": [
+   {
+    "id": "BossGangBoss",
+    "icon": {
+     "m_FileID": 0,
+     "m_PathID": 1525
+    }
+   },
+   {
+    "id": "BossKingpin",
+    "icon": {
+     "m_FileID": 0,
+     "m_PathID": 1139
+    }
+   },
+   {
+    "id": "BossCatWoman",
+    "icon": {
+     "m_FileID": 0,
+     "m_PathID": 1042
+    }
+   },
+   {
+    "id": "BossRhino",
+    "icon": {
+     "m_FileID": 0,
+     "m_PathID": 1195
+    }
+   },
+   {
+    "id": "BossSandman",
+    "icon": {
+     "m_FileID": 0,
+     "m_PathID": 767
+    }
+   },
+   {
+    "id": "BossVandal",
+    "icon": {
+     "m_FileID": 0,
+     "m_PathID": 872
+    }
+   }
+  ]
+ }
+}

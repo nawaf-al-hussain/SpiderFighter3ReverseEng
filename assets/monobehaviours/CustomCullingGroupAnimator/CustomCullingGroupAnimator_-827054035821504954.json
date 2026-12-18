@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -827203081683028248
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7877372216969527296
+ },
+ "m_Name": "",
+ "cullDistance": 80.0,
+ "radius": 0.0,
+ "isDynamic": 0,
+ "_animator": {
+  "m_FileID": 0,
+  "m_PathID": -826973947596223303
+ }
+}

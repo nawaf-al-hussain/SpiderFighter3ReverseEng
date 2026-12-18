@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4317
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 149954756608
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_claimedRewardAlpha": 0.6000000238418579,
+ "_contentItemView": {
+  "m_FileID": 0,
+  "m_PathID": 20459
+ },
+ "_canvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16416
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3493
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 121567707136
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "label": {
+  "m_FileID": 0,
+  "m_PathID": 21287
+ },
+ "premiumShopSlotPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 21655
+ },
+ "bigShopSlotPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 22234
+ },
+ "tallShopSlotPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 25200
+ },
+ "smallShopSlotPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 24271
+ },
+ "rectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 14428
+ },
+ "_rootsMap": {
+  "_items": [
+   {
+    "_key": 0,
+    "_value": {
+     "m_FileID": 0,
+     "m_PathID": 16034
+    }
+   },
+   {
+    "_key": 3,
+    "_value": {
+     "m_FileID": 0,
+     "m_PathID": 14530
+    }
+   },
+   {
+    "_key": 1,
+    "_value": {
+     "m_FileID": 0,
+     "m_PathID": 13276
+    }
+   },
+   {
+    "_key": 4,
+    "_value": {
+     "m_FileID": 0,
+     "m_PathID": 13921
+    }
+   },
+   {
+    "_key": 2,
+    "_value": {
+     "m_FileID": 0,
+     "m_PathID": 11806
+    }
+   },
+   {
+    "_key": 5,
+    "_value": {
+     "m_FileID": 0,
+     "m_PathID": 16095
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 130291859456
+ },
+ "m_Name": "HulkFatalityImprovedSkillModel",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "hulk_ground_double_punch",
+ "skillFamily": 3,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 1,
+ "buttonReloadType": 0,
+ "breakPriority": 5,
+ "useButtonTrigger": 4,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17423
+ },
+ "extraSearchConfigs": [],
+ "combo": {
+  "m_FileID": 0,
+  "m_PathID": 17422
+ },
+ "splashRadius": 15.0,
+ "shakeCameraSettings": {
+  "duration": 0.5,
+  "amplitude": 2.0
+ }
+}

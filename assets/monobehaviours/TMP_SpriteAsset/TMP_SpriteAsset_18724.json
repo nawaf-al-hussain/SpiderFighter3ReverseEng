@@ -1,0 +1,103 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 89909100544
+ },
+ "m_Name": "CrystalIndicatorSheet",
+ "m_Version": "1.1.0",
+ "m_FaceInfo": {
+  "m_FaceIndex": 0,
+  "m_FamilyName": "",
+  "m_StyleName": "",
+  "m_PointSize": 0.0,
+  "m_Scale": 0.0,
+  "m_UnitsPerEM": 0,
+  "m_LineHeight": 0.0,
+  "m_AscentLine": 0.0,
+  "m_CapLine": 0.0,
+  "m_MeanLine": 0.0,
+  "m_Baseline": 0.0,
+  "m_DescentLine": 0.0,
+  "m_SuperscriptOffset": 0.0,
+  "m_SuperscriptSize": 0.0,
+  "m_SubscriptOffset": 0.0,
+  "m_SubscriptSize": 0.0,
+  "m_UnderlineOffset": 0.0,
+  "m_UnderlineThickness": 0.0,
+  "m_StrikethroughOffset": 0.0,
+  "m_StrikethroughThickness": 0.0,
+  "m_TabWidth": 0.0
+ },
+ "m_Material": {
+  "m_FileID": 0,
+  "m_PathID": 115
+ },
+ "spriteSheet": {
+  "m_FileID": 0,
+  "m_PathID": 207
+ },
+ "m_SpriteCharacterTable": [
+  {
+   "m_ElementType": 0,
+   "m_Unicode": 128522,
+   "m_GlyphIndex": 0,
+   "m_Scale": 1.0,
+   "m_Name": "SandIslandCrystal"
+  }
+ ],
+ "m_GlyphTable": [
+  {
+   "m_Index": 0,
+   "m_Metrics": {
+    "m_Width": 146.0,
+    "m_Height": 127.0,
+    "m_HorizontalBearingX": -15.0,
+    "m_HorizontalBearingY": 95.0,
+    "m_HorizontalAdvance": 100.0
+   },
+   "m_GlyphRect": {
+    "m_X": 0,
+    "m_Y": 0,
+    "m_Width": 146,
+    "m_Height": 127
+   },
+   "m_Scale": 2.0,
+   "m_AtlasIndex": 0,
+   "m_ClassDefinitionType": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ],
+ "spriteInfoList": [
+  {
+   "id": 0,
+   "x": 0.0,
+   "y": 384.0,
+   "width": 128.0,
+   "height": 128.0,
+   "xOffset": 0.0,
+   "yOffset": 115.5999984741211,
+   "xAdvance": 128.0,
+   "scale": 1.0,
+   "name": "Smiling face with smiling eyes",
+   "hashCode": -1318250903,
+   "unicode": 128522,
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ],
+ "fallbackSpriteAssets": []
+}

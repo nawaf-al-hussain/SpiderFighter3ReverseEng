@@ -1,0 +1,147 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 85916123136
+ },
+ "m_Name": "ActiveSkillsUsageSequence HackerGirl",
+ "skillsExecutionOrderByFamily": [
+  {
+   "SkillFamily": 1,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17391
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17381
+    }
+   ]
+  },
+  {
+   "SkillFamily": 4,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17404
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17407
+    }
+   ]
+  },
+  {
+   "SkillFamily": 2,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17406
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17397
+    }
+   ]
+  },
+  {
+   "SkillFamily": 3,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17393
+    }
+   ]
+  },
+  {
+   "SkillFamily": 5,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17401
+    }
+   ]
+  },
+  {
+   "SkillFamily": 6,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17403
+    }
+   ]
+  },
+  {
+   "SkillFamily": 7,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17385
+    }
+   ]
+  },
+  {
+   "SkillFamily": 8,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17216
+    }
+   ]
+  },
+  {
+   "SkillFamily": 9,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17215
+    }
+   ]
+  }
+ ],
+ "skillRunsAsSequence": [],
+ "skillInterruptors": [
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17391
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17406
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17397
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17393
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17401
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17403
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2837
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 99321118720
+ },
+ "m_Name": "",
+ "m_BindingMode": 1,
+ "m_FollowOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": -10.0
+ },
+ "m_XDamping": 1.0,
+ "m_YDamping": 1.0,
+ "m_ZDamping": 1.0,
+ "m_AngularDampingMode": 0,
+ "m_PitchDamping": 0.0,
+ "m_YawDamping": 0.0,
+ "m_RollDamping": 0.0,
+ "m_AngularDamping": 0.0,
+ "m_Heading": {
+  "m_Definition": 2,
+  "m_VelocityFilterStrength": 4,
+  "m_Bias": 0.0
+ },
+ "m_RecenterToTargetHeading": {
+  "m_enabled": 0,
+  "m_WaitTime": 1.0,
+  "m_RecenteringTime": 2.0,
+  "m_LegacyHeadingDefinition": -1,
+  "m_LegacyVelocityFilterStrength": -1
+ },
+ "m_XAxis": {
+  "Value": 0.0,
+  "m_SpeedMode": 0,
+  "m_MaxSpeed": 300.0,
+  "m_AccelTime": 0.10000000149011612,
+  "m_DecelTime": 0.10000000149011612,
+  "m_InputAxisName": "",
+  "m_InputAxisValue": 0.0,
+  "m_InvertInput": 1,
+  "m_MinValue": -180.0,
+  "m_MaxValue": 180.0,
+  "m_Wrap": 1,
+  "m_Recentering": {
+   "m_enabled": 0,
+   "m_WaitTime": 1.0,
+   "m_RecenteringTime": 2.0,
+   "m_LegacyHeadingDefinition": -1,
+   "m_LegacyVelocityFilterStrength": -1
+  }
+ },
+ "m_LegacyRadius": 3.4028234663852886e+38,
+ "m_LegacyHeightOffset": 3.4028234663852886e+38,
+ "m_LegacyHeadingBias": 3.4028234663852886e+38,
+ "m_HeadingIsSlave": 1
+}

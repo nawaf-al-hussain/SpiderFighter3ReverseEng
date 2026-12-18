@@ -1,0 +1,190 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Camera",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 3805883893967358671
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805906129441597002
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806098660378936525
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805832197288485593
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805944214307592144
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806094351498071765
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806055567832358243
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805854077420356400
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805827605035718041
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805883870874034204
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805843231765863482
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805831636211080381
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806056209477681813
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805926976173683794
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805945963376708233
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806077409322673457
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805877676101712308
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806064952355425966
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806013296445000385
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806025109039017089
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805880270544317166
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805914440610110756
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806045648026128374
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805847829505210265
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805974540097771010
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805965941981580214
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805926753077029793
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805908322473086442
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806097901960890074
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806048240772959214
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806075481760186263
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806071645691247122
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805835944703513471
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806066123149086747
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805964506754482477
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805827528568654966
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805971822128592277
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805953588946603823
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805850991353481123
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806057420974169954
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

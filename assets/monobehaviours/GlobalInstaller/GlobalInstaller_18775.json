@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3431
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 130392522752
+ },
+ "m_Name": "",
+ "configData": {
+  "m_FileID": 0,
+  "m_PathID": 16798
+ },
+ "webSpawner": {
+  "m_FileID": 0,
+  "m_PathID": 22238
+ },
+ "visualLinkService": {
+  "m_FileID": 0,
+  "m_PathID": 24378
+ },
+ "standPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 24170
+ },
+ "standProgressionPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 23511
+ },
+ "hintServicePrefab": {
+  "m_FileID": 0,
+  "m_PathID": 18792
+ },
+ "inputLocker": {
+  "m_FileID": 0,
+  "m_PathID": 20749
+ },
+ "cameraManager": {
+  "m_FileID": 0,
+  "m_PathID": 21070
+ },
+ "musicManager": {
+  "m_FileID": 0,
+  "m_PathID": 25007
+ },
+ "soundManager": {
+  "m_FileID": 0,
+  "m_PathID": 22756
+ },
+ "universalRendererData": {
+  "m_FileID": 1,
+  "m_PathID": 10378
+ }
+}

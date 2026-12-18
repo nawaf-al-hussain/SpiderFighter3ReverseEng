@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3497
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 99388227584
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_activeBlock": {
+  "m_FileID": 0,
+  "m_PathID": 13022
+ },
+ "_lockedBlock": {
+  "m_FileID": 0,
+  "m_PathID": 12465
+ },
+ "_pageNumberParams": {
+  "m_FileID": 0,
+  "m_PathID": 20196
+ },
+ "_pageNumberFormat": "D2",
+ "_claimedRewardsParams": {
+  "m_FileID": 0,
+  "m_PathID": 25509
+ },
+ "_requiredCashAmount": {
+  "m_FileID": 0,
+  "m_PathID": 20730
+ },
+ "_lockedBlockButton": {
+  "m_FileID": 0,
+  "m_PathID": 25654
+ }
+}

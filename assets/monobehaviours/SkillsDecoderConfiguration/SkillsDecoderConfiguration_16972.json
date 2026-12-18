@@ -1,0 +1,110 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "WebShot Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "Spider_Gadget_WebShot_Shot"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17681
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_WebShot_MoreCharges"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17984
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_WebShot_FastReload"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17983
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_WebShot_EvenMoreCharges"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17982
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_WebShot_StayCool"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17986
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_WebShot_TakeAll"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17985
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

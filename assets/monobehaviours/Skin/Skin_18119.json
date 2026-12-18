@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 88634032128
+ },
+ "m_Name": "Skin_Phantom_Deadpool_Red",
+ "skin": {
+  "m_AssetGUID": "a3f8001f2351f4f11b4ef02a862475d2",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "defaultScale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ }
+}

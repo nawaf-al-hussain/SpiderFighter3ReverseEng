@@ -1,0 +1,71 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3820
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 145424908288
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_contentIcon": {
+  "m_FileID": 0,
+  "m_PathID": 22650
+ },
+ "_contentIconCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16486
+ },
+ "_contentIconInactiveAlpha": 0.30000001192092896,
+ "_contentText": {
+  "m_FileID": 0,
+  "m_PathID": 24453
+ },
+ "_slotButton": {
+  "m_FileID": 0,
+  "m_PathID": 21502
+ },
+ "_selection": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 16216
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13242
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 15937
+  }
+ ],
+ "_obtainedOverlay": {
+  "m_FileID": 0,
+  "m_PathID": 12188
+ },
+ "_lockedOverlay": {
+  "m_FileID": 0,
+  "m_PathID": 14227
+ },
+ "_moneyButton": {
+  "m_FileID": 0,
+  "m_PathID": 21091
+ },
+ "_freeClaimButton": {
+  "m_FileID": 0,
+  "m_PathID": 22447
+ },
+ "_premiumBar": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_premiumPlanLabel": {
+  "m_FileID": 0,
+  "m_PathID": 13651
+ }
+}

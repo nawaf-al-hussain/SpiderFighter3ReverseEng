@@ -1,0 +1,94 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 97928609792
+ },
+ "m_Name": "CampaignChainOverrideSetConfig",
+ "items": [
+  {
+   "campaignMissionChainId": {
+    "value": "SwingTutorial"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "FirstFights"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "BankFights"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "BlackCat Intro"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "Dome"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "VenomArenaIntro"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "DestroySandManCrystals"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "SandmanBossFight"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "BlackCatCampaign"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "SnowArenaIntro"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "Fisk Camp Intro"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "PortalIntro 1"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "RhinoCampaignEndless"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "GangbossCampaignEndless"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "KingpinCampaign"
+   }
+  },
+  {
+   "campaignMissionChainId": {
+    "value": "BlackCatCampaignEndless"
+   }
+  }
+ ]
+}

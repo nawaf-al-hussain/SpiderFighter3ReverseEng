@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8724073598998880308
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -4594088546251309056
+ },
+ "m_Name": "",
+ "cullDistance": 20.0,
+ "radius": 0.0,
+ "isDynamic": 1,
+ "_skinnedMeshRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 8724054170229165570
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 88634032128
+ },
+ "m_Name": "Skin_Chinatown_Bandit_1 Graffitist",
+ "skin": {
+  "m_AssetGUID": "b7acc8962035cdb4898fc7e3a6254485",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "defaultScale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ }
+}

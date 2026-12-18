@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 544292963730889012
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5437138085785632768
+ },
+ "m_Name": "",
+ "FollowBone": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "BlobShadowSize": 1.399999976158142,
+ "DistanceScale": 3.0,
+ "offset": 0.03999999910593033,
+ "GroundLayerMask": {
+  "m_Bits": 2048
+ }
+}

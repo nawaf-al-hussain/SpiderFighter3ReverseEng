@@ -1,0 +1,61 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "13_P_Venom_Strider_Timeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 4914882673612716066
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4914852671274957434
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4914901323140955588
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4915005889613019726
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4915082419877014503
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4914988517921272939
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4914992579029486912
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4915043782616732014
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4914891622321713298
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

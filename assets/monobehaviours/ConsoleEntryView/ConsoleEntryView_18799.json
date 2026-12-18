@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1739
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 131818586112
+ },
+ "m_Name": "SR_",
+ "Count": {
+  "m_FileID": 0,
+  "m_PathID": 19547
+ },
+ "CountContainer": {
+  "m_FileID": 0,
+  "m_PathID": 16321
+ },
+ "ImageStyle": {
+  "m_FileID": 0,
+  "m_PathID": 19541
+ },
+ "Message": {
+  "m_FileID": 0,
+  "m_PathID": 19538
+ },
+ "StackTrace": {
+  "m_FileID": 0,
+  "m_PathID": 18794
+ }
+}

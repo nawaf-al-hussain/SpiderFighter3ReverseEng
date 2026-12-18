@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6895435776
+ },
+ "m_Name": "LowDynamicObjectsConfig",
+ "Groups": [
+  {
+   "id": {
+    "value": "Cars"
+   },
+   "delayBeforeRemove": 2.0,
+   "maxObjectsAmount": 5,
+   "preferredObjectsAmount": 2,
+   "maxObjectsOnCell": 1,
+   "spawnTickRate": 0.20000000298023224
+  },
+  {
+   "id": {
+    "value": "NPC"
+   },
+   "delayBeforeRemove": 2.0,
+   "maxObjectsAmount": 7,
+   "preferredObjectsAmount": 5,
+   "maxObjectsOnCell": 4,
+   "spawnTickRate": 0.10000000149011612
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4930
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5570035712
+ },
+ "m_Name": "",
+ "tutorialTargetObjectTag": 9,
+ "_gameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4733
+ },
+ "_animation": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_notifyOnEnable": 0,
+ "_canvas": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

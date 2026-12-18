@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 88634032128
+ },
+ "m_Name": "Skin_Player_Spider_Marvel",
+ "skin": {
+  "m_AssetGUID": "1b53857cd280c86438479e2236588efa",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "defaultScale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ }
+}

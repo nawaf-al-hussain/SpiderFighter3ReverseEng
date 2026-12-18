@@ -1,0 +1,88 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2091
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 83466649600
+ },
+ "m_Name": "SR_",
+ "ConsoleLogControl": {
+  "m_FileID": 0,
+  "m_PathID": 19452
+ },
+ "PinToggle": {
+  "m_FileID": 0,
+  "m_PathID": 19679
+ },
+ "StackTraceScrollRect": {
+  "m_FileID": 0,
+  "m_PathID": 19039
+ },
+ "StackTraceText": {
+  "m_FileID": 0,
+  "m_PathID": 19115
+ },
+ "ToggleErrors": {
+  "m_FileID": 0,
+  "m_PathID": 18934
+ },
+ "ToggleErrorsText": {
+  "m_FileID": 0,
+  "m_PathID": 19533
+ },
+ "ToggleInfo": {
+  "m_FileID": 0,
+  "m_PathID": 19340
+ },
+ "ToggleInfoText": {
+  "m_FileID": 0,
+  "m_PathID": 19530
+ },
+ "ToggleWarnings": {
+  "m_FileID": 0,
+  "m_PathID": 19339
+ },
+ "ToggleWarningsText": {
+  "m_FileID": 0,
+  "m_PathID": 19532
+ },
+ "CopyToClipboardContainer": {
+  "m_FileID": 0,
+  "m_PathID": 3323
+ },
+ "CopyToClipboardButton": {
+  "m_FileID": 0,
+  "m_PathID": 6626
+ },
+ "CopyToClipboardMessage": {
+  "m_FileID": 0,
+  "m_PathID": 3799
+ },
+ "CopyToClipboardMessageCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16541
+ },
+ "LoggingIsDisabledCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 5616
+ },
+ "LogHandlerHasBeenOverridenGroup": {
+  "m_FileID": 0,
+  "m_PathID": 5021
+ },
+ "FilterToggle": {
+  "m_FileID": 0,
+  "m_PathID": 19183
+ },
+ "FilterField": {
+  "m_FileID": 0,
+  "m_PathID": 19314
+ },
+ "FilterBarContainer": {
+  "m_FileID": 0,
+  "m_PathID": 2070
+ }
+}

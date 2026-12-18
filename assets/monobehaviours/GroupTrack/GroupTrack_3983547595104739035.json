@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Camera",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 3983684195467829319
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3983657239144311223
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3983599109972164851
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3983509320759882751
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3983580605116241113
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

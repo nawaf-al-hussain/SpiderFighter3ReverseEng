@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 99505668096
+ },
+ "m_Name": "ReflectiveHighlightPost",
+ "m_Active": 0,
+ "_injectionPoint": 450,
+ "_overlayMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 7
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 74490839040
+ },
+ "m_Name": "InteractionActionsInvokerSetConfig",
+ "items": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 16860
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16851
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16853
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16856
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16859
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16846
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16858
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16848
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16847
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16857
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16852
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16849
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16850
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16854
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16855
+  }
+ ]
+}

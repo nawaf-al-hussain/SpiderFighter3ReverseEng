@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7982443425217189990
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6427037621641281536
+ },
+ "m_Name": "",
+ "m_RigLayers": [
+  {
+   "m_Rig": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "m_Active": 1
+  }
+ ],
+ "m_Effectors": []
+}

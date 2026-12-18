@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29813112832
+ },
+ "m_Name": "IronWaveSkillModel",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "iron_wave",
+ "skillFamily": 5,
+ "maxCharges": 1,
+ "chargeCooldown": 12.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 5,
+ "useButtonTrigger": 4,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 18462
+ },
+ "extraSearchConfigs": [],
+ "combo": {
+  "m_FileID": 0,
+  "m_PathID": 18461
+ },
+ "firstWaveRadius": 3.0,
+ "secondWaveRadius": 5.0,
+ "secondWaveDelay": 0.0
+}

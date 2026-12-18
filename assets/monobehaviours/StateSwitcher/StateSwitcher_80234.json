@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 17034
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 135794786304
+ },
+ "m_Name": "",
+ "states": [
+  "Enable",
+  "Disable"
+ ],
+ "elements": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 77714
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 80401
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 80400
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 82235
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81111
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81641
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 79281
+  }
+ ]
+}

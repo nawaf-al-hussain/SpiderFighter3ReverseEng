@@ -1,0 +1,68 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5243
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 48083501056
+ },
+ "m_Name": "",
+ "m_ExcludedPropertiesInInspector": [
+  "m_Script",
+  "Header",
+  "Extensions",
+  "m_Priority",
+  "m_Transitions",
+  "m_Follow",
+  "m_StandbyUpdate",
+  "m_Lens"
+ ],
+ "m_LockStageInInspector": [
+  0
+ ],
+ "m_StreamingVersion": 20170927,
+ "m_Priority": 10,
+ "m_StandbyUpdate": 0,
+ "m_LookAt": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Follow": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Lens": {
+  "FieldOfView": 60.0,
+  "OrthographicSize": 10.0,
+  "NearClipPlane": 0.10000000149011612,
+  "FarClipPlane": 5000.0,
+  "Dutch": 0.0,
+  "ModeOverride": 0,
+  "LensShift": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "GateFit": 2,
+  "FocusDistance": 10.0,
+  "m_SensorSize": {
+   "x": 1.0,
+   "y": 1.0
+  }
+ },
+ "m_Transitions": {
+  "m_BlendHint": 0,
+  "m_InheritPosition": 0,
+  "m_OnCameraLive": {
+   "m_PersistentCalls": {
+    "m_Calls": []
+   }
+  }
+ },
+ "m_LegacyBlendHint": 0,
+ "m_ComponentOwner": {
+  "m_FileID": 0,
+  "m_PathID": 7084
+ }
+}

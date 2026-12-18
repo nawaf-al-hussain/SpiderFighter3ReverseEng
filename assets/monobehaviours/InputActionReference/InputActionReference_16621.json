@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 171026939904
+ },
+ "m_Name": "Player/GadgetSkill",
+ "m_Asset": {
+  "m_FileID": 1,
+  "m_PathID": 10373
+ },
+ "m_ActionId": "bc0a58cb-c914-4d44-bc02-d18746e5c257"
+}

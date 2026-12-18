@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2667
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 169818980352
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "background": {
+  "m_FileID": 0,
+  "m_PathID": 22374
+ },
+ "icon": {
+  "m_FileID": 0,
+  "m_PathID": 20687
+ },
+ "circle": {
+  "m_FileID": 0,
+  "m_PathID": 2652
+ },
+ "circleAnim": {
+  "m_FileID": 0,
+  "m_PathID": 24649
+ },
+ "inactiveIconColor": {
+  "r": 0.11372549086809158,
+  "g": 0.18039216101169586,
+  "b": 0.3490196168422699,
+  "a": 1.0
+ },
+ "activeIconColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "inactiveBgColor": {
+  "r": 0.0,
+  "g": 0.0784313753247261,
+  "b": 0.19607843458652496,
+  "a": 0.19607843458652496
+ },
+ "activeBgColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ }
+}

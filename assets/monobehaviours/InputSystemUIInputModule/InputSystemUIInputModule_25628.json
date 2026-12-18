@@ -1,0 +1,67 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2967
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1811939328
+ },
+ "m_Name": "",
+ "m_SendPointerHoverToParent": 1,
+ "m_MoveRepeatDelay": 0.5,
+ "m_MoveRepeatRate": 0.10000000149011612,
+ "m_XRTrackingOrigin": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_ActionsAsset": {
+  "m_FileID": 1,
+  "m_PathID": 10373
+ },
+ "m_PointAction": {
+  "m_FileID": 0,
+  "m_PathID": 16628
+ },
+ "m_MoveAction": {
+  "m_FileID": 0,
+  "m_PathID": 16606
+ },
+ "m_SubmitAction": {
+  "m_FileID": 0,
+  "m_PathID": 18746
+ },
+ "m_CancelAction": {
+  "m_FileID": 0,
+  "m_PathID": 18764
+ },
+ "m_LeftClickAction": {
+  "m_FileID": 0,
+  "m_PathID": 18754
+ },
+ "m_MiddleClickAction": {
+  "m_FileID": 0,
+  "m_PathID": 16624
+ },
+ "m_RightClickAction": {
+  "m_FileID": 0,
+  "m_PathID": 16617
+ },
+ "m_ScrollWheelAction": {
+  "m_FileID": 0,
+  "m_PathID": 18760
+ },
+ "m_TrackedDevicePositionAction": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_TrackedDeviceOrientationAction": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_DeselectOnBackgroundClick": 1,
+ "m_PointerBehavior": 0,
+ "m_CursorLockBehavior": 0,
+ "m_ScrollDeltaPerTick": 6.0
+}

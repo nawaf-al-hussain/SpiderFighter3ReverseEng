@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1777
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3355443200
+ },
+ "m_Name": "SR_",
+ "TabButtonContainer": {
+  "m_FileID": 0,
+  "m_PathID": 11236
+ },
+ "TabButtonPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 19026
+ },
+ "TabContentsContainer": {
+  "m_FileID": 0,
+  "m_PathID": 11232
+ },
+ "TabHeaderContentContainer": {
+  "m_FileID": 0,
+  "m_PathID": 11646
+ },
+ "TabHeaderText": {
+  "m_FileID": 0,
+  "m_PathID": 18900
+ }
+}

@@ -1,0 +1,654 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3204
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20484980736
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_viewRectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 12810
+ },
+ "_root": {
+  "m_FileID": 0,
+  "m_PathID": 14650
+ },
+ "_linksRoot": {
+  "m_FileID": 0,
+  "m_PathID": 14122
+ },
+ "_skillDetails": {
+  "m_FileID": 0,
+  "m_PathID": 21583
+ },
+ "_masterySkill": {
+  "m_FileID": 0,
+  "m_PathID": 22624
+ },
+ "_skillLink": {
+  "m_FileID": 0,
+  "m_PathID": 2583
+ },
+ "_linkWidth": 6.0,
+ "_enableOnShow": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 4930
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5503
+  }
+ ],
+ "_disableOnShow": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5145
+  }
+ ],
+ "_characterSkillTreeAnchors": [
+  {
+   "_skillOwnerId": {
+    "value": "Spider"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 14712
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13405
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12776
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13765
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15223
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12315
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14485
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14632
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14326
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14350
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15707
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15721
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14263
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13419
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "IronMan"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 14186
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11791
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12149
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15674
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13836
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14906
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15496
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15818
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13147
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13898
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13565
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14330
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13444
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "Hulk"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 13833
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13784
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12709
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11798
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14619
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12555
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13151
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14034
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15534
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15557
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14772
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14032
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15977
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "Deadpool"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 15587
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14934
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15880
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12881
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15173
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14291
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14436
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 16277
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15771
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14293
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12456
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15271
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11782
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "Captain"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 14016
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14110
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14281
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 16113
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11834
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12844
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15774
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12871
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14313
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12823
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 16037
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 16207
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "Wolverine"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 12212
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12101
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12389
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14909
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13320
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15415
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15954
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15915
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15335
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 845
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "Venom"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 12626
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13849
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14837
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12909
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 16110
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 16189
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13677
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12499
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14775
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13983
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 1566
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "HackerGirl"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 13553
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12083
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13000
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11739
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12514
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14523
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 16174
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 16240
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14132
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14019
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 1509
+   },
+   "_drawLinks": 0,
+   "_hasMasterySkill": 0
+  },
+  {
+   "_skillOwnerId": {
+    "value": "Sandman"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 12344
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14252
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14076
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11839
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13362
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12760
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14160
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11812
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14966
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 1032
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 1
+  },
+  {
+   "_skillOwnerId": {
+    "value": "Spider_BND"
+   },
+   "_skillAnchors": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 11741
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 13110
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 15177
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12040
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12090
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14059
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 12016
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 14068
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 11732
+    }
+   ],
+   "_backGround": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_drawLinks": 1,
+   "_hasMasterySkill": 0
+  }
+ ],
+ "_gadgetSkillTreeAnchors": [],
+ "_skillsBackGround": {
+  "m_FileID": 0,
+  "m_PathID": 20979
+ },
+ "_skillsAnimatedView": {
+  "m_FileID": 0,
+  "m_PathID": 25489
+ },
+ "_backButton": {
+  "m_FileID": 0,
+  "m_PathID": 22951
+ },
+ "_bigBackButton": {
+  "m_FileID": 0,
+  "m_PathID": 25018
+ }
+}

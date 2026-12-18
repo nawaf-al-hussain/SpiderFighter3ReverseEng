@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "11_FiskArmy_02_Timeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3679065812150739773
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3679016173117302672
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3679033578203533906
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3679061336115399610
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3679080775701028611
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3679141562457737839
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

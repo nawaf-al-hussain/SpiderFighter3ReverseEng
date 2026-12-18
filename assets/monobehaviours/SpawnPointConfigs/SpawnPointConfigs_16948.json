@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 112726114304
+ },
+ "m_Name": "SafeHouse_Player_SpawnPointConfigs",
+ "points": [
+  {
+   "id": "Player1",
+   "position": {
+    "x": 29.559999465942383,
+    "y": 0.0,
+    "z": -14.34000015258789
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 269.99981689453125,
+    "z": 0.0
+   }
+  }
+ ]
+}

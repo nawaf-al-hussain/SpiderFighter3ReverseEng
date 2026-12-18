@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6497
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21978152960
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16445
+ },
+ "titleText": {
+  "m_FileID": 0,
+  "m_PathID": 22270
+ },
+ "nextButton": {
+  "m_FileID": 0,
+  "m_PathID": 22108
+ },
+ "videoPlayerComponent": {
+  "m_FileID": 0,
+  "m_PathID": 20309
+ }
+}

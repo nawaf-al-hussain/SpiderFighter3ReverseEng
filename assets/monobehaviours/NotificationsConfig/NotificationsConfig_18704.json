@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 130895839232
+ },
+ "m_Name": "NotificationsConfig",
+ "notifications": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 25381
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24223
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21830
+  }
+ ]
+}

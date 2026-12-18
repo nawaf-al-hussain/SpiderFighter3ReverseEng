@@ -1,0 +1,107 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 38939918336
+ },
+ "m_Name": "AnalyticsConfig",
+ "goodPerformanceDetectedEventConfig": {
+  "campignLevel": 6,
+  "slowFramRatioMax": 1
+ },
+ "marketingEventsConfig": {
+  "handleTickInterval": 10.0,
+  "shortFrequentSessionsPlayerEvent": {
+   "requiredTotalSessions": 5,
+   "requiredSessionsDuration": 500.0,
+   "requiredCompletedCampaignMissions": 10
+  },
+  "campaignOnlyPlayerEvent": {
+   "requiredCompletedCampaignMissions": 1
+  }
+ },
+ "eventsWhitelist": [
+  {
+   "value": "LevelCompleted"
+  },
+  {
+   "value": "GameLoaded"
+  },
+  {
+   "value": "ControlGroup"
+  },
+  {
+   "value": "EncounterCompleted"
+  },
+  {
+   "value": "StageCompleted"
+  },
+  {
+   "value": "EventMissionCompleted"
+  },
+  {
+   "value": "PortalCompleted"
+  },
+  {
+   "value": "LocationLootboxOpened"
+  },
+  {
+   "value": "CampCompleted"
+  },
+  {
+   "value": "LocationBasketOpened"
+  },
+  {
+   "value": "LocationGraffitiCompleted"
+  },
+  {
+   "value": "Watched10RewardedInFirstDay"
+  },
+  {
+   "value": "InAppPurchaseProcessed"
+  },
+  {
+   "value": "InAppPurchase"
+  },
+  {
+   "value": "InAppPurchaseContentApplied"
+  },
+  {
+   "value": "DebugPanelVisibilityChanged"
+  },
+  {
+   "value": "CloudSaveRestored"
+  },
+  {
+   "value": "StateReceived"
+  },
+  {
+   "value": "CloudSaveButtonClick"
+  },
+  {
+   "value": "BattlePassScreenOpened"
+  },
+  {
+   "value": "BattlePassPageAchieved"
+  },
+  {
+   "value": "BattlePassRewardClaimed"
+  },
+  {
+   "value": "PromoActivated"
+  },
+  {
+   "value": "OfferPurchased"
+  },
+  {
+   "value": "HardCashReceived"
+  },
+  {
+   "value": "HardCurrencyTutorialOpened"
+  }
+ ]
+}

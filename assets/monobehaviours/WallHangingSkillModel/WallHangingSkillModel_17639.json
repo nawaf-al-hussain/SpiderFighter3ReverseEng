@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 123463532544
+ },
+ "m_Name": "WallHanging_Sandman",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "wall_hanging",
+ "skillFamily": 0,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 1,
+ "useButtonTrigger": 1,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "extraSearchConfigs": [],
+ "HasPreHanging": 0,
+ "StartPreHangingAnimation": {
+  "parameterName": "",
+  "parameterValue": 0
+ },
+ "PreHangingTime": 1.0,
+ "StartLeftHangingAnimation": {
+  "parameterName": "Interaction",
+  "parameterValue": 80001
+ },
+ "StartRightHangingAnimation": {
+  "parameterName": "Interaction",
+  "parameterValue": 80002
+ },
+ "HangingTime": 2.0,
+ "enableAutoJump": 0,
+ "hangingAnimationScale": 0.30000001192092896,
+ "jumpSkill": {
+  "m_FileID": 0,
+  "m_PathID": 17581
+ }
+}

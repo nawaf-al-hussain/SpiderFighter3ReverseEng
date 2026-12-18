@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 124134621184
+ },
+ "m_Name": "DistrictSetConfig",
+ "items": [
+  {
+   "id": {
+    "value": "Business"
+   },
+   "campaignLevelRequiredForUnlock": 1,
+   "progressionCounterIds": []
+  },
+  {
+   "id": {
+    "value": "Chinatown"
+   },
+   "campaignLevelRequiredForUnlock": 14,
+   "progressionCounterIds": []
+  },
+  {
+   "id": {
+    "value": "SandIsland"
+   },
+   "campaignLevelRequiredForUnlock": 17,
+   "progressionCounterIds": []
+  },
+  {
+   "id": {
+    "value": "SandmanIO"
+   },
+   "campaignLevelRequiredForUnlock": 0,
+   "progressionCounterIds": []
+  },
+  {
+   "id": {
+    "value": "Wilson"
+   },
+   "campaignLevelRequiredForUnlock": 0,
+   "progressionCounterIds": []
+  }
+ ]
+}

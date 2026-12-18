@@ -1,0 +1,83 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5695000981872312320
+ },
+ "m_Name": "Animation Track (1)",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -2572489839715722547
+ },
+ "m_Children": [],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ },
+ "m_InfiniteClipPreExtrapolation": 1,
+ "m_InfiniteClipPostExtrapolation": 1,
+ "m_InfiniteClipOffsetPosition": {
+  "x": -0.45077699422836304,
+  "y": -0.02200007438659668,
+  "z": -0.3589666187763214
+ },
+ "m_InfiniteClipOffsetEulerAngles": {
+  "x": -0.0,
+  "y": 65.54253387451172,
+  "z": -0.0
+ },
+ "m_InfiniteClipTimeOffset": 0.0,
+ "m_InfiniteClipRemoveOffset": 0,
+ "m_InfiniteClipApplyFootIK": 1,
+ "mInfiniteClipLoop": 0,
+ "m_MatchTargetFields": 63,
+ "m_Position": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_EulerAngles": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_AvatarMask": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_ApplyAvatarMask": 1,
+ "m_TrackOffset": 0,
+ "m_InfiniteClip": {
+  "m_FileID": 0,
+  "m_PathID": -2572448438072062503
+ },
+ "m_OpenClipOffsetRotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "w": 1.0
+ },
+ "m_Rotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "w": 1.0
+ },
+ "m_ApplyOffsets": 0
+}

@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1943
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 46992982016
+ },
+ "m_Name": "SR_",
+ "CurrentUsedText": {
+  "m_FileID": 0,
+  "m_PathID": 18990
+ },
+ "Slider": {
+  "m_FileID": 0,
+  "m_PathID": 19230
+ },
+ "TotalAllocatedText": {
+  "m_FileID": 0,
+  "m_PathID": 19237
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1892
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 84859158528
+ },
+ "m_Name": "SR_",
+ "Canvas": {
+  "m_FileID": 0,
+  "m_PathID": 11140
+ },
+ "Container": {
+  "m_FileID": 0,
+  "m_PathID": 11309
+ },
+ "DockConsoleController": {
+  "m_FileID": 0,
+  "m_PathID": 19313
+ },
+ "Options": {
+  "m_FileID": 0,
+  "m_PathID": 2069
+ },
+ "OptionsLayoutGroup": {
+  "m_FileID": 0,
+  "m_PathID": 19028
+ },
+ "Profiler": {
+  "m_FileID": 0,
+  "m_PathID": 2092
+ },
+ "ProfilerHandleManager": {
+  "m_FileID": 0,
+  "m_PathID": 19335
+ },
+ "ProfilerVerticalLayoutGroup": {
+  "m_FileID": 0,
+  "m_PathID": 19134
+ }
+}

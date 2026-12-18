@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5538
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 72511127552
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_obtainedDecalsViewport": {
+  "m_FileID": 0,
+  "m_PathID": 15477
+ },
+ "_lockedDecalsViewport": {
+  "m_FileID": 0,
+  "m_PathID": 15202
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "HG",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -4546435705218991280
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4546622258724002943
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4546653974998920771
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4546588250971987650
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4546531324849534234
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4546516923795110630
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

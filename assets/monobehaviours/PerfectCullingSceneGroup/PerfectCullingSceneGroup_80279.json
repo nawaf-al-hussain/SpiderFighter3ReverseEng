@@ -1,0 +1,104 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 20374
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 116886863872
+ },
+ "m_Name": "",
+ "restrictToBehaviours": [],
+ "renderers": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 48915
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48655
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48631
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48609
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 50544
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48216
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47061
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 52856
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 49326
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 53114
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 53208
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 53210
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 51809
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48670
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 52726
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47663
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47619
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44513
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45454
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 46485
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45400
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45797
+  }
+ ],
+ "behaviours": []
+}

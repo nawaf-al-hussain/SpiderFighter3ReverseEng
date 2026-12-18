@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5923
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 173157646336
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16463
+ },
+ "skillIcon": {
+  "m_FileID": 0,
+  "m_PathID": 24411
+ },
+ "skillName": {
+  "m_FileID": 0,
+  "m_PathID": 20714
+ },
+ "description": {
+  "m_FileID": 0,
+  "m_PathID": 25784
+ },
+ "equipButton": {
+  "m_FileID": 0,
+  "m_PathID": 20689
+ },
+ "unequipButton": {
+  "m_FileID": 0,
+  "m_PathID": 22552
+ },
+ "upgradeButton": {
+  "m_FileID": 0,
+  "m_PathID": 25619
+ },
+ "videoPlayerComponent": {
+  "m_FileID": 0,
+  "m_PathID": 21498
+ },
+ "combosParent": {
+  "m_FileID": 0,
+  "m_PathID": 13609
+ },
+ "upgradeProgress": {
+  "m_FileID": 0,
+  "m_PathID": 21351
+ }
+}

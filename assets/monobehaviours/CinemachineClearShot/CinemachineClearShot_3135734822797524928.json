@@ -1,0 +1,51 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3135650768704035570
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -9013583165448519680
+ },
+ "m_Name": "",
+ "m_ExcludedPropertiesInInspector": [
+  "m_Script"
+ ],
+ "m_LockStageInInspector": [],
+ "m_StreamingVersion": 20170927,
+ "m_Priority": 200,
+ "m_StandbyUpdate": 0,
+ "m_LookAt": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Follow": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_ShowDebugText": 0,
+ "m_ChildCameras": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3135702883371580173
+  }
+ ],
+ "m_ActivateAfter": 0.0,
+ "m_MinDuration": 0.0,
+ "m_RandomizeChoice": 0,
+ "m_DefaultBlend": {
+  "m_Style": 0,
+  "m_Time": 0.0,
+  "m_CustomCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  }
+ },
+ "m_CustomBlends": {
+  "m_FileID": 4,
+  "m_PathID": 7519473817886666946
+ }
+}

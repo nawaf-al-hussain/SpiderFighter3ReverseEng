@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 288829849935869544
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -4628667149156614144
+ },
+ "m_Name": "",
+ "_wheelsForSpeed": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 288831391928113272
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 288890917470145692
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 288893649265140655
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 288886575771771994
+  }
+ ],
+ "_wheelsForTurn": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 288793922508185915
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 288975671644679951
+  }
+ ]
+}

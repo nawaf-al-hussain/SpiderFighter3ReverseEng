@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3657
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 103263764480
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16348
+ },
+ "_coreAmountText": {
+  "m_FileID": 0,
+  "m_PathID": 21797
+ },
+ "_rewardedMultiplierText": {
+  "m_FileID": 0,
+  "m_PathID": 20340
+ },
+ "_rewardIcon": {
+  "m_FileID": 0,
+  "m_PathID": 11804
+ },
+ "_bossIcon": {
+  "m_FileID": 0,
+  "m_PathID": 24612
+ },
+ "_claimButton": {
+  "m_FileID": 0,
+  "m_PathID": 23423
+ },
+ "_watchAdButton": {
+  "m_FileID": 0,
+  "m_PathID": 21925
+ },
+ "_watchAdClickButton": {
+  "m_FileID": 0,
+  "m_PathID": 23254
+ }
+}

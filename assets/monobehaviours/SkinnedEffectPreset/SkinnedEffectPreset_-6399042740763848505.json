@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5533716534926508032
+ },
+ "m_Name": "PFX_Skinned_Spider_BND_Combo2_02",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": -5460936865214169413
+ },
+ "effectPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_default"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -5460936865214169413
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_whitegold"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 4241454374595659551
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_zergkiller"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 5854518949183478405
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_insectkiller"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 5854518949183478405
+   }
+  }
+ ]
+}

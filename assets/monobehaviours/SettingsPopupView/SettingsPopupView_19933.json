@@ -1,0 +1,164 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2444
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 108330483712
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "viewRoot": {
+  "m_FileID": 0,
+  "m_PathID": 2749
+ },
+ "languagesViewRoot": {
+  "m_FileID": 0,
+  "m_PathID": 5218
+ },
+ "promoCodeView": {
+  "m_FileID": 0,
+  "m_PathID": 24528
+ },
+ "backBtn": {
+  "m_FileID": 0,
+  "m_PathID": 20795
+ },
+ "restorePurchasesBtn": {
+  "m_FileID": 0,
+  "m_PathID": 25302
+ },
+ "cancelSubscriptionBtn": {
+  "m_FileID": 0,
+  "m_PathID": 20616
+ },
+ "showPrivacyPolicyBtn": {
+  "m_FileID": 0,
+  "m_PathID": 22613
+ },
+ "soundsToggleView": {
+  "m_FileID": 0,
+  "m_PathID": 22945
+ },
+ "musicToggleView": {
+  "m_FileID": 0,
+  "m_PathID": 21442
+ },
+ "vibroToggleView": {
+  "m_FileID": 0,
+  "m_PathID": 24990
+ },
+ "heroesPartyToggleView": {
+  "m_FileID": 0,
+  "m_PathID": 22376
+ },
+ "hudVisibilityToggleView": {
+  "m_FileID": 0,
+  "m_PathID": 24394
+ },
+ "languageSelector": {
+  "m_FileID": 0,
+  "m_PathID": 25552
+ },
+ "showPromoCodeView": {
+  "m_FileID": 0,
+  "m_PathID": 25530
+ },
+ "showLanguagesView": {
+  "m_FileID": 0,
+  "m_PathID": 23403
+ },
+ "hideLanguagesView": {
+  "m_FileID": 0,
+  "m_PathID": 24986
+ },
+ "versionLabel": {
+  "m_FileID": 0,
+  "m_PathID": 22746
+ },
+ "unitSpeed": {
+  "m_FileID": 0,
+  "m_PathID": 24019
+ },
+ "cameraSpeed": {
+  "m_FileID": 0,
+  "m_PathID": 23256
+ },
+ "saveSyncWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 2983
+ },
+ "saveSyncButton": {
+  "m_FileID": 0,
+  "m_PathID": 22396
+ },
+ "saveSyncProcessingButton": {
+  "m_FileID": 0,
+  "m_PathID": 20926
+ },
+ "connectBackground": {
+  "m_FileID": 0,
+  "m_PathID": 6093
+ },
+ "disconnectBackground": {
+  "m_FileID": 0,
+  "m_PathID": 3946
+ },
+ "androidSyncConnect": {
+  "m_FileID": 0,
+  "m_PathID": 5031
+ },
+ "androidSyncDisconnect": {
+  "m_FileID": 0,
+  "m_PathID": 3655
+ },
+ "iOSSyncConnect": {
+  "m_FileID": 0,
+  "m_PathID": 6148
+ },
+ "iOSSyncDisconnect": {
+  "m_FileID": 0,
+  "m_PathID": 4272
+ },
+ "saveSyncConfirmationWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 3708
+ },
+ "saveSyncConfirmationLoadButton": {
+  "m_FileID": 0,
+  "m_PathID": 24317
+ },
+ "saveSyncConfirmationSaveButton": {
+  "m_FileID": 0,
+  "m_PathID": 21911
+ },
+ "facebookButton": {
+  "m_FileID": 0,
+  "m_PathID": 24383
+ },
+ "instagramButton": {
+  "m_FileID": 0,
+  "m_PathID": 21907
+ },
+ "telegramButton": {
+  "m_FileID": 0,
+  "m_PathID": 24464
+ },
+ "discordButton": {
+  "m_FileID": 0,
+  "m_PathID": 24592
+ },
+ "playerNickname": {
+  "m_FileID": 0,
+  "m_PathID": 25176
+ },
+ "playerIconButton": {
+  "m_FileID": 0,
+  "m_PathID": 24266
+ }
+}

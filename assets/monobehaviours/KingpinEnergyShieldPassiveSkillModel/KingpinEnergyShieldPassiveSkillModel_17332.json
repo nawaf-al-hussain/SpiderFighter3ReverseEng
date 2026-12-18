@@ -1,0 +1,110 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 101669928960
+ },
+ "m_Name": "KingpinEnergyShield_Red",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "energy_shield_effect_red",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "appearDuration": 3.0,
+ "appearIntensity": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.9967041015625,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "absorbHealthIntensity": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "color": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 32
+ },
+ "absorbHealth": 50000,
+ "skillChain": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "hasDisappearAnimation": 1,
+ "takeHitAnimationDuration": 0.0,
+ "takeHitBias": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "shieldExplosionEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "takeHitEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

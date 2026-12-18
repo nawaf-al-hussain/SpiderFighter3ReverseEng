@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5533716534926508032
+ },
+ "m_Name": "PFX_Skinned_Spider_BND_Dash",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": -1833575520945264572
+ },
+ "effectPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_default"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -1833575520945264572
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_whitegold"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 2766429601452492760
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_zergkiller"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 4067357851134876586
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_insectkiller"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 4067357851134876586
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -4194698454249222346
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -3738159199532613632
+ },
+ "m_Name": "",
+ "dummyLootBox": {
+  "m_FileID": 0,
+  "m_PathID": -4194766793419986744
+ },
+ "presetKey": {
+  "value": "fb639885bd083442b92a94605f187b42"
+ },
+ "worldSpaceIndicatorId": {
+  "value": "PunchWheelOfFortune"
+ }
+}

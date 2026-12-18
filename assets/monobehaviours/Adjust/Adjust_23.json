@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 56438554624
+ },
+ "m_Name": "",
+ "startManually": 1,
+ "appToken": "",
+ "environment": 0,
+ "logLevel": 3,
+ "coppaCompliance": 0,
+ "sendInBackground": 0,
+ "launchDeferredDeeplink": 1,
+ "costDataInAttribution": 0,
+ "linkMe": 0,
+ "deviceIdsReadingOnce": 0,
+ "eventDeduplicationIdsMaxSize": 0,
+ "firstSessionDelay": 0,
+ "defaultTracker": "",
+ "storeName": "",
+ "storeAppId": "",
+ "urlStrategyDomains": [],
+ "shouldUseSubdomains": 0,
+ "isDataResidency": 0,
+ "preinstallTracking": 0,
+ "preinstallFilePath": "",
+ "fbAppId": "",
+ "adServices": 1,
+ "idfaReading": 1,
+ "idfvReading": 1,
+ "skanAttribution": 1,
+ "appTrackingTransparencyUsage": 1,
+ "attConsentWaitingInterval": 0
+}

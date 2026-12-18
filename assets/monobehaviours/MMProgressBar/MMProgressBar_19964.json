@@ -1,0 +1,306 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2274
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8053063680
+ },
+ "m_Name": "",
+ "PlayerID": "",
+ "ForegroundBar": {
+  "m_FileID": 0,
+  "m_PathID": 11860
+ },
+ "DelayedBarDecreasing": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "DelayedBarIncreasing": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "MinimumBarFillValue": 0.0,
+ "MaximumBarFillValue": 1.0,
+ "SetInitialFillValueOnStart": 0,
+ "InitialFillValue": 0.0,
+ "BarDirection": 0,
+ "FillMode": 0,
+ "TimeScale": 0,
+ "BarFillMode": 0,
+ "LerpForegroundBar": 1,
+ "LerpForegroundBarSpeedDecreasing": 15.0,
+ "LerpForegroundBarSpeedIncreasing": 15.0,
+ "LerpForegroundBarDurationDecreasing": 0.20000000298023224,
+ "LerpForegroundBarDurationIncreasing": 0.20000000298023224,
+ "LerpForegroundBarCurveDecreasing": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "LerpForegroundBarCurveIncreasing": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "DecreasingDelay": 1.0,
+ "LerpDecreasingDelayedBar": 1,
+ "LerpDecreasingDelayedBarSpeed": 15.0,
+ "LerpDecreasingDelayedBarDuration": 0.20000000298023224,
+ "LerpDecreasingDelayedBarCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "IncreasingDelay": 1.0,
+ "LerpIncreasingDelayedBar": 1,
+ "LerpIncreasingDelayedBarSpeed": 15.0,
+ "LerpIncreasingDelayedBarDuration": 0.20000000298023224,
+ "LerpIncreasingDelayedBarCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "BumpScaleOnChange": 1,
+ "BumpOnIncrease": 0,
+ "BumpOnDecrease": 0,
+ "BumpDuration": 0.20000000298023224,
+ "ChangeColorWhenBumping": 1,
+ "StoreBarColorOnPlay": 1,
+ "BumpColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "BumpScaleAnimationCurve": {
+  "m_Curve": [
+   {
+    "time": 0.30000001192092896,
+    "value": 1.0499999523162842,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "BumpColorAnimationCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.30000001192092896,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "ApplyBumpIntensityMultiplier": 0,
+ "BumpIntensityMultiplier": {
+  "m_Curve": [
+   {
+    "time": -1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "OnBump": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnBumpIntensity": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnBarMovementDecreasingStart": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnBarMovementDecreasingStop": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnBarMovementIncreasingStart": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnBarMovementIncreasingStop": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "PercentageText": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "PercentageTextMeshPro": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TextPrefix": "",
+ "TextSuffix": "",
+ "TextValueMultiplier": 1.0,
+ "TextFormat": "000",
+ "DisplayTotal": 0,
+ "TotalSeparator": " / ",
+ "DebugNewTargetValue": 0.0,
+ "DebugUpdateBarButton": 0,
+ "DebugSetBarButton": 0,
+ "TestBumpButton": 0,
+ "Plus10PercentButton": 0,
+ "Minus10PercentButton": 0,
+ "BarProgress": 0.0,
+ "BarTarget": 0.0,
+ "DelayedBarIncreasingProgress": 0.0,
+ "DelayedBarDecreasingProgress": 0.0
+}

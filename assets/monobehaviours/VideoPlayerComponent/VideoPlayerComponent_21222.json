@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6022
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3707764736
+ },
+ "m_Name": "",
+ "_videoPreview": {
+  "m_FileID": 0,
+  "m_PathID": 16560
+ },
+ "_videoSpinner": {
+  "m_FileID": 0,
+  "m_PathID": 15349
+ },
+ "_rawImage": {
+  "m_FileID": 0,
+  "m_PathID": 22777
+ },
+ "_videoTexture": {
+  "m_FileID": 0,
+  "m_PathID": 671
+ }
+}

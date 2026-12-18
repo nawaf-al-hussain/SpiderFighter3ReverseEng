@@ -1,0 +1,80 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3367244391537729366
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5580265553169219584
+ },
+ "m_Name": "",
+ "_canvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 3367039222762122422
+ },
+ "_rectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 3367253460447453847
+ },
+ "_actionProcessingButton": {
+  "m_FileID": 0,
+  "m_PathID": 3367028470848955696
+ },
+ "_errorTextTransform": {
+  "m_FileID": 0,
+  "m_PathID": 3367196813676391415
+ },
+ "_background": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 3367180377494233254
+ },
+ "_titleLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_titleText": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_titleTextFontApplier": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_actionButton": {
+  "m_FileID": 0,
+  "m_PathID": 3367209624465801717
+ },
+ "_buttonLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 3367259307980219459
+ },
+ "_buttonText": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_buttonTextFontApplier": {
+  "m_FileID": 0,
+  "m_PathID": 3367130806906295490
+ },
+ "_buttonBackground": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_dropsPulseTarget": {
+  "m_FileID": 0,
+  "m_PathID": 3367195237366821315
+ },
+ "_dropsGraphic": {
+  "m_FileID": 0,
+  "m_PathID": 3367124096811249422
+ },
+ "_circleGraphic": {
+  "m_FileID": 0,
+  "m_PathID": 3367176539921776747
+ }
+}

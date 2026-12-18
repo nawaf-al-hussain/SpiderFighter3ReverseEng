@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 82476793856
+ },
+ "m_Name": "LandingMovementStateSettings_Iron",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "maxHorizontalVelocity": 22.700000762939453,
+ "minVerticalVelocity": 10.0,
+ "landingWithStomp": {
+  "parameterName": "Jump",
+  "parameterValue": 2004
+ }
+}

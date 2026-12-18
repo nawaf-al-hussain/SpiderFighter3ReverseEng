@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2771
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 155390574592
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "progressImage": {
+  "m_FileID": 0,
+  "m_PathID": 22214
+ },
+ "label": {
+  "m_FileID": 0,
+  "m_PathID": 25596
+ }
+}

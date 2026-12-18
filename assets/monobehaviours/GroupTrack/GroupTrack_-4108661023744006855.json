@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Animations",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -4108426454531993459
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4108534831560704074
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4108500047452421915
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4108662592767406320
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4108679297831053979
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

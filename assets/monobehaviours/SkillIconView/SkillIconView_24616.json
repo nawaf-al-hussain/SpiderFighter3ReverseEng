@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4184
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 76420218880
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_skillIcon": {
+  "m_FileID": 0,
+  "m_PathID": 21897
+ },
+ "_background": {
+  "m_FileID": 0,
+  "m_PathID": 21646
+ },
+ "_unavailableSkillBackground": {
+  "m_FileID": 0,
+  "m_PathID": 1010
+ },
+ "_unavailableSkillColor": {
+  "r": 0.33725491166114807,
+  "g": 0.40392157435417175,
+  "b": 0.6823529601097107,
+  "a": 1.0
+ },
+ "_availableSkillBackground": {
+  "m_FileID": 0,
+  "m_PathID": 1148
+ },
+ "_availableSkillColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "_purchasedSkillBackground": {
+  "m_FileID": 0,
+  "m_PathID": 1201
+ },
+ "_purchasedSkillColor": {
+  "r": 0.11372549086809158,
+  "g": 0.18039216101169586,
+  "b": 0.3490196168422699,
+  "a": 1.0
+ }
+}

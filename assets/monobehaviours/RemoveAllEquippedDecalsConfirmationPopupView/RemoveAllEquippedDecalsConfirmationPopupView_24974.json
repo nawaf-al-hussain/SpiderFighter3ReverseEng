@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6803
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 116819755008
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_descriptionText": {
+  "m_FileID": 0,
+  "m_PathID": 25651
+ },
+ "_positiveButton": {
+  "m_FileID": 0,
+  "m_PathID": 23725
+ },
+ "_positiveButtonText": {
+  "m_FileID": 0,
+  "m_PathID": 21891
+ },
+ "_negativeButton": {
+  "m_FileID": 0,
+  "m_PathID": 20919
+ },
+ "_negativeButtonText": {
+  "m_FileID": 0,
+  "m_PathID": 20395
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3265
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 99891544064
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16315
+ },
+ "attackIcon": {
+  "m_FileID": 0,
+  "m_PathID": 2525
+ },
+ "headOffset": {
+  "x": 0.0,
+  "y": 0.550000011920929,
+  "z": 0.0
+ },
+ "healthView": {
+  "m_FileID": 0,
+  "m_PathID": 22389
+ },
+ "shieldViews": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 21352
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19952
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24139
+  }
+ ],
+ "moveSpeed": 1000.0
+}

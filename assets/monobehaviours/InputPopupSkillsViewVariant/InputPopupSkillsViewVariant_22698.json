@@ -1,0 +1,135 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3736
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 98163490816
+ },
+ "m_Name": "",
+ "preparedButtons": [
+  {
+   "SkillFamily": [
+    1
+   ],
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 21985
+   },
+   "AdditionalButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "SkillFamily": [
+    2
+   ],
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 24086
+   },
+   "AdditionalButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "SkillFamily": [
+    3
+   ],
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 21924
+   },
+   "AdditionalButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "SkillFamily": [
+    4
+   ],
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 22472
+   },
+   "AdditionalButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "SkillFamily": [
+    5
+   ],
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 20195
+   },
+   "AdditionalButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "SkillFamily": [
+    6
+   ],
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 24812
+   },
+   "AdditionalButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "SkillFamily": [
+    7
+   ],
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 23919
+   },
+   "AdditionalButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "SkillFamily": [
+    8
+   ],
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 21837
+   },
+   "AdditionalButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "SkillFamily": [
+    9
+   ],
+   "Button": {
+    "m_FileID": 0,
+    "m_PathID": 21042
+   },
+   "AdditionalButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ],
+ "rectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 14807
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 73517760512
+ },
+ "m_Name": "CharacterVignetteSetConfig",
+ "items": [
+  {
+   "Id": "Wolverine/Fatality",
+   "DefaultPreset": {
+    "VignetteType": 0,
+    "VignetteMaterial": {
+     "Material": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "BackImage": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "BackImageColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     }
+    },
+    "VignetteBlinkSettings": {
+     "Image": {
+      "m_FileID": 0,
+      "m_PathID": 824
+     },
+     "showColor": {
+      "r": 0.501960813999176,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.5490196347236633
+     },
+     "hideColor": {
+      "r": 1.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "curve": {
+      "m_Curve": [
+       {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 13.975515365600586,
+        "outSlope": 13.975515365600586,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.08062387257814407
+       },
+       {
+        "time": 0.1547175496816635,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+       },
+       {
+        "time": 1.0,
+        "value": 0.0,
+        "inSlope": -3.8157992362976074,
+        "outSlope": -3.8157992362976074,
+        "weightedMode": 0,
+        "inWeight": 0.06065619736909866,
+        "outWeight": 0.0
+       }
+      ],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+     },
+     "duration": 4.0,
+     "stopActiveAction": 1,
+     "imageAlwaysActive": 1,
+     "loop": 0
+    },
+    "VignetteParticleSettings": {
+     "ParticlesPanelPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     }
+    }
+   },
+   "HasSkinnedPresets": 0,
+   "SkinnedPresets": []
+  },
+  {
+   "Id": "Venom/Vignette",
+   "DefaultPreset": {
+    "VignetteType": 1,
+    "VignetteMaterial": {
+     "Material": {
+      "m_FileID": 0,
+      "m_PathID": 13
+     },
+     "BackImage": {
+      "m_FileID": 0,
+      "m_PathID": 824
+     },
+     "BackImageColor": {
+      "r": 0.05300416797399521,
+      "g": 0.11588409543037415,
+      "b": 0.25157225131988525,
+      "a": 1.0
+     }
+    },
+    "VignetteBlinkSettings": {
+     "Image": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "showColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "hideColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "curve": {
+      "m_Curve": [],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+     },
+     "duration": 0.0,
+     "stopActiveAction": 0,
+     "imageAlwaysActive": 0,
+     "loop": 0
+    },
+    "VignetteParticleSettings": {
+     "ParticlesPanelPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     }
+    }
+   },
+   "HasSkinnedPresets": 1,
+   "SkinnedPresets": [
+    {
+     "CharacterSkinId": {
+      "value": "venom_frozen"
+     },
+     "Preset": {
+      "VignetteType": 1,
+      "VignetteMaterial": {
+       "Material": {
+        "m_FileID": 0,
+        "m_PathID": 14
+       },
+       "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 824
+       },
+       "BackImageColor": {
+        "r": 0.2678295075893402,
+        "g": 0.3327062726020813,
+        "b": 0.4654087424278259,
+        "a": 0.9803921580314636
+       }
+      },
+      "VignetteBlinkSettings": {
+       "Image": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "showColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "hideColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "curve": {
+        "m_Curve": [],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+       },
+       "duration": 0.0,
+       "stopActiveAction": 0,
+       "imageAlwaysActive": 0,
+       "loop": 0
+      },
+      "VignetteParticleSettings": {
+       "ParticlesPanelPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       }
+      }
+     }
+    },
+    {
+     "CharacterSkinId": {
+      "value": "venom_premium"
+     },
+     "Preset": {
+      "VignetteType": 1,
+      "VignetteMaterial": {
+       "Material": {
+        "m_FileID": 0,
+        "m_PathID": 15
+       },
+       "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 824
+       },
+       "BackImageColor": {
+        "r": 0.11949676275253296,
+        "g": 0.1138601154088974,
+        "b": 0.1138601154088974,
+        "a": 1.0
+       }
+      },
+      "VignetteBlinkSettings": {
+       "Image": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "showColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "hideColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+       },
+       "curve": {
+        "m_Curve": [],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+       },
+       "duration": 0.0,
+       "stopActiveAction": 0,
+       "imageAlwaysActive": 0,
+       "loop": 0
+      },
+      "VignetteParticleSettings": {
+       "ParticlesPanelPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "Id": "InPaint",
+   "DefaultPreset": {
+    "VignetteType": 2,
+    "VignetteMaterial": {
+     "Material": {
+      "m_FileID": 0,
+      "m_PathID": 12
+     },
+     "BackImage": {
+      "m_FileID": 0,
+      "m_PathID": 824
+     },
+     "BackImageColor": {
+      "r": 0.06506761163473129,
+      "g": 0.05669279769062996,
+      "b": 0.9245283007621765,
+      "a": 1.0
+     }
+    },
+    "VignetteBlinkSettings": {
+     "Image": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "showColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "hideColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "curve": {
+      "m_Curve": [],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+     },
+     "duration": 0.0,
+     "stopActiveAction": 0,
+     "imageAlwaysActive": 0,
+     "loop": 0
+    },
+    "VignetteParticleSettings": {
+     "ParticlesPanelPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 15678
+     }
+    }
+   },
+   "HasSkinnedPresets": 0,
+   "SkinnedPresets": []
+  },
+  {
+   "Id": "Slime",
+   "DefaultPreset": {
+    "VignetteType": 2,
+    "VignetteMaterial": {
+     "Material": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "BackImage": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "BackImageColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     }
+    },
+    "VignetteBlinkSettings": {
+     "Image": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "showColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "hideColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 0.0
+     },
+     "curve": {
+      "m_Curve": [],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+     },
+     "duration": 0.0,
+     "stopActiveAction": 0,
+     "imageAlwaysActive": 0,
+     "loop": 0
+    },
+    "VignetteParticleSettings": {
+     "ParticlesPanelPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 15677
+     }
+    }
+   },
+   "HasSkinnedPresets": 0,
+   "SkinnedPresets": []
+  }
+ ]
+}

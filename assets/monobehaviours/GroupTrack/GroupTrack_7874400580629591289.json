@@ -1,0 +1,62 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "HackerGirl",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 7874282308017635689
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874389621643525728
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874466899897447077
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874466765476247302
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874449264150468400
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874486460858097401
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874444957229568350
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7874366638060534365
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

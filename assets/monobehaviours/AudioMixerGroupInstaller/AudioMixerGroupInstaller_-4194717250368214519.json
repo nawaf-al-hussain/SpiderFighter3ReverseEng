@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -4194765402454910664
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -4625757316799528960
+ },
+ "m_Name": "",
+ "_audioSource": {
+  "m_FileID": 0,
+  "m_PathID": -4194660435242061101
+ },
+ "_audioMixerGroupId": {
+  "value": "Graffiti"
+ }
+}

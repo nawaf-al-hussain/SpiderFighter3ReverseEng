@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4465
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 120846286848
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "promoCodeInput": {
+  "m_FileID": 0,
+  "m_PathID": 20189
+ },
+ "errorMessage": {
+  "m_FileID": 0,
+  "m_PathID": 3442
+ },
+ "activateButton": {
+  "m_FileID": 0,
+  "m_PathID": 20597
+ },
+ "closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 22533
+ },
+ "discordButtonFromPromoCodeView": {
+  "m_FileID": 0,
+  "m_PathID": 22608
+ }
+}

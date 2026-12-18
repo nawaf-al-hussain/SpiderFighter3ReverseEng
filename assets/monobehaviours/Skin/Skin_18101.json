@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 88634032128
+ },
+ "m_Name": "Police",
+ "skin": {
+  "m_AssetGUID": "5320bd85f7cd94f238ac7bae3392089a",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "defaultScale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ }
+}

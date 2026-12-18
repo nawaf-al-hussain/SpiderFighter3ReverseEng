@@ -1,0 +1,298 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 40835743744
+ },
+ "m_Name": "Unit Skills Decoder Dictionary",
+ "skinDecoders": [
+  {
+   "preset": {
+    "m_FileID": 0,
+    "m_PathID": 18209
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16977
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16987
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17831
+   }
+  },
+  {
+   "preset": {
+    "m_FileID": 0,
+    "m_PathID": 18203
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16966
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16982
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17826
+   }
+  },
+  {
+   "preset": {
+    "m_FileID": 0,
+    "m_PathID": 18206
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16974
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16984
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17828
+   }
+  },
+  {
+   "preset": {
+    "m_FileID": 0,
+    "m_PathID": 18202
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16965
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16981
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17825
+   }
+  },
+  {
+   "preset": {
+    "m_FileID": 0,
+    "m_PathID": 18207
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16975
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16985
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17829
+   }
+  },
+  {
+   "preset": {
+    "m_FileID": 0,
+    "m_PathID": 18212
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16980
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16990
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17834
+   }
+  },
+  {
+   "preset": {
+    "m_FileID": 0,
+    "m_PathID": 18211
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16979
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16989
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17833
+   }
+  },
+  {
+   "preset": {
+    "m_FileID": 0,
+    "m_PathID": 18205
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16973
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16983
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17827
+   }
+  },
+  {
+   "preset": {
+    "m_FileID": 0,
+    "m_PathID": 18208
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16976
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16986
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17830
+   }
+  },
+  {
+   "preset": {
+    "m_FileID": 0,
+    "m_PathID": 18210
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16978
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16988
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17832
+   }
+  }
+ ],
+ "gadgetDecoders": [
+  {
+   "gadgetId": {
+    "value": "SpiderGadgetBrassKnuckles"
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16967
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "gadgetId": {
+    "value": "SpiderGadgetStunTurret"
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16971
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16991
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17835
+   }
+  },
+  {
+   "gadgetId": {
+    "value": "SpiderGadgetWebShot"
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16972
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 16992
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 17836
+   }
+  },
+  {
+   "gadgetId": {
+    "value": "IronGadgetEnergeticShield"
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16969
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "gadgetId": {
+    "value": "IronGadgetFireflyDrone"
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16970
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "gadgetId": {
+    "value": "SandmanGadgetCloneBooster"
+   },
+   "decoder": {
+    "m_FileID": 0,
+    "m_PathID": 16968
+   },
+   "activeSkillsSequence": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "activeSkillsResources": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 159098339328
+ },
+ "m_Name": "GameConfig",
+ "version": "3.55.5",
+ "gameSettingsConfig": {
+  "offInternetInterval": 0.10000000149011612,
+  "joystickPosition": {
+   "x": 320.0,
+   "y": 320.0
+  },
+  "lastPunchTime": 5.0,
+  "firstBlockingTutorialDuration": 20.0,
+  "secondBlockingTutorialDuration": 20.0,
+  "spinnerSlowMotionConfig": {
+   "enableSlowMotionDuration": 0.30000001192092896,
+   "resetSlowMotionDuration": 0.10000000149011612,
+   "slowMotionTimeScaleValue": 0.05000000074505806
+  },
+  "inGameTrackingEventEnabled": 0,
+  "inGameTrackingEventSendIntervalSeconds": 10.0,
+  "performanceTrackingPeriodSeconds": 10.0,
+  "mrecAdsPopupCloseButtonShowDelaySeconds": 3.0,
+  "interstitialDelayInSeconds": 1.0,
+  "skillSlotsPosition": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "wheelCooldownInSeconds": 240.0,
+  "perfDowngradeCycleCount": 0,
+  "enemiesHPMultiplier": 1.0,
+  "inputLayoutId": "default",
+  "cutsceneSpeed": 1.0,
+  "testChinaAmbushSpawnDelay": 20.0,
+  "firstPersonActivateCampaignLevel": 13
+ },
+ "gameFeaturesConfig": {
+  "isInAppPurchaseEnabled": 1,
+  "isPremiumSubscriptionEnabled": 1,
+  "isNoAdsPromoEnabled": 1,
+  "isChallengesEnabled": 0,
+  "isWhitelistAnalyticsEnabled": 1,
+  "isAdsScreenEnabled": 0,
+  "isByTimeInterstitialEnabled": 0,
+  "isTryHeroEnabled": 0,
+  "addBloatDataInAnalytics": 0,
+  "isAcceleratedStriderFallEnabled": 0,
+  "hasMicroActivities": 0,
+  "hasInterstitialAfterMicroActivities": 0,
+  "isPrewarmShadersEnabled": 0,
+  "isSkillCanBeObtainedByAdWithoutParent": 0,
+  "enableSpawnInHeroTowerOnFirstLaunch": 0,
+  "enableSpawnInHeroTowerExceptFirstLaunch": 0,
+  "unlockAllHeroInHeroTower": 1,
+  "isThrottlingAfterRewardedDisabled": 0,
+  "isMiniOffersDependOnFreePlayDisabled": 0,
+  "isOffersAsMiniOffersEnabled": 0,
+  "isRewardSurfingEnabled": 1,
+  "isInterstitialSurfingEnabled": 0,
+  "isBattleEffectsEnabled": 0,
+  "isRandomEnemySpawnEnabled": 0,
+  "isMoveToEncounterAtStartEnabled": 0,
+  "isFirstPersonCameraEnabled": 1,
+  "isCampaignEventMissionInjectionEnabled": 0,
+  "isDomeCampaignChainAutoCompleteEnable": 0,
+  "shouldSkipRepeatCampaign": 0,
+  "isAutoSelectNewHeroEnabled": 0,
+  "isShowingMegaPackOnHeroTowerExitEnabled": 1,
+  "isHighFloorAdPlacementsEnabled": 1,
+  "isBNDAutoStartEnabled": 0,
+  "isPromoCodeServiceEnabled": 1,
+  "isCutsceneSkinSwappingEnabled": 1,
+  "isBattlePassPageUnlockPopupEnabled": 0,
+  "isAdsWaterfallEnabled": 0,
+  "isPortalInitialEnabled": 0,
+  "isHardCurrencyFeatureEnabled": 1,
+  "isHeroesPartyRewardedEnabled": 1,
+  "isNewWebSwingEnabled": 0,
+  "isCoreChestsEnabled": 1,
+  "isBlackFridayOfferEnabled": 0,
+  "isHudSkillUnlockEnabled": 1,
+  "isShopCoresAdOfferEnabled": 1,
+  "isMemoryPressureUnloadEnabled": 1
+ },
+ "qualitySettingsConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16915
+ },
+ "adConfig": {
+  "interstitialThrottlingCohorts": [
+   {
+    "HoursFromSaveCreation": 0,
+    "ThrottlingDelay": 30
+   }
+  ],
+  "adWatchedNumberToTriggerAdsWatchedOptimization": 43,
+  "mrecDelaySeconds": 10,
+  "appLovinAdConfig": {
+   "sdkKey": "dXv14cpu46u6qi1n-NbT6TyT3-aqEp_sKvtPVfHamAhZukLs5xPCULgXJFLX2LOMEGnlw2JgD0F5kaxpWK0_gg",
+   "interstitialAdUnitId": "765940f152361511",
+   "rewardedAdUnitId": "590e50d6572d5ff4",
+   "interstitialHighFloorAdUnitId": "d9e8c433cea744de",
+   "rewardedHighFloorAdUnitId": "6f490e1f097450d6",
+   "highFloorAdLoadRetryAttempts": 0,
+   "highFloorAdLoadRetryDelaySeconds": 5,
+   "waterfall": {
+    "adSetId": "default",
+    "loadTimeoutSeconds": 10.0,
+    "retryMode": 0,
+    "interstitialAdUnitIds": [
+     "d9e8c433cea744de",
+     "765940f152361511"
+    ],
+    "rewardedAdUnitIds": [
+     "6f490e1f097450d6",
+     "590e50d6572d5ff4"
+    ]
+   },
+   "interstitialSelectiveInitAdUnitId": "9c81c77ab4a5837c",
+   "rewardedSelectiveInitAdUnitId": "bc064ab46b2ea6b0",
+   "mrecAdUnitId": "de400b004f2fff4c",
+   "selectiveInitRAMThresholdInMb": 3072,
+   "isVerboseLogging": 0
+  },
+  "excludeNoAdsRewardedPlacementNames": [
+   {
+    "value": "StoreCase"
+   },
+   {
+    "value": "LocationLootbox"
+   },
+   {
+    "value": "HardCashReward"
+   }
+  ],
+  "interstitialAvailabilityConfig": {
+   "campaignLevelRequired": 1,
+   "showInBattle": 1,
+   "placementOverrides": [
+    {
+     "placementName": {
+      "value": "DecalChoice"
+     },
+     "campaignLevelRequired": 999999,
+     "showInBattle": 1
+    }
+   ]
+  },
+  "showInterstitialOnScreenChangeConfig": {
+   "items": [
+    {
+     "closedScreen": {
+      "value": "ShopPopupViewMediator"
+     },
+     "openedScreen": {
+      "value": "BattleScreenViewMediator"
+     }
+    },
+    {
+     "closedScreen": {
+      "value": "SettingsPopupViewMediator"
+     },
+     "openedScreen": {
+      "value": "BattleScreenViewMediator"
+     }
+    },
+    {
+     "closedScreen": {
+      "value": "HeroesScreenViewMediator"
+     },
+     "openedScreen": {
+      "value": "BattleScreenViewMediator"
+     }
+    },
+    {
+     "closedScreen": {
+      "value": "BattlePassScreenViewMediator"
+     },
+     "openedScreen": {
+      "value": "BattleScreenViewMediator"
+     }
+    }
+   ]
+  },
+  "freePlayLandingInterstitialIntervalSeconds": 10,
+  "inactiveInterstitialIntervalSeconds": 15,
+  "displayTimeoutIntervalSeconds": 10,
+  "initialAdTokenAmount": 6,
+  "interstitialByTimeIntervalInSeconds": 60,
+  "byTimeShowTimerIfLessSeconds": 30,
+  "interstitialReplaceWithRewardedConfig": {
+   "replacedPlacements": [
+    {
+     "value": "Inactive"
+    }
+   ]
+  },
+  "interstitialPlacementsTokenIgnore": [
+   {
+    "value": "WatchedSupportTV"
+   }
+  ],
+  "interstitialPlacementsThrottlingIgnore": [
+   {
+    "value": "WatchedSupportTV"
+   },
+   {
+    "value": "WheelOfFortune"
+   }
+  ],
+  "isNoInterstitialFeatureEnabled": 0,
+  "noInterstitialFeatureExtensionHours": 24,
+  "noInterstitialFeatureCohorts": [
+   {
+    "HoursFromSaveCreation": 24,
+    "NoInterstitialSeconds": 1200.0
+   },
+   {
+    "HoursFromSaveCreation": 48,
+    "NoInterstitialSeconds": 600.0
+   },
+   {
+    "HoursFromSaveCreation": 72,
+    "NoInterstitialSeconds": 300.0
+   },
+   {
+    "HoursFromSaveCreation": 96,
+    "NoInterstitialSeconds": 180.0
+   }
+  ],
+  "cameraAdType": 2
+ },
+ "rateUsConfig": {
+  "levels": [
+   7,
+   63
+  ]
+ },
+ "startGameContentPackId": {
+  "value": "content_pack_start_game"
+ },
+ "shopAdsConfig": {
+  "cooldownMinutes": 5,
+  "offer": {
+   "value": "StoreCase"
+  },
+  "coreRewards": [
+   2,
+   5,
+   10
+  ],
+  "rewardWindowMinutes": 720
+ },
+ "offerTimeLimitConfig": {
+  "offer": {
+   "value": "Offer_BlackFriday"
+  },
+  "endDay": 7,
+  "endMonth": 12,
+  "endYear": 2026
+ },
+ "analyticsConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16876
+ },
+ "campaignConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16882
+ },
+ "premiumSubscriptionConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16909
+ },
+ "communityLinkConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16889
+ },
+ "inAppPurchaseSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16904
+ },
+ "characterSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16886
+ },
+ "gadgetSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16898
+ },
+ "contentPackSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16890
+ },
+ "offerSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16908
+ },
+ "shopConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16916
+ },
+ "charactersSkillSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17003
+ },
+ "gadgetsSkillSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17010
+ },
+ "characterUnlockSequenceSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16887
+ },
+ "characterHeroScreenLockedConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16885
+ },
+ "promoPremiumOfferVisualSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16914
+ },
+ "bannerSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16877
+ },
+ "promoNoAdsConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16913
+ },
+ "portalMissionConfig": {
+  "campaignLevelRequired": 32,
+  "campaignLevelInterval": 1,
+  "acceptanceDistance": 15.0,
+  "failDistance": 150.0,
+  "activationNotificationConfig": {
+   "mainColor": {
+    "r": 1.0,
+    "g": 0.3960784375667572,
+    "b": 0.003921568859368563,
+    "a": 1.0
+   },
+   "textColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "missionIconId": {
+    "value": "Notification_Portal_Icon"
+   },
+   "notificationLocalizationId": {
+    "mTerm": "common/Portal_Invasion",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  }
+ },
+ "charactersSkinSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17023
+ },
+ "decalUnlockerSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16804
+ },
+ "hiddenUnlockerSkinSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17024
+ },
+ "characterSkinUnlockerSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17022
+ },
+ "carChaseMissionConfig": {
+  "MissionCarSearchDistance": 45.0,
+  "DefaultCarColliderSize": 5.0,
+  "OverrideWebHandleSizeForCharacter": []
+ },
+ "cashIconSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16884
+ },
+ "progressionCounterSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16910
+ },
+ "districtSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16895
+ },
+ "skillScreenAdsConfig": {
+  "cooldownMinutes": 5
+ },
+ "languageSettingsConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16905
+ },
+ "soundsConfig": {
+  "minTimeToPlayNextStepSound": 0.05000000074505806,
+  "minTimeToPlayNextPlayerTakeDamageSound": 1.0,
+  "minTimeToPlayNextEnemyTakeDamageSound": 0.699999988079071
+ },
+ "suitcaseConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16920
+ },
+ "arenaSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16748
+ },
+ "buttonVisibilitySetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16880
+ },
+ "eventMissionSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16819
+ },
+ "characterSkinNotificationSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17011
+ },
+ "miniOffersConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16927
+ },
+ "offerMiniOfferSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16907
+ },
+ "crossPromoSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16893
+ },
+ "crossPromoMiniOfferSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16892
+ },
+ "enemyRandomizationConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16812
+ },
+ "decalsSetConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16803
+ },
+ "battlePassConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16878
+ },
+ "hardCurrencyConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16900
+ },
+ "heroesPartyRewardedConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16902
+ },
+ "swingConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16922
+ },
+ "coreRewardConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16891
+ },
+ "hudSkillUnlockConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16903
+ },
+ "freeFlowFightConfig": {
+  "m_FileID": 0,
+  "m_PathID": 16897
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6590
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 125191585792
+ },
+ "m_Name": "",
+ "_virtualMouseInput": {
+  "m_FileID": 0,
+  "m_PathID": 23248
+ },
+ "_resetCursorPositionAction": {
+  "m_FileID": 0,
+  "m_PathID": 18755
+ },
+ "_toggleCursorAction": {
+  "m_FileID": 0,
+  "m_PathID": 16626
+ }
+}

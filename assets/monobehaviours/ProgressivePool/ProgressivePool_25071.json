@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3773
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 152739774464
+ },
+ "m_Name": "",
+ "prefab": {
+  "m_FileID": 0,
+  "m_PathID": 23412
+ },
+ "initOnStart": 1,
+ "countInstancedObjectsOnStart": 5,
+ "parent": {
+  "m_FileID": 0,
+  "m_PathID": 13234
+ }
+}

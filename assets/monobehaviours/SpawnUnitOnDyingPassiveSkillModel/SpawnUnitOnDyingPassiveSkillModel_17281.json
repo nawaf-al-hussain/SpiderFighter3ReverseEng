@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 131550150656
+ },
+ "m_Name": "SpawnMediumGolemOnDying_Camp",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "",
+ "skillFamily": 1,
+ "duration": -1.0,
+ "_unitPresets": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18648
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18668
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18648
+  }
+ ],
+ "_spawnDelay": 5.0,
+ "_canSpawnAfterMissionEnd": 0
+}

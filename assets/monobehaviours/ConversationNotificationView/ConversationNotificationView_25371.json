@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2515
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 126047223808
+ },
+ "m_Name": "",
+ "canvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16349
+ },
+ "coloredImages": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 22299
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20790
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21734
+  }
+ ],
+ "notificationLabelLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 22966
+ },
+ "horizontalLayoutGroup": {
+  "m_FileID": 0,
+  "m_PathID": 23353
+ }
+}

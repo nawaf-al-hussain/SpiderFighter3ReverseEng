@@ -1,0 +1,279 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 9317
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3942645760
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "DefaultState": {
+  "NavigationStateData": [
+   {
+    "NavMeshSurface": {
+     "m_FileID": 0,
+     "m_PathID": 77411
+    },
+    "IsEnable": 0
+   },
+   {
+    "NavMeshSurface": {
+     "m_FileID": 0,
+     "m_PathID": 77406
+    },
+    "IsEnable": 0
+   },
+   {
+    "NavMeshSurface": {
+     "m_FileID": 0,
+     "m_PathID": 77410
+    },
+    "IsEnable": 0
+   },
+   {
+    "NavMeshSurface": {
+     "m_FileID": 0,
+     "m_PathID": 77407
+    },
+    "IsEnable": 0
+   },
+   {
+    "NavMeshSurface": {
+     "m_FileID": 0,
+     "m_PathID": 77408
+    },
+    "IsEnable": 0
+   }
+  ]
+ },
+ "States": [
+  {
+   "Name": "Without_Sand",
+   "IsDefault": 1,
+   "Data": {
+    "NavigationStateData": []
+   }
+  },
+  {
+   "Name": "Sand_0",
+   "IsDefault": 0,
+   "Data": {
+    "NavigationStateData": [
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77411
+      },
+      "IsEnable": 0
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77406
+      },
+      "IsEnable": 0
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77410
+      },
+      "IsEnable": 0
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77407
+      },
+      "IsEnable": 0
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77408
+      },
+      "IsEnable": 1
+     }
+    ]
+   }
+  },
+  {
+   "Name": "Sand_1",
+   "IsDefault": 0,
+   "Data": {
+    "NavigationStateData": [
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77411
+      },
+      "IsEnable": 0
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77406
+      },
+      "IsEnable": 0
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77410
+      },
+      "IsEnable": 0
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77407
+      },
+      "IsEnable": 1
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77408
+      },
+      "IsEnable": 1
+     }
+    ]
+   }
+  },
+  {
+   "Name": "Sand_2",
+   "IsDefault": 0,
+   "Data": {
+    "NavigationStateData": [
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77411
+      },
+      "IsEnable": 0
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77406
+      },
+      "IsEnable": 0
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77410
+      },
+      "IsEnable": 1
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77407
+      },
+      "IsEnable": 1
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77408
+      },
+      "IsEnable": 1
+     }
+    ]
+   }
+  },
+  {
+   "Name": "Sand_3",
+   "IsDefault": 0,
+   "Data": {
+    "NavigationStateData": [
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77411
+      },
+      "IsEnable": 0
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77406
+      },
+      "IsEnable": 1
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77410
+      },
+      "IsEnable": 1
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77407
+      },
+      "IsEnable": 1
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77408
+      },
+      "IsEnable": 1
+     }
+    ]
+   }
+  },
+  {
+   "Name": "Sand_4",
+   "IsDefault": 0,
+   "Data": {
+    "NavigationStateData": [
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77411
+      },
+      "IsEnable": 1
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77406
+      },
+      "IsEnable": 1
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77410
+      },
+      "IsEnable": 1
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77407
+      },
+      "IsEnable": 1
+     },
+     {
+      "NavMeshSurface": {
+       "m_FileID": 0,
+       "m_PathID": 77408
+      },
+      "IsEnable": 1
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "03_BugQueenTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086589383911448030
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086568041211278388
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086421134721517631
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086361201692366565
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086399621977828693
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086338927421972646
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6086490077883336896
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

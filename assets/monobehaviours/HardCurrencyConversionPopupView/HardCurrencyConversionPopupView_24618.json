@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5825
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 44526731264
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_ratioLocalizationParams": {
+  "m_FileID": 0,
+  "m_PathID": 20366
+ },
+ "_hardCashAmount": {
+  "m_FileID": 0,
+  "m_PathID": 24638
+ },
+ "_convertedCashAmount": {
+  "m_FileID": 0,
+  "m_PathID": 25168
+ },
+ "_applyButton": {
+  "m_FileID": 0,
+  "m_PathID": 21609
+ },
+ "_closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 25272
+ }
+}

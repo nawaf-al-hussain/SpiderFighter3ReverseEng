@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14294188032
+ },
+ "m_Name": "EnemyRandomizationPoolsConfig",
+ "_defaultPool": {
+  "m_FileID": 0,
+  "m_PathID": 18340
+ },
+ "_familyPools": [
+  {
+   "_missionFamily": 1,
+   "_pool": {
+    "m_FileID": 0,
+    "m_PathID": 18339
+   }
+  }
+ ]
+}

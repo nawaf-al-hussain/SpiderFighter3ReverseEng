@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2175
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 94355062784
+ },
+ "m_Name": "SR_",
+ "InfoBlockPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 19009
+ },
+ "LayoutContainer": {
+  "m_FileID": 0,
+  "m_PathID": 11630
+ },
+ "ToggleButton": {
+  "m_FileID": 0,
+  "m_PathID": 18930
+ }
+}

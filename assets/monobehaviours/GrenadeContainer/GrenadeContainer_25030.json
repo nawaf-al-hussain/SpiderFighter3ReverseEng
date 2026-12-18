@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2177
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 156598534144
+ },
+ "m_Name": "",
+ "triggerLayers": {
+  "m_Bits": 768
+ },
+ "thrower": {
+  "m_FileID": 0,
+  "m_PathID": 23430
+ },
+ "breakSound": {
+  "value": "empty"
+ },
+ "col": {
+  "m_FileID": 0,
+  "m_PathID": 7503
+ },
+ "_rigidbody": {
+  "m_FileID": 0,
+  "m_PathID": 7229
+ },
+ "spawnEffectId": {
+  "value": "PFX_Dead_X_GranateExpPool"
+ }
+}

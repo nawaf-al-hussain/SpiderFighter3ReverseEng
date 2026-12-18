@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -8708825859498771595
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6584405900226723840
+ },
+ "m_Name": "",
+ "_effectInvoker": {
+  "m_FileID": 0,
+  "m_PathID": -8708614821252926140
+ },
+ "_animator": {
+  "m_FileID": 0,
+  "m_PathID": -8708824042873689491
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 131550150656
+ },
+ "m_Name": "SpawnMediumGoldTornadoGolemOnDying",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "spawn_golems_on_dying",
+ "skillFamily": 1,
+ "duration": -1.0,
+ "_unitPresets": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18229
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18229
+  }
+ ],
+ "_spawnDelay": 1.0,
+ "_canSpawnAfterMissionEnd": 0
+}

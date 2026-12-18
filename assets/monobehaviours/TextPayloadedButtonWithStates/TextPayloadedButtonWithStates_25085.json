@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4685
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 156481093632
+ },
+ "m_Name": "",
+ "_states": [
+  {
+   "_key": "Active",
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 20831
+   }
+  },
+  {
+   "_key": "Inactive",
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 21639
+   }
+  },
+  {
+   "_key": "Locked",
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 22015
+   }
+  }
+ ],
+ "_texts": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 24185
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20549
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23818
+  }
+ ]
+}

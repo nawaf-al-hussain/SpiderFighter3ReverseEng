@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2534133142081749767
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -2250966991743483904
+ },
+ "m_Name": "",
+ "m_NoiseProfile": {
+  "m_FileID": 11,
+  "m_PathID": -3321293401854172619
+ },
+ "m_PivotOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_AmplitudeGain": 2.0,
+ "m_FrequencyGain": 0.800000011920929,
+ "mNoiseOffsets": {
+  "x": -97.10302734375,
+  "y": 961.7335205078125,
+  "z": -260.9988708496094
+ }
+}

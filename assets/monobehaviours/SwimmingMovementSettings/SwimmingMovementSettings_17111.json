@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 162420228096
+ },
+ "m_Name": "SwimmingMovementSettings",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "ExitStateScaleVelocity": 0.699999988079071,
+ "WallRunningMaxAngle": 50.0,
+ "WallRunningStartDelay": 0.0,
+ "SwimmingEffect": {
+  "value": "FX_Swimming_Loop"
+ },
+ "SwimmingEffectOffset": {
+  "x": 0.0,
+  "y": 0.20000000298023224,
+  "z": 0.0
+ },
+ "SkillToAdd": {
+  "m_FileID": 0,
+  "m_PathID": 17215
+ }
+}

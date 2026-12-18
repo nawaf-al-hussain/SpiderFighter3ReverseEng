@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 99119792128
+ },
+ "m_Name": "BrassKnuckles",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "brass_knuckles_gadget",
+ "skillFamily": 1,
+ "duration": -1.0,
+ "maxCharges": 1,
+ "chargeCooldown": 15.0,
+ "_baseAttackAttribute": {
+  "name": "BaseAttack"
+ },
+ "_baseAttackBoost": 95.0,
+ "_brassKnuckleEquipments": [
+  {
+   "value": "BrassKnuckleLeft"
+  },
+  {
+   "value": "BrassKnuckleRight"
+  }
+ ]
+}

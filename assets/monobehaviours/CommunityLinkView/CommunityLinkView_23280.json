@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6492
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24477958144
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16441
+ },
+ "close": {
+  "m_FileID": 0,
+  "m_PathID": 20863
+ },
+ "collectFacebookButton": {
+  "m_FileID": 0,
+  "m_PathID": 6742
+ },
+ "collectInstagramButton": {
+  "m_FileID": 0,
+  "m_PathID": 4370
+ },
+ "linkFacebookButton": {
+  "m_FileID": 0,
+  "m_PathID": 25300
+ },
+ "linkInstagramButton": {
+  "m_FileID": 0,
+  "m_PathID": 21951
+ },
+ "rewardAmount": {
+  "m_FileID": 0,
+  "m_PathID": 20915
+ }
+}

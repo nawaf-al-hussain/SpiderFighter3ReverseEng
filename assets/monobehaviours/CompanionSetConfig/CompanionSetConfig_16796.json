@@ -1,0 +1,146 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 158091706368
+ },
+ "m_Name": "CompanionSetConfig",
+ "companionStatsSetConfig": [
+  {
+   "units": [
+    {
+     "value": "HackerGirl"
+    },
+    {
+     "value": "IronMan"
+    }
+   ],
+   "statSet": [
+    {
+     "name": "baseHealth",
+     "value": 600.0
+    },
+    {
+     "name": "baseDamageMultiplier",
+     "value": 1.0
+    }
+   ]
+  },
+  {
+   "units": [
+    {
+     "value": "HulkCompanion"
+    },
+    {
+     "value": "VenomCompanion"
+    },
+    {
+     "value": "SandmanCompanion"
+    }
+   ],
+   "statSet": [
+    {
+     "name": "baseHealth",
+     "value": 400.0
+    },
+    {
+     "name": "baseDamageMultiplier",
+     "value": 1.0
+    }
+   ]
+  },
+  {
+   "units": [
+    {
+     "value": "IronManCompanion"
+    },
+    {
+     "value": "StriderCompanion"
+    },
+    {
+     "value": "DeadpoolCompanion"
+    },
+    {
+     "value": "CaptainCompanion"
+    },
+    {
+     "value": "HackerGirlCompanion"
+    },
+    {
+     "value": "WolverineCompanion"
+    },
+    {
+     "value": "Companion_SpiderVerse_001"
+    },
+    {
+     "value": "StriderBNDCompanion"
+    }
+   ],
+   "statSet": [
+    {
+     "name": "baseHealth",
+     "value": 300.0
+    },
+    {
+     "name": "baseDamageMultiplier",
+     "value": 1.0
+    }
+   ]
+  },
+  {
+   "units": [
+    {
+     "value": "Sandman_Companion"
+    }
+   ],
+   "statSet": [
+    {
+     "name": "baseHealth",
+     "value": 250.0
+    },
+    {
+     "name": "baseDamageMultiplier",
+     "value": 0.699999988079071
+    }
+   ]
+  },
+  {
+   "units": [
+    {
+     "value": "Superfan_Woman"
+    }
+   ],
+   "statSet": [
+    {
+     "name": "baseHealth",
+     "value": 130.0
+    },
+    {
+     "name": "baseDamageMultiplier",
+     "value": 1.0
+    }
+   ]
+  },
+  {
+   "units": [
+    {
+     "value": "BossBlackCat_NoirEvent"
+    }
+   ],
+   "statSet": [
+    {
+     "name": "baseHealth",
+     "value": 400.0
+    },
+    {
+     "name": "baseDamageMultiplier",
+     "value": 1.0
+    }
+   ]
+  }
+ ]
+}

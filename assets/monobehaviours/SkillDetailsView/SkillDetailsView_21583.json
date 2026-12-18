@@ -1,0 +1,95 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5419
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 44392513536
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16535
+ },
+ "root": {
+  "m_FileID": 0,
+  "m_PathID": 6631
+ },
+ "skillIcon": {
+  "m_FileID": 0,
+  "m_PathID": 24872
+ },
+ "skillName": {
+  "m_FileID": 0,
+  "m_PathID": 21516
+ },
+ "description": {
+  "m_FileID": 0,
+  "m_PathID": 20287
+ },
+ "unlockButton": {
+  "m_FileID": 0,
+  "m_PathID": 25742
+ },
+ "unlockButtonIcon": {
+  "m_FileID": 0,
+  "m_PathID": 23306
+ },
+ "priceLabel": {
+  "m_FileID": 0,
+  "m_PathID": 25219
+ },
+ "priceParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 22668
+ },
+ "adsButton": {
+  "m_FileID": 0,
+  "m_PathID": 23937
+ },
+ "adsProcessingButton": {
+  "m_FileID": 0,
+  "m_PathID": 25192
+ },
+ "videoPlayerComponent": {
+  "m_FileID": 0,
+  "m_PathID": 21222
+ },
+ "unlockedRoot": {
+  "m_FileID": 0,
+  "m_PathID": 2585
+ },
+ "lockedSkillView": {
+  "m_FileID": 0,
+  "m_PathID": 3359
+ },
+ "lockedSkillByHero": {
+  "m_FileID": 0,
+  "m_PathID": 4719
+ },
+ "levelUpScreenAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 7450
+ },
+ "levelUpFxDuration": 0.4000000059604645,
+ "combosParent": {
+  "m_FileID": 0,
+  "m_PathID": 12537
+ },
+ "freeString": {
+  "mTerm": "common_button/free",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "specificValueString": {
+  "mTerm": "common_button/SpecificValue",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ }
+}

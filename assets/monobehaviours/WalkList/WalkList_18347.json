@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 124621160448
+ },
+ "m_Name": "waitMeleePhantom",
+ "arrCount": 3,
+ "arr": [
+  0.7005163431167603,
+  0.9001721143722534
+ ],
+ "values": [
+  2,
+  1,
+  0
+ ]
+}

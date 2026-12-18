@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 103314096128
+ },
+ "m_Name": "LevelsGeneratorConfig",
+ "_enemyRandomizationPools": {
+  "m_FileID": 0,
+  "m_PathID": 18341
+ },
+ "Units": {
+  "m_FileID": 0,
+  "m_PathID": 18337
+ },
+ "BaseAvailableUnits": {
+  "m_FileID": 0,
+  "m_PathID": 18338
+ },
+ "CampaingMissions": {
+  "m_FileID": 0,
+  "m_PathID": 17155
+ },
+ "Encounters": {
+  "m_FileID": 0,
+  "m_PathID": 17156
+ },
+ "MicroActivityMissionDatabase": {
+  "m_FileID": 0,
+  "m_PathID": 17158
+ },
+ "camps": {
+  "m_FileID": 0,
+  "m_PathID": 17154
+ },
+ "Portals": {
+  "m_FileID": 0,
+  "m_PathID": 17159
+ },
+ "Arenas": {
+  "m_FileID": 0,
+  "m_PathID": 17153
+ },
+ "EventMissions": {
+  "m_FileID": 0,
+  "m_PathID": 17157
+ }
+}

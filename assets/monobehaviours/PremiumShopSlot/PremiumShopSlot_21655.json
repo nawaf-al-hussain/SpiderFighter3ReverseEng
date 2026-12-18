@@ -1,0 +1,138 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2808
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 97358184448
+ },
+ "m_Name": "",
+ "frame": {
+  "m_FileID": 0,
+  "m_PathID": 21599
+ },
+ "priceRect": {
+  "m_FileID": 0,
+  "m_PathID": 21252
+ },
+ "discountWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 5401
+ },
+ "resourcePriceIcon": {
+  "m_FileID": 0,
+  "m_PathID": 22381
+ },
+ "discountText": {
+  "m_FileID": 0,
+  "m_PathID": 20920
+ },
+ "oldPriceText": {
+  "m_FileID": 0,
+  "m_PathID": 20547
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 25717
+ },
+ "processingSpinnerGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5542
+ },
+ "priceCanvasGroups": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 16506
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16419
+  }
+ ],
+ "labelText": {
+  "m_FileID": 0,
+  "m_PathID": 25208
+ },
+ "labelLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 21493
+ },
+ "descriptionRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3786
+ },
+ "priceLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 20841
+ },
+ "priceParams": {
+  "m_FileID": 0,
+  "m_PathID": 23955
+ },
+ "priceInfoLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 21305
+ },
+ "priceInfoParams": {
+  "m_FileID": 0,
+  "m_PathID": 20359
+ },
+ "previewRoot": {
+  "m_FileID": 0,
+  "m_PathID": 6185
+ },
+ "rectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 13534
+ },
+ "descriptionPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 21758
+ },
+ "iconTopDescriptionPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 21755
+ },
+ "iconLeftLargeDescriptionPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 21756
+ },
+ "descriptionLayoutGroup": {
+  "m_FileID": 0,
+  "m_PathID": 22750
+ },
+ "descriptionBackground": {
+  "m_FileID": 0,
+  "m_PathID": 25256
+ },
+ "horizontalDescriptionContent": {
+  "m_FileID": 0,
+  "m_PathID": 25667
+ },
+ "gridDescriptionContent": {
+  "m_FileID": 0,
+  "m_PathID": 24995
+ },
+ "gridDescriptionBackground": {
+  "m_FileID": 0,
+  "m_PathID": 22018
+ },
+ "edgeFirst": {
+  "m_FileID": 0,
+  "m_PathID": 25471
+ },
+ "edgeSecond": {
+  "m_FileID": 0,
+  "m_PathID": 24437
+ },
+ "vfxSideUp": {
+  "m_FileID": 0,
+  "m_PathID": 7516
+ },
+ "vfxSides": {
+  "m_FileID": 0,
+  "m_PathID": 7514
+ }
+}

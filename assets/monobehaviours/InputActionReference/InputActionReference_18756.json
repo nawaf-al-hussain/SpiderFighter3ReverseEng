@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 171026939904
+ },
+ "m_Name": "Player/Skill2",
+ "m_Asset": {
+  "m_FileID": 1,
+  "m_PathID": 10373
+ },
+ "m_ActionId": "50fbbee7-9a81-4a19-9d8e-013c8a7ed446"
+}

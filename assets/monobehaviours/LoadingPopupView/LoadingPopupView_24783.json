@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3941
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 84020297728
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "logoRoot": {
+  "m_FileID": 0,
+  "m_PathID": 12507
+ },
+ "progressBarRoot": {
+  "m_FileID": 0,
+  "m_PathID": 15564
+ },
+ "splash": {
+  "m_FileID": 0,
+  "m_PathID": 22735
+ },
+ "logo": {
+  "m_FileID": 0,
+  "m_PathID": 24281
+ },
+ "additionalLogo": {
+  "m_FileID": 0,
+  "m_PathID": 24003
+ },
+ "loadingPanel": {
+  "m_FileID": 0,
+  "m_PathID": 2269
+ },
+ "progressBar": {
+  "m_FileID": 0,
+  "m_PathID": 21982
+ },
+ "adid": {
+  "m_FileID": 0,
+  "m_PathID": 23953
+ }
+}

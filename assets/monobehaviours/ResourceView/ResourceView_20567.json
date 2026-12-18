@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5787
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 151095607296
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_amount": {
+  "m_FileID": 0,
+  "m_PathID": 24244
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 24246
+ },
+ "_plusButton": {
+  "m_FileID": 0,
+  "m_PathID": 24247
+ },
+ "plateButton": {
+  "m_FileID": 0,
+  "m_PathID": 22975
+ }
+}

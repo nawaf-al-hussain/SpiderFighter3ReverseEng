@@ -1,0 +1,266 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "Spider Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "WebStrike"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17696
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17698
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17691
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "SpiderEvasion"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17209
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17208
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "AirCombo"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17644
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17640
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "SpiderFatalityMelee"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17669
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17673
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "YankEnemy"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17707
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17705
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "SwingKick"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17699
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "ThrowEnemy"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17703
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "YankDown"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17689
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "SpiderFatalityRange"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17670
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17674
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "SpiderAirLaunchSplash"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17838
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "SpiderExtraFocusOnFullCombo"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17865
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "SpiderExtraFocusOnLowHP"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17864
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "SpiderAirZip"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17710
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "SpiderLaunchBoost"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17987
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

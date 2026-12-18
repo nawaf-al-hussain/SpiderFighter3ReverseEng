@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -2276892143278620672
+ },
+ "m_Name": "AudioPlayableAsset(Clone)(Clone)(Clone)(Clone)",
+ "m_Clip": {
+  "m_FileID": 0,
+  "m_PathID": 231603979985068936
+ },
+ "m_Loop": 0,
+ "m_bufferingTime": 0.10000000149011612,
+ "m_ClipProperties": {
+  "volume": 1.0
+ }
+}

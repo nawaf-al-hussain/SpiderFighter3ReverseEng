@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4344
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 50214207488
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "memberListParent": {
+  "m_FileID": 0,
+  "m_PathID": 15524
+ },
+ "_heroSquadLoopingSpinnerOSA": {
+  "m_FileID": 0,
+  "m_PathID": 22643
+ },
+ "_canvas": {
+  "m_FileID": 0,
+  "m_PathID": 11177
+ },
+ "_heroSquadMemberSpinnerView": {
+  "m_FileID": 0,
+  "m_PathID": 20861
+ }
+}

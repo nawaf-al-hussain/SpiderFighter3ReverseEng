@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5826
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 129083899904
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "requiredSlotView": {
+  "m_FileID": 0,
+  "m_PathID": 23186
+ },
+ "bestSlotView": {
+  "m_FileID": 0,
+  "m_PathID": 25013
+ },
+ "closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 21377
+ },
+ "tutorialButton": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

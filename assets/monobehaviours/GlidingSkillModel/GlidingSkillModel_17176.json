@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 90429194240
+ },
+ "m_Name": "Captain_GlidingJump",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "captain_jump",
+ "skillFamily": 4,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 0,
+ "useButtonTrigger": 1,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17177
+ },
+ "extraSearchConfigs": [],
+ "jumpBeginAnimation": {
+  "parameterName": "Jump",
+  "parameterValue": 2001
+ },
+ "jumpFlyAnimation": {
+  "parameterName": "Jump",
+  "parameterValue": 2002
+ },
+ "jumpVerticalVelocity": 25.0,
+ "jumpForwardVelocity": 15.0,
+ "increaseVelocityDuration": 0.5
+}

@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4637
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 156028108800
+ },
+ "m_Name": "",
+ "m_CollideAgainst": {
+  "m_Bits": 83920897
+ },
+ "m_IgnoreTag": "",
+ "m_TransparentLayers": {
+  "m_Bits": 0
+ },
+ "m_MinimumDistanceFromTarget": 0.10000000149011612,
+ "m_AvoidObstacles": 1,
+ "m_DistanceLimit": 0.05000000074505806,
+ "m_MinimumOcclusionTime": 0.10000000149011612,
+ "m_CameraRadius": 0.30000001192092896,
+ "m_Strategy": 0,
+ "m_MaximumEffort": 4,
+ "m_SmoothingTime": 0.699999988079071,
+ "m_Damping": 1.0,
+ "m_DampingWhenOccluded": 0.25,
+ "m_OptimalTargetDistance": 0.0
+}

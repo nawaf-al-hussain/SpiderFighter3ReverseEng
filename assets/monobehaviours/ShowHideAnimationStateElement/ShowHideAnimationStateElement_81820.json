@@ -1,0 +1,105 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 16493
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 92643786752
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 82583
+ },
+ "DefaultState": {
+  "IsShow": 1
+ },
+ "States": [
+  {
+   "Name": "Without_Sand",
+   "IsDefault": 0,
+   "Data": {
+    "IsShow": 0
+   }
+  },
+  {
+   "Name": "Sand_0",
+   "IsDefault": 1,
+   "Data": {
+    "IsShow": 0
+   }
+  },
+  {
+   "Name": "Sand_1",
+   "IsDefault": 1,
+   "Data": {
+    "IsShow": 0
+   }
+  },
+  {
+   "Name": "Sand_2",
+   "IsDefault": 1,
+   "Data": {
+    "IsShow": 0
+   }
+  },
+  {
+   "Name": "Sand_3",
+   "IsDefault": 1,
+   "Data": {
+    "IsShow": 0
+   }
+  },
+  {
+   "Name": "Sand_4",
+   "IsDefault": 1,
+   "Data": {
+    "IsShow": 0
+   }
+  }
+ ],
+ "Objects": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 79204
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81528
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 82238
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 77670
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 80421
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 79283
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 78323
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81739
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81319
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 78437
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 123681636352
+ },
+ "m_Name": "SpeedBlurEffectConfig",
+ "speedRange": {
+  "x": 30.0,
+  "y": 50.0
+ },
+ "effectIntensityMultiplier": 0.06499999761581421,
+ "effectIntensityCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 1.0,
+    "outSlope": 1.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 1.0,
+    "outSlope": 1.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "smoothTime": 0.15000000596046448,
+ "attributesForEnableEffect": [
+  {
+   "name": "InAir"
+  }
+ ]
+}

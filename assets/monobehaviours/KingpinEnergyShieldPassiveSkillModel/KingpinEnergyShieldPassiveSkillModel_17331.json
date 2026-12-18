@@ -1,0 +1,138 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 101669928960
+ },
+ "m_Name": "KingpinEnergyShield",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "energy_shield_effect",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "appearDuration": 1.0,
+ "appearIntensity": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.9967041015625,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "absorbHealthIntensity": {
+  "m_Curve": [
+   {
+    "time": 0.0005950927734375,
+    "value": 0.507080078125,
+    "inSlope": 0.493213415145874,
+    "outSlope": 0.493213415145874,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.493213415145874,
+    "outSlope": 0.493213415145874,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "color": {
+  "r": 0.37264150381088257,
+  "g": 0.5777396559715271,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 32
+ },
+ "absorbHealth": 500,
+ "skillChain": {
+  "m_FileID": 0,
+  "m_PathID": 17340
+ },
+ "hasDisappearAnimation": 0,
+ "takeHitAnimationDuration": 0.30000001192092896,
+ "takeHitBias": {
+  "m_Curve": [
+   {
+    "time": -0.0005950927734375,
+    "value": -0.00235748291015625,
+    "inSlope": 1.540102243423462,
+    "outSlope": 1.540102243423462,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.325590580701828,
+    "value": 0.5000017881393433,
+    "inSlope": 0.3228333294391632,
+    "outSlope": -0.4121934473514557,
+    "weightedMode": 0,
+    "inWeight": 0.058350689709186554,
+    "outWeight": 0.042581431567668915
+   },
+   {
+    "time": 0.99755859375,
+    "value": -0.00235748291015625,
+    "inSlope": -0.7475940585136414,
+    "outSlope": -0.7475940585136414,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "shieldExplosionEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 17344
+ },
+ "takeHitEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 17345
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4241
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 114085068800
+ },
+ "m_Name": "",
+ "_config": {
+  "startOffset": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "startDelay": 0.0,
+  "durationToEndPosition": 0.4000000059604645,
+  "durationToStartPosition": 0.4000000059604645,
+  "endPosition": {
+   "x": 0.0,
+   "y": -30.0,
+   "z": 0.0
+  },
+  "endDelay": 0.0,
+  "ease": 1,
+  "loop": -1
+ }
+}

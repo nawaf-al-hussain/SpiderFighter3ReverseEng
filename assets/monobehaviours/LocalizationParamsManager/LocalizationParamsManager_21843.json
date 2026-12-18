@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6609
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 136700755968
+ },
+ "m_Name": "",
+ "_Params": [
+  {
+   "Name": "Param1",
+   "Value": "free"
+  }
+ ],
+ "_IsGlobalManager": 0
+}

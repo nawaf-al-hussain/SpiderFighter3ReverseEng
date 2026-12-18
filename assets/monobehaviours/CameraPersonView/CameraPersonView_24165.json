@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5540
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29058138112
+ },
+ "m_Name": "",
+ "_cameraPersonToggleButton": {
+  "m_FileID": 0,
+  "m_PathID": 25738
+ },
+ "_firstPersonViewObject": {
+  "m_FileID": 0,
+  "m_PathID": 5161
+ },
+ "_thirdPersonViewObject": {
+  "m_FileID": 0,
+  "m_PathID": 4456
+ },
+ "adRoot": {
+  "m_FileID": 0,
+  "m_PathID": 23271
+ }
+}

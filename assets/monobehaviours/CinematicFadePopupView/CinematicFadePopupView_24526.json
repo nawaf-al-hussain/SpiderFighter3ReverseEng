@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3650
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 171664474112
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_canvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16494
+ },
+ "duration": 0.15000000596046448,
+ "raycaster": {
+  "m_FileID": 0,
+  "m_PathID": 22097
+ }
+}

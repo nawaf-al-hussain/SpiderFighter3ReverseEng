@@ -1,0 +1,51 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3431
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 112038248448
+ },
+ "m_Name": "",
+ "_scriptableObjectInstallers": [],
+ "_monoInstallers": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18791
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18773
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18775
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18787
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24184
+  }
+ ],
+ "_installerPrefabs": [],
+ "_parentNewObjectsUnderContext": 0,
+ "_editorReflectionBakingCoverageMode": 0,
+ "_buildsReflectionBakingCoverageMode": 0,
+ "_settings": {
+  "_ensureDeterministicDestructionOrderOnApplicationQuit": 0,
+  "_displayWarningWhenResolvingDuringInstall": 1,
+  "_validationRootResolveMethod": 0,
+  "_validationErrorResponse": 0,
+  "_signalSettings": {
+   "_defaultSyncMode": 0,
+   "_missingHandlerDefaultResponse": 2,
+   "_requireStrictUnsubscribe": 0,
+   "_defaultAsyncTickPriority": 1
+  }
+ }
+}

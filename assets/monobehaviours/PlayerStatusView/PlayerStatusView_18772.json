@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3648
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 55314481152
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16492
+ },
+ "inBattleIndicator": {
+  "m_FileID": 0,
+  "m_PathID": 20993
+ },
+ "freePlayIndicator": {
+  "m_FileID": 0,
+  "m_PathID": 21253
+ },
+ "inactiveIndicator": {
+  "m_FileID": 0,
+  "m_PathID": 24660
+ },
+ "interstitialThrottlingIndicator": {
+  "m_FileID": 0,
+  "m_PathID": 24882
+ },
+ "mrecThrottlingIndicator": {
+  "m_FileID": 0,
+  "m_PathID": 23507
+ },
+ "isNoInterstitialIndicator": {
+  "m_FileID": 0,
+  "m_PathID": 20184
+ },
+ "activeColor": {
+  "r": 0.21568629145622253,
+  "g": 0.8980392813682556,
+  "b": 0.6078431606292725,
+  "a": 1.0
+ },
+ "notActiveColor": {
+  "r": 0.9294118285179138,
+  "g": 0.24313727021217346,
+  "b": 0.35686275362968445,
+  "a": 1.0
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2065279332582235780
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -3016158961830199296
+ },
+ "m_Name": "",
+ "emojiId": {
+  "value": "Starstruck"
+ },
+ "loopStep": {
+  "x": 2.0,
+  "y": 5.0
+ }
+}

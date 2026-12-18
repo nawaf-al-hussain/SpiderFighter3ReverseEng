@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "01_LoveStory_Choise_CATTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -564920591777079279
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -565162900677001892
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -565118898051468687
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -565040475794426717
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -565001185941402481
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 131550150656
+ },
+ "m_Name": "SpawnSmallGolemOnDying_Camp",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "",
+ "skillFamily": 1,
+ "duration": -1.0,
+ "_unitPresets": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18650
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18669
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18669
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18650
+  }
+ ],
+ "_spawnDelay": 5.0,
+ "_canSpawnAfterMissionEnd": 0
+}

@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6103120095378028405
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3606054989723598848
+ },
+ "m_Name": "",
+ "activeSkillModels": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 8460522045618393929
+  }
+ ],
+ "cooldown": 25.0
+}

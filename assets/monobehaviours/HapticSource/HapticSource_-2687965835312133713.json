@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -2687813427958550035
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7703545723731574784
+ },
+ "m_Name": "",
+ "clip": {
+  "m_FileID": 3,
+  "m_PathID": 4132300884853276250
+ },
+ "priority": 128,
+ "_fallbackPreset": 4,
+ "_loop": 0,
+ "_level": 1.0,
+ "_frequencyShift": 0.0
+}

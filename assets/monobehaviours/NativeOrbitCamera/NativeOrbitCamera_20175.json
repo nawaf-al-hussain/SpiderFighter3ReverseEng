@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4101
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 75765907456
+ },
+ "m_Name": "",
+ "_target": {
+  "m_FileID": 0,
+  "m_PathID": 7046
+ },
+ "_targetOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "_sensitivity": 0.30000001192092896,
+ "_minPitchAngle": -89.0,
+ "_maxPitchAngle": 89.0
+}

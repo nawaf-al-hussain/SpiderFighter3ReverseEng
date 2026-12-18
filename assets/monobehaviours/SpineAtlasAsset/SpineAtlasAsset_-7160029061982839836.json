@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6336752099107274752
+ },
+ "m_Name": "Virus_king_Spine2D_Atlas",
+ "atlasFile": {
+  "m_FileID": 0,
+  "m_PathID": -2367793967929200575
+ },
+ "materials": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -8955937701160893384
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 530812001589918239
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5740340040239696413
+  }
+ ]
+}

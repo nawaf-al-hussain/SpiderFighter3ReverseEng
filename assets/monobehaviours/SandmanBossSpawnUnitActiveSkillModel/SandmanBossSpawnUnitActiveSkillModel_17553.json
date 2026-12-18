@@ -1,0 +1,122 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29930553344
+ },
+ "m_Name": "Sandman_Boss_First_Phase_3_1_SpawnUnitActive",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [
+   45,
+   1,
+   18,
+   0,
+   0,
+   0,
+   83,
+   0,
+   112,
+   0,
+   108,
+   0,
+   97,
+   0,
+   115,
+   0,
+   104,
+   0,
+   68,
+   0,
+   97,
+   0,
+   109,
+   0,
+   97,
+   0,
+   103,
+   0,
+   101,
+   0,
+   79,
+   0,
+   98,
+   0,
+   106,
+   0,
+   101,
+   0,
+   99,
+   0,
+   116,
+   0
+  ],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "SpawnUnit_Sandman_boss_3",
+ "skillFamily": 1,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 0,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 0,
+ "useButtonTrigger": 0,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17546
+ },
+ "extraSearchConfigs": [],
+ "SpawnUnitsAnimatinon": {
+  "parameterName": "Sandman",
+  "parameterValue": 22
+ },
+ "UnitsForSpawn": [
+  {
+   "UnitPreset": {
+    "m_FileID": 0,
+    "m_PathID": 18665
+   },
+   "SpawnPointId": {
+    "value": "Sandman_boss_Golem_1"
+   },
+   "SpawnVariantType": 3
+  },
+  {
+   "UnitPreset": {
+    "m_FileID": 0,
+    "m_PathID": 18667
+   },
+   "SpawnPointId": {
+    "value": "Sandman_boss_Golem_2"
+   },
+   "SpawnVariantType": 3
+  }
+ ],
+ "CameraFolowBone": 7,
+ "HasSplashAttack": 0,
+ "SplashAttackTriggerInfo": {
+  "parameterName": "Sandman",
+  "parameterValue": 1
+ },
+ "SplashAttackHandBone": 0,
+ "DurationBeforeAttack": 2.0
+}

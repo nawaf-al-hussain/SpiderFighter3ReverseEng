@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4988
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 111300050944
+ },
+ "m_Name": "",
+ "root": {
+  "m_FileID": 0,
+  "m_PathID": 12046
+ },
+ "iconRect": {
+  "m_FileID": 0,
+  "m_PathID": 13193
+ },
+ "icon": {
+  "m_FileID": 0,
+  "m_PathID": 24498
+ },
+ "label": {
+  "m_FileID": 0,
+  "m_PathID": 21270
+ },
+ "labelRect": {
+  "m_FileID": 0,
+  "m_PathID": 13314
+ },
+ "background": {
+  "m_FileID": 0,
+  "m_PathID": 24511
+ },
+ "recalculateLabelRect": 1
+}

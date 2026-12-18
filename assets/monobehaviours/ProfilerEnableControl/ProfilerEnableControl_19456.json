@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1816
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4110417920
+ },
+ "m_Name": "SR_",
+ "ButtonText": {
+  "m_FileID": 0,
+  "m_PathID": 18994
+ },
+ "EnableButton": {
+  "m_FileID": 0,
+  "m_PathID": 18996
+ },
+ "Text": {
+  "m_FileID": 0,
+  "m_PathID": 18935
+ }
+}

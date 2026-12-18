@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 166899744768
+ },
+ "m_Name": "CharactersSkillSetConfig",
+ "items": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17000
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16997
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16996
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17001
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17002
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16994
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16993
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16995
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16998
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16999
+  }
+ ]
+}

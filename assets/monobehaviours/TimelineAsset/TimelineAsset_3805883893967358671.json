@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "Wolverine_Beast_CutScene_3_Timeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805858598318219056
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805892014994231080
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805894402322333449
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806003752791676927
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805979501195229904
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805856764965523551
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806017373318926576
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

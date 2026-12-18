@@ -1,0 +1,78 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Portals",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -6174480314777367224
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174457962523340598
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174622741351647779
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174475995095407122
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174481191833179079
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174588610155327430
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174579305638370281
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174554064146220252
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174615477064315083
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174452645675913251
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174521664336312457
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174476959515959632
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

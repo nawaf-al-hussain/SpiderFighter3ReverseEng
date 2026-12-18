@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2449
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19293798400
+ },
+ "m_Name": "",
+ "_text": {
+  "m_FileID": 0,
+  "m_PathID": 22882
+ },
+ "_animation": {
+  "m_FileID": 0,
+  "m_PathID": 7470
+ },
+ "_showCashView": {
+  "m_FileID": 0,
+  "m_PathID": 630
+ },
+ "_hideCashView": {
+  "m_FileID": 0,
+  "m_PathID": 628
+ },
+ "_delayBeforeCollection": 1.0
+}

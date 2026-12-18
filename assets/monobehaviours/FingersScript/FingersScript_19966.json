@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2278
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7163871232
+ },
+ "m_Name": "",
+ "EnableMultiTouch": 1,
+ "TreatMousePointerAsFinger": 1,
+ "TreatMouseWheelAsFingers": 1,
+ "SimulateMouseWithTouches": 0,
+ "ProcessUnityTouches": 1,
+ "RequireControlKeyForMouseZoom": 1,
+ "MouseDistanceInUnitsForScaleAndRotate": 1.0,
+ "MouseWheelDeltaMultiplier": 0.009999999776482582,
+ "MouseWheelZoomOutSnapBack": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "PassThroughObjects": [],
+ "AutoAddRequiredComponents": 1,
+ "ShowTouches": 0,
+ "TouchCircles": [],
+ "DefaultDPI": 200,
+ "LevelUnloadOption": 2,
+ "UseFixedUpdate": 0,
+ "RecordTouches": 0,
+ "TestTouches": []
+}

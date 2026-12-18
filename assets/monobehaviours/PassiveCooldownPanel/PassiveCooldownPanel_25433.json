@@ -1,0 +1,60 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3660
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 48318382080
+ },
+ "m_Name": "",
+ "_wrapper": {
+  "m_FileID": 0,
+  "m_PathID": 3660
+ },
+ "_icon": {
+  "panel": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "backrgound": {
+   "m_FileID": 0,
+   "m_PathID": 23994
+  },
+  "activeBackrgoundColor": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "disabledBackrgoundColor": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "isActiveAnimation": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "cooldownImage": {
+  "m_FileID": 0,
+  "m_PathID": 21955
+ },
+ "cooldownText": {
+  "text": {
+   "m_FileID": 0,
+   "m_PathID": 22747
+  },
+  "pattern": "",
+  "frase": {
+   "mTerm": "",
+   "mRTL_IgnoreArabicFix": 0,
+   "mRTL_MaxLineLength": 0,
+   "mRTL_ConvertNumbers": 0,
+   "m_DontLocalizeParameters": 0
+  }
+ }
+}

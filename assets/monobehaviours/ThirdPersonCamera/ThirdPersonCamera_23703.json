@@ -1,0 +1,59 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4110
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 56103010304
+ },
+ "m_Name": "",
+ "_targetGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_shakeComponent": {
+  "m_FileID": 0,
+  "m_PathID": 24548
+ },
+ "_baseRotation": {
+  "x": 0.20000000298023224,
+  "y": 0.5
+ },
+ "_rotationCameraCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 3.2668821811676025,
+    "outSlope": 3.2668821811676025,
+    "weightedMode": 0,
+    "inWeight": 0.01967799663543701,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_duration": 0.4000000059604645,
+ "useSpeed": 0,
+ "speed": 360.0,
+ "_freeLook": {
+  "m_FileID": 0,
+  "m_PathID": 21037
+ },
+ "_deadZoneX": 0.47600001096725464,
+ "_deadZoneY": 0.5040000081062317,
+ "_frameAngle": 35.0
+}

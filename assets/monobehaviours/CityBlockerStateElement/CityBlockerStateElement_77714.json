@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 10720
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 168896233472
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 80234
+ },
+ "DefaultState": {
+  "IsEnabled": 1,
+  "ExceptCompanions": 0
+ },
+ "States": [
+  {
+   "Name": "Enable",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "ExceptCompanions": 0
+   }
+  },
+  {
+   "Name": "Disable",
+   "IsDefault": 0,
+   "Data": {
+    "IsEnabled": 0,
+    "ExceptCompanions": 0
+   }
+  }
+ ]
+}

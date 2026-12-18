@@ -1,0 +1,64 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6482
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 155155693568
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16524
+ },
+ "rootForVisual": {
+  "m_FileID": 0,
+  "m_PathID": 14757
+ },
+ "backgroundFrameImage": {
+  "m_FileID": 0,
+  "m_PathID": 20927
+ },
+ "titleImage": {
+  "m_FileID": 0,
+  "m_PathID": 24090
+ },
+ "titleLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 22067
+ },
+ "titleText": {
+  "m_FileID": 0,
+  "m_PathID": 22936
+ },
+ "rootForDescription": {
+  "m_FileID": 0,
+  "m_PathID": 14111
+ },
+ "promoPremiumDescriptionItemPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 21759
+ },
+ "closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 23007
+ },
+ "buyButton": {
+  "m_FileID": 0,
+  "m_PathID": 21354
+ },
+ "priceView": {
+  "m_FileID": 0,
+  "m_PathID": 21207
+ },
+ "backgroundImage": {
+  "m_FileID": 0,
+  "m_PathID": 24252
+ },
+ "backgroundImageGradient": {
+  "m_FileID": 0,
+  "m_PathID": 20674
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6204
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 68216160256
+ },
+ "m_Name": "",
+ "_targetGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_shakeComponent": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_baseRotation": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "_rotationCameraCurve": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_duration": 0.0,
+ "useSpeed": 0,
+ "speed": 0.0,
+ "_virtualCamera": {
+  "m_FileID": 0,
+  "m_PathID": 20554
+ }
+}

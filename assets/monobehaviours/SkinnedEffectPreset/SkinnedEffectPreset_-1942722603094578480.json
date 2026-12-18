@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5533716534926508032
+ },
+ "m_Name": "Skinned_PFX_Venom_Fatality",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 3520884289958825358
+ },
+ "effectPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "venom_frozen"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 7672359906157752224
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "venom_premium"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -5175737445935375241
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "venom_snowman"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 5099581674224756978
+   }
+  }
+ ]
+}

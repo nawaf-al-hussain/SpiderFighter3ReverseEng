@@ -1,0 +1,290 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 89909100544
+ },
+ "m_Name": "Icon_HackerGirl_HoverboardParts",
+ "m_Version": "1.1.0",
+ "m_FaceInfo": {
+  "m_FaceIndex": 0,
+  "m_FamilyName": "",
+  "m_StyleName": "",
+  "m_PointSize": 0.0,
+  "m_Scale": 0.0,
+  "m_UnitsPerEM": 0,
+  "m_LineHeight": 0.0,
+  "m_AscentLine": 0.0,
+  "m_CapLine": 0.0,
+  "m_MeanLine": 0.0,
+  "m_Baseline": 0.0,
+  "m_DescentLine": 0.0,
+  "m_SuperscriptOffset": 0.0,
+  "m_SuperscriptSize": 0.0,
+  "m_SubscriptOffset": 0.0,
+  "m_SubscriptSize": 0.0,
+  "m_UnderlineOffset": 0.0,
+  "m_UnderlineThickness": 0.0,
+  "m_StrikethroughOffset": 0.0,
+  "m_StrikethroughThickness": 0.0,
+  "m_TabWidth": 0.0
+ },
+ "m_Material": {
+  "m_FileID": 0,
+  "m_PathID": 121
+ },
+ "spriteSheet": {
+  "m_FileID": 0,
+  "m_PathID": 232
+ },
+ "m_SpriteCharacterTable": [
+  {
+   "m_ElementType": 2,
+   "m_Unicode": 65534,
+   "m_GlyphIndex": 0,
+   "m_Scale": 1.0,
+   "m_Name": "HoverboardParts3Disable"
+  },
+  {
+   "m_ElementType": 2,
+   "m_Unicode": 65534,
+   "m_GlyphIndex": 1,
+   "m_Scale": 1.0,
+   "m_Name": "HoverboardParts4Disable"
+  },
+  {
+   "m_ElementType": 2,
+   "m_Unicode": 65534,
+   "m_GlyphIndex": 2,
+   "m_Scale": 1.0,
+   "m_Name": "HoverboardParts2Disable"
+  },
+  {
+   "m_ElementType": 2,
+   "m_Unicode": 65534,
+   "m_GlyphIndex": 3,
+   "m_Scale": 1.0,
+   "m_Name": "HoverboardParts1Disable"
+  },
+  {
+   "m_ElementType": 2,
+   "m_Unicode": 65534,
+   "m_GlyphIndex": 4,
+   "m_Scale": 1.0,
+   "m_Name": "HoverboardParts4"
+  },
+  {
+   "m_ElementType": 2,
+   "m_Unicode": 65534,
+   "m_GlyphIndex": 5,
+   "m_Scale": 1.0,
+   "m_Name": "HoverboardParts1"
+  },
+  {
+   "m_ElementType": 2,
+   "m_Unicode": 65534,
+   "m_GlyphIndex": 6,
+   "m_Scale": 1.0,
+   "m_Name": "HoverboardParts2"
+  },
+  {
+   "m_ElementType": 2,
+   "m_Unicode": 65534,
+   "m_GlyphIndex": 7,
+   "m_Scale": 1.0,
+   "m_Name": "HoverboardParts3"
+  }
+ ],
+ "m_GlyphTable": [
+  {
+   "m_Index": 0,
+   "m_Metrics": {
+    "m_Width": 123.0,
+    "m_Height": 125.0,
+    "m_HorizontalBearingX": 0.0,
+    "m_HorizontalBearingY": 90.0,
+    "m_HorizontalAdvance": 123.0
+   },
+   "m_GlyphRect": {
+    "m_X": 242,
+    "m_Y": 143,
+    "m_Width": 123,
+    "m_Height": 125
+   },
+   "m_Scale": 2.0,
+   "m_AtlasIndex": 0,
+   "m_ClassDefinitionType": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 713
+   }
+  },
+  {
+   "m_Index": 1,
+   "m_Metrics": {
+    "m_Width": 123.0,
+    "m_Height": 125.0,
+    "m_HorizontalBearingX": 0.0,
+    "m_HorizontalBearingY": 90.0,
+    "m_HorizontalAdvance": 123.0
+   },
+   "m_GlyphRect": {
+    "m_X": 366,
+    "m_Y": 143,
+    "m_Width": 129,
+    "m_Height": 125
+   },
+   "m_Scale": 2.0,
+   "m_AtlasIndex": 0,
+   "m_ClassDefinitionType": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1701
+   }
+  },
+  {
+   "m_Index": 2,
+   "m_Metrics": {
+    "m_Width": 123.0,
+    "m_Height": 125.0,
+    "m_HorizontalBearingX": 0.0,
+    "m_HorizontalBearingY": 90.0,
+    "m_HorizontalAdvance": 123.0
+   },
+   "m_GlyphRect": {
+    "m_X": 137,
+    "m_Y": 143,
+    "m_Width": 105,
+    "m_Height": 125
+   },
+   "m_Scale": 2.0,
+   "m_AtlasIndex": 0,
+   "m_ClassDefinitionType": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 703
+   }
+  },
+  {
+   "m_Index": 3,
+   "m_Metrics": {
+    "m_Width": 123.0,
+    "m_Height": 125.0,
+    "m_HorizontalBearingX": 0.0,
+    "m_HorizontalBearingY": 90.0,
+    "m_HorizontalAdvance": 123.0
+   },
+   "m_GlyphRect": {
+    "m_X": 13,
+    "m_Y": 143,
+    "m_Width": 124,
+    "m_Height": 125
+   },
+   "m_Scale": 2.0,
+   "m_AtlasIndex": 0,
+   "m_ClassDefinitionType": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 708
+   }
+  },
+  {
+   "m_Index": 4,
+   "m_Metrics": {
+    "m_Width": 123.0,
+    "m_Height": 125.0,
+    "m_HorizontalBearingX": 0.0,
+    "m_HorizontalBearingY": 90.0,
+    "m_HorizontalAdvance": 123.0
+   },
+   "m_GlyphRect": {
+    "m_X": 366,
+    "m_Y": 17,
+    "m_Width": 129,
+    "m_Height": 125
+   },
+   "m_Scale": 2.0,
+   "m_AtlasIndex": 0,
+   "m_ClassDefinitionType": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 706
+   }
+  },
+  {
+   "m_Index": 5,
+   "m_Metrics": {
+    "m_Width": 123.0,
+    "m_Height": 125.0,
+    "m_HorizontalBearingX": 0.0,
+    "m_HorizontalBearingY": 90.0,
+    "m_HorizontalAdvance": 123.0
+   },
+   "m_GlyphRect": {
+    "m_X": 13,
+    "m_Y": 17,
+    "m_Width": 124,
+    "m_Height": 125
+   },
+   "m_Scale": 2.0,
+   "m_AtlasIndex": 0,
+   "m_ClassDefinitionType": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 700
+   }
+  },
+  {
+   "m_Index": 6,
+   "m_Metrics": {
+    "m_Width": 123.0,
+    "m_Height": 125.0,
+    "m_HorizontalBearingX": 0.0,
+    "m_HorizontalBearingY": 90.0,
+    "m_HorizontalAdvance": 123.0
+   },
+   "m_GlyphRect": {
+    "m_X": 137,
+    "m_Y": 17,
+    "m_Width": 105,
+    "m_Height": 125
+   },
+   "m_Scale": 2.0,
+   "m_AtlasIndex": 0,
+   "m_ClassDefinitionType": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1705
+   }
+  },
+  {
+   "m_Index": 7,
+   "m_Metrics": {
+    "m_Width": 123.0,
+    "m_Height": 125.0,
+    "m_HorizontalBearingX": 0.0,
+    "m_HorizontalBearingY": 90.0,
+    "m_HorizontalAdvance": 123.0
+   },
+   "m_GlyphRect": {
+    "m_X": 242,
+    "m_Y": 17,
+    "m_Width": 123,
+    "m_Height": 125
+   },
+   "m_Scale": 2.0,
+   "m_AtlasIndex": 0,
+   "m_ClassDefinitionType": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 707
+   }
+  }
+ ],
+ "spriteInfoList": [],
+ "fallbackSpriteAssets": []
+}

@@ -1,0 +1,90 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Antifa-Fa",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 3933028059202882133
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932938611613240102
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932958390040022923
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932819075287066114
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932935717642412759
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932998900397700860
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932922626612349041
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932814038682493608
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932816625311588482
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932868133019724359
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932981727985765017
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932811024266852283
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932831209351767453
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932819500781187525
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932776761008736529
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

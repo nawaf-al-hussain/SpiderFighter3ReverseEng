@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 12165
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 139385110528
+ },
+ "m_Name": "",
+ "_collider": {
+  "m_FileID": 0,
+  "m_PathID": 67778
+ },
+ "_showGizmos": 0,
+ "_isAvailableForZipping": 1,
+ "_isAvailableForSwinging": 1,
+ "_isEnemy": 0,
+ "_handleType": 0,
+ "_hasExtraSettings": 0,
+ "_extraCompensation": 0.0
+}

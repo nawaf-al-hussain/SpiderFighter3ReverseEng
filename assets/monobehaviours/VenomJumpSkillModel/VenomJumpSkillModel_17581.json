@@ -1,0 +1,129 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 121282494464
+ },
+ "m_Name": "SandmanJumpOnGround",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "sandman_jump",
+ "skillFamily": 4,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 3,
+ "useButtonTrigger": 8,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17582
+ },
+ "extraSearchConfigs": [],
+ "standstillJump": {
+  "pushAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 80010
+  },
+  "playTransition": 1,
+  "transitionToFlyAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 80001
+  },
+  "locomotionFallName": "Fall",
+  "locomotionFallIndex": 4003
+ },
+ "moveJump": {
+  "pushAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 80010
+  },
+  "playTransition": 1,
+  "transitionToFlyAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 80001
+  },
+  "locomotionFallName": "Fall",
+  "locomotionFallIndex": 4003
+ },
+ "wallLeftJump": {
+  "pushAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 80011
+  },
+  "playTransition": 1,
+  "transitionToFlyAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 80012
+  },
+  "locomotionFallName": "Fall",
+  "locomotionFallIndex": 4003
+ },
+ "wallRightJump": {
+  "pushAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 80013
+  },
+  "playTransition": 1,
+  "transitionToFlyAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 80014
+  },
+  "locomotionFallName": "Fall",
+  "locomotionFallIndex": 4003
+ },
+ "velocityToExit": 20.0,
+ "MinJumpHeight": 9.0,
+ "MaxJumpHeight": 23.0,
+ "HighJumpHoldTime": 1.5,
+ "enableInputControls": 1,
+ "rotateSpeed": 200.0,
+ "joystickExtraSpeed": 10.0,
+ "AccelerateSettings": {
+  "m_FileID": 0,
+  "m_PathID": 17094
+ },
+ "enableStickBasedJumpDirection": 1,
+ "stickHorizontalSpeed": 10.0,
+ "enableFloatInAirObjects": 0,
+ "airJump": {
+  "pushAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 80010
+  },
+  "playTransition": 1,
+  "transitionToFlyAnimation": {
+   "parameterName": "Jump",
+   "parameterValue": 80001
+  },
+  "locomotionFallName": "Fall",
+  "locomotionFallIndex": 4003
+ },
+ "airJumpHeightMultiplier": 1.25,
+ "airJumpHorizontalMultiplier": 1.100000023841858,
+ "minimalSpeedForJump": 5.0,
+ "maxSpeedForJump": 30.0,
+ "resetTriggerName": "Fall"
+}

@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2457
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 166698418176
+ },
+ "m_Name": "",
+ "virtualCamera": {
+  "m_FileID": 0,
+  "m_PathID": 21226
+ },
+ "firstPersonTargetBoneName": "head.x",
+ "rootBoneName": "root.x",
+ "minPitch": -60.0,
+ "maxPitch": 60.0,
+ "nearClipPlaneInBattle": 0.30000001192092896,
+ "defaultNearClipPlane": 0.009999999776482582,
+ "inputSensitivityMultiplier": 2.0
+}

@@ -1,0 +1,14 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 61085843456
+ },
+ "m_Name": "TechFunnelLoggerConfig",
+ "isEnabled": 0,
+ "logToAdjustEndDateTicksUtc": 639333674190589070
+}

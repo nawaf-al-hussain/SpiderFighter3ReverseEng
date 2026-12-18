@@ -1,0 +1,16 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2004
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 70229426176
+ },
+ "m_Name": "",
+ "_AutoInit": 1,
+ "_DisplaySelectedDateAsShort": 0,
+ "_DisplaySelectedTimeAsShort": 0,
+ "_UseUnscaledTime": 1
+}

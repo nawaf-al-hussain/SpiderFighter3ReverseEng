@@ -1,0 +1,62 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 59055800320
+ },
+ "m_Name": "KingpinSkillChain",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "Skill_Chain",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "skillModels": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17329
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17332
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17330
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17346
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17343
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17346
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17907
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17331
+  }
+ ]
+}

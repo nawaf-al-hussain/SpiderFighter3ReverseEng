@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5318
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 114135400448
+ },
+ "m_Name": "",
+ "infoIcon": {
+  "m_FileID": 0,
+  "m_PathID": 20560
+ },
+ "countLabel": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "style": 1,
+ "_selectors": [
+  {
+   "Value": "SubscriptionDailyRewardUpdate"
+  }
+ ],
+ "_animation": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

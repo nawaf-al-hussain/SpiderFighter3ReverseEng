@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2488
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 136365211648
+ },
+ "m_Name": "",
+ "_animation": {
+  "m_FileID": 0,
+  "m_PathID": 7477
+ },
+ "_button": {
+  "m_FileID": 0,
+  "m_PathID": 21374
+ },
+ "_lable": {
+  "m_FileID": 0,
+  "m_PathID": 23692
+ },
+ "_adIcon": {
+  "m_FileID": 0,
+  "m_PathID": 4172
+ }
+}

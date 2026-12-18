@@ -1,0 +1,76 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2566
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8271167488
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_canvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16408
+ },
+ "_root": {
+  "m_FileID": 0,
+  "m_PathID": 12607
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 25622
+ },
+ "_highlight": {
+  "m_FileID": 0,
+  "m_PathID": 23283
+ },
+ "_highlightAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 7384
+ },
+ "_appearAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 7438
+ },
+ "_iconAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 7375
+ },
+ "_rectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 11778
+ },
+ "_distanceLabel": {
+  "m_FileID": 0,
+  "m_PathID": 25752
+ },
+ "_directionArrow": {
+  "m_FileID": 0,
+  "m_PathID": 14469
+ },
+ "_arrowImage": {
+  "m_FileID": 0,
+  "m_PathID": 20507
+ },
+ "_arrowOffset": {
+  "x": 90.0,
+  "y": 90.0
+ },
+ "_iconSize": {
+  "x": 140.0,
+  "y": 140.0
+ },
+ "_screenBoundsOffset": {
+  "x": 0.0,
+  "y": 77.5
+ },
+ "_ellipseOffset": {
+  "x": 290.0,
+  "y": 157.5
+ }
+}

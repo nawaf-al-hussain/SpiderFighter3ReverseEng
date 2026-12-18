@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "01_03_Start_plus_Cat_NoirTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 4172916170650694399
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173125522492376554
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173096114729552202
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4172947319056075548
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173003035058299673
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4172967656998847522
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

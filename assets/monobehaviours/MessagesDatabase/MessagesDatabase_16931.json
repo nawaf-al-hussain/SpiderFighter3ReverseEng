@@ -1,0 +1,634 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 108498255872
+ },
+ "m_Name": "MessagesDatabase",
+ "items": [
+  {
+   "id": "missionName",
+   "authorLocalizedString": {
+    "mTerm": "dialogue_screen/ads_loading_header",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "conversations/common/back",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "missionMessage",
+   "authorLocalizedString": {
+    "mTerm": "common_hero_skills/spider/AirLaunchSplash",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "conversations/common/back",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "NameRobbery",
+   "authorLocalizedString": {
+    "mTerm": "dialogue_screen/NameRobbery",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/NameRobberyMessage",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "RobberyMessage1",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/RobberyMessage1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "robberyMessage1"
+   }
+  },
+  {
+   "id": "RobberyMessage2",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/RobberyMessage2",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "robberyMessage2"
+   }
+  },
+  {
+   "id": "NameDisturbance",
+   "authorLocalizedString": {
+    "mTerm": "dialogue_screen/NameDisturbance",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/NameDisturbanceMessage",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "DisturbanceMessage1",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/DisturbanceMessage1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "disturbanceMessage1"
+   }
+  },
+  {
+   "id": "DisturbanceMessage2",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/DisturbanceMessage2",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "disturbanceMessage2"
+   }
+  },
+  {
+   "id": "DisturbanceMessage3",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/DisturbanceMessage3",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "disturbanceMessage3"
+   }
+  },
+  {
+   "id": "DisturbanceMessage4",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/DisturbanceMessage4",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "disturbanceMessage4"
+   }
+  },
+  {
+   "id": "DisturbanceMessage5",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/DisturbanceMessage5",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "disturbanceMessage5"
+   }
+  },
+  {
+   "id": "NameLimitedTime",
+   "authorLocalizedString": {
+    "mTerm": "dialogue_screen/BeOnTime",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/NameLimitedTimeMessage",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "LimitedTimeMessage1",
+   "authorLocalizedString": {
+    "mTerm": "common/strider",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/LimitedTimeMessage1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "LimitedTimeMessage2",
+   "authorLocalizedString": {
+    "mTerm": "common/strider",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/LimitedTimeMessage2",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "NameBossFight",
+   "authorLocalizedString": {
+    "mTerm": "dialogue_screen/BossFight",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/NameBossFightMessage",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "BossFightMessage1",
+   "authorLocalizedString": {
+    "mTerm": "common/strider",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/BossFightMessage1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "BossFightMessage2",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/BossFightMessage2",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "RhinoBossFightMessage1",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/RhinoBossFightMessage1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "GangbossBossFightMessage1",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/GangbossBossFightMessage1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "KingpinBossFightMessage1",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/KingpinBossFightMessage1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "BlackCatBossFightMessage1",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/BlackCatBossFightMessage1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "NamePizzaOnTime",
+   "authorLocalizedString": {
+    "mTerm": "common/strider",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/PizzaOnTime",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "PizzaOnTimeMessage1",
+   "authorLocalizedString": {
+    "mTerm": "common/strider",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/PizzaOnTimeMessage1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "PizzaOnTimeMessage2",
+   "authorLocalizedString": {
+    "mTerm": "common/strider",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/PizzaOnTimeMessage2",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "PizzaOnTimeMessage3",
+   "authorLocalizedString": {
+    "mTerm": "common/strider",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/PizzaOnTimeMessage3",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "NameSecondGadgetCarChase",
+   "authorLocalizedString": {
+    "mTerm": "dialogue_screen/SecondGadgetCarChaseMessage",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/SecondGadgetCarChase",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "SecondGadgetCarChaseMessage1",
+   "authorLocalizedString": {
+    "mTerm": "common/strider",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/SecondGadgetCarChaseMessage1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "VirusHasAwakened",
+   "authorLocalizedString": {
+    "mTerm": "",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/VirusHasAwakened",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "UnknownObjectInTheAir",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/UnknownObjectInTheAir",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "ChristmasAwakens",
+   "authorLocalizedString": {
+    "mTerm": "common/PoliceOfficer",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/ChristmasAwakens",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  },
+  {
+   "id": "WinterIsComing",
+   "authorLocalizedString": {
+    "mTerm": "common/virus",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "messageLocalizedString": {
+    "mTerm": "dialogue_screen/WinterIsComing",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "audioMessage": {
+    "value": "empty"
+   }
+  }
+ ]
+}

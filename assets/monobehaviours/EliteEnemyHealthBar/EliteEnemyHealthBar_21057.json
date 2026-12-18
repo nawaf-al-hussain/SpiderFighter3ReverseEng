@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5427
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1912602624
+ },
+ "m_Name": "",
+ "healthSlider": {
+  "m_FileID": 0,
+  "m_PathID": 23269
+ },
+ "healthImpactSlider": {
+  "m_FileID": 0,
+  "m_PathID": 23899
+ },
+ "lifeParent": {
+  "m_FileID": 0,
+  "m_PathID": 6291
+ }
+}

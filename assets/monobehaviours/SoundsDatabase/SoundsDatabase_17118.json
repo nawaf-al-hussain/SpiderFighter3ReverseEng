@@ -1,0 +1,9218 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 151246602240
+ },
+ "m_Name": "soundsDatabase",
+ "music": [
+  {
+   "key": "Default_Theme",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "0c93fc11367fd4d6f98f3957dbe60e91",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Fight_Theme",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "7432ccdd59a0e401b9558cbd11366bdf",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Apocaliptic",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "57aee6ff323b54a4193ad081d249a716",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "91f430173b3e4ef4797bdd0fd195ca60",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  }
+ ],
+ "ambient": [
+  {
+   "key": "Ambient_City_Outside",
+   "BlockDuplicates": 0,
+   "Volume": 0.10000000149011612,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1725
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "08a8626226d2940f19b9568153f73bc2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Ambient_Birds_001",
+   "BlockDuplicates": 0,
+   "Volume": 0.10000000149011612,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1725
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "3d5f5cc3450774beabca8772b4db73e9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Ambient_Birds_002",
+   "BlockDuplicates": 0,
+   "Volume": 0.10000000149011612,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1725
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "13ce66ab36604442093ddaee9773cf24",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Ambient_Birds_Mix_001",
+   "BlockDuplicates": 0,
+   "Volume": 0.10000000149011612,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1725
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "3a679438fce9a440794d23f9703c1aa2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Ambient_Birds_Mix_002",
+   "BlockDuplicates": 0,
+   "Volume": 0.10000000149011612,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1725
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "d805444ad56c5454d8a43e915c95cfe8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Ambient_Bank_Roomtone",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1725
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "d146b8a111ce90e4b91b05376fe913b8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  }
+ ],
+ "sounds": [
+  {
+   "key": "empty",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": []
+  },
+  {
+   "key": "FatalityStarterRiser",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "de435a4bc52675043ac1398029f3ed2e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "8916ceb88877b7746be17f371063db09",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Idle_ShieldAndBaton",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 50.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "0c37276369c89764ab41913de64f55d8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f7941815241ea644eb68bc72549bfd16",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "KnockDown_Up",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 180.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 70.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "8fcd022d29571d54d8119698b317422e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "378864c30beb92c44bad3443702ad3c8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "945058b4efa1c7a4db540b5eaa46f823",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "KnockDownEnd",
+   "BlockDuplicates": 0,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 70.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "0ae4110ccaff52744a8f2c2e45e1758f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "9b48cc4f4fcc2274a86f6dc2ec881829",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "fd1378707bbbd3d48aaa9c74e16f4e3f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b4f12eeb33c3746498868a2abc095cf9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "CharVo",
+   "BlockDuplicates": 0,
+   "Volume": 0.3499999940395355,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 360.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 120.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2eaae0c647f9d4ff78858974d253cba9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b72ad729b2a3141ffbccfcab050a0144",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "5b2d060e9f8b74eb980ebd614e2c983b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "bb1b372f864494337a75045f1cd3b88b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f42cdcba725e641ff979fbe1b0361036",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f42cdcba725e641ff979fbe1b0361036",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "2eaae0c647f9d4ff78858974d253cba9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f42cdcba725e641ff979fbe1b0361036",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b72ad729b2a3141ffbccfcab050a0144",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f42cdcba725e641ff979fbe1b0361036",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "CharJump",
+   "BlockDuplicates": 0,
+   "Volume": 0.75,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 80.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "68c1ac16d2c7f3845ae6ead4009c9026",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "8a8944b2c923f65419383c1ffca47913",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "03481a9c9de562841b55e2c54ed0b33b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "2c18d7de62b93754981d45d39d92fc01",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "CharJumpLand",
+   "BlockDuplicates": 0,
+   "Volume": 0.75,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 60.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "7f63b5d68db859d44801741aa9ed6ae4",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "5624b3d2a4da795478b4fd4c20c3e8bf",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "c19b3b2cc07f47f489b6264bd7b71950",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "8098c8a544d4b7848b00612df3bd2bb8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "4e2b259107fc6544d8cb4ecf8f9d6399",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "CharJumpLandHigh",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 60.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "30d9006b637ea4dab8bda5ef8b761dd1",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "CharStop",
+   "BlockDuplicates": 0,
+   "Volume": 0.3499999940395355,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 60.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "f3f5f86d7e901874db437e029c48fc38",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "4086285a2d562fa4380e4df9b5e2eb7a",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "579e43a3a533d5a40b0b9367b922030a",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "69e1ac416b2fc2e489384f8fd7672433",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "CharCloth",
+   "BlockDuplicates": 0,
+   "Volume": 0.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 80.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2ce90daa79f22064d83d64cde12fc60a",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f485730a2dd0f95429fe4623c641f1f6",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "4501d0eb99eaff840a6d444e2b79ffa0",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "30856b7db5d4e7c4781415a90c97be51",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "206ecd2ac589fe74d9e85465bf556d07",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b2ac9104bdbabbc45b1ef50ad8642b09",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "822c7b1d818bfa741bd6a424c134618c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "7202a699c143f8e479d98cd296d7723e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "099b0c403d8df5c43b2409bee6ade3ca",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "2d747fc293a579041bfef3d633ae67ab",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "626d3c61ff67efc4f81b488bd2f9cce1",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerDeath",
+   "BlockDuplicates": 1,
+   "Volume": 1.2000000476837158,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "cdea31d702b7cb84aab901208b24e57f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "348c8b6e540ca7a409e0d674503cf87d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "4b13085b5357e4a4383786404d9771c1",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "spiderTakeDamageVO",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "e758bcc7a1b1e43a38352a70b6b12495",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "282df11548d7344e78af14105866ba4b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b509fe5646916436cb2a513cf8a35614",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "347a1460e78e946b9bce3dbfce37448f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "9969cf77ad3544bab9aa3b9b55415afa",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "3f9413729ca3c4f2b9e2b84c671dc2aa",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b0cd968d3c235421c89264cdb981839a",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "9fdafecccc13b49a2802e0f550f64644",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "e12b110d4450a41e489e559d41054eb1",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b24fc8ce9340744b094b3a046fa894dc",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "ironTakeDamage",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "80c2f00e5ef0e7345a77e51bec975db2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "0fefcc46c0fbcf047bd40a18ad92d672",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "02b27b7bb9bb6d3459bb771e2ab00a47",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "a37830e392d7a114f87c5504ce3b5706",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "hulkTakeDamage",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "80c2f00e5ef0e7345a77e51bec975db2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "0fefcc46c0fbcf047bd40a18ad92d672",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "02b27b7bb9bb6d3459bb771e2ab00a47",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "a37830e392d7a114f87c5504ce3b5706",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "deadpoolTakeDamage",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "80c2f00e5ef0e7345a77e51bec975db2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "0fefcc46c0fbcf047bd40a18ad92d672",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "02b27b7bb9bb6d3459bb771e2ab00a47",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "a37830e392d7a114f87c5504ce3b5706",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "captainTakeDamage",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "80c2f00e5ef0e7345a77e51bec975db2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "0fefcc46c0fbcf047bd40a18ad92d672",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "02b27b7bb9bb6d3459bb771e2ab00a47",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "a37830e392d7a114f87c5504ce3b5706",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerHitHands",
+   "BlockDuplicates": 0,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ac14bcd9c9b224c84b1db2127bf97682",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "dcfe21f330c114e13aba6181413638f7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "73788d76e6cf644269961723bb366566",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "8ec18399362c240d69b89ea64e6ccfd2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "868b34ebcc24b4a84b8ad0fe161205dc",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerHitHandsSwing",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8500000238418579,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ab57cc2932f14b742968573ac1f8e66c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "9af7a587bb00c954ca696cfa59d8c305",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "988fca8d99dd4364baf3119071df3dfc",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "d1913092f02724a4b82c5b697c199ca2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerHitLegs",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "b9b30aa3b35b15348bdff10dee08985d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "a50020a187cbd194694d801082037195",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "cbdafc2b41c8fea4695bcee02e188fc9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f1851dc88fe0df349abc305fb54511e9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "4f37bf949f04ff1419b3d79632d066cb",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "00ea8611d7ce5ff498bbe867d6be8dca",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerHitLegsSwing",
+   "BlockDuplicates": 0,
+   "Volume": 0.699999988079071,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "27815ddd5e299a74da24b39edabb7aeb",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "667f687535c564e4288e559ef16f906e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "0e45a3ce362f5c848b4a67d69fbf33c3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "step",
+   "BlockDuplicates": 1,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 30.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "1ee6f84bed9df49e38490f7a33ba4fcb",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "8a6c69f903eaa44e0a32efc57eba5ca8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "790b9995f54d44b31b4a6315cab47e63",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "bffb86cbce7ed439c910936a0a6bb6b9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "ee919652ff4184772960d4f0b8691f68",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "e6a18a9b090d74b2b981091d254d6dbf",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "237c0f58738254fdb9edeb6e5f7a2d7e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "d5c0b11cdc5874605ae012aedb22eeac",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerStep",
+   "BlockDuplicates": 1,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 30.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "1ee6f84bed9df49e38490f7a33ba4fcb",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "8a6c69f903eaa44e0a32efc57eba5ca8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "790b9995f54d44b31b4a6315cab47e63",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "bffb86cbce7ed439c910936a0a6bb6b9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "ee919652ff4184772960d4f0b8691f68",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "e6a18a9b090d74b2b981091d254d6dbf",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "237c0f58738254fdb9edeb6e5f7a2d7e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "d5c0b11cdc5874605ae012aedb22eeac",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerLanding",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2ab3037d941ab1245be6032d2cb6c1c1",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "032754138bf2f244cb468a19e0c4deb9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "e95e030495e893045baf32fd604ecb6f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "8d56b882f9692c64d83de130bc6a4011",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerRoll",
+   "BlockDuplicates": 0,
+   "Volume": 0.699999988079071,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.800000011920929,
+    "y": 1.2000000476837158
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 50.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a1736fe7a285d4844a597a7ce1cbd5ce",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "86f4fb44d8aab1b4583fcd1c7d40f590",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerBodyFall",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 50.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "e7809aa81801b8841af647b79090dd84",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "91f43ea14c7c0b448970157ce60b86d2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerStrongHook",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "81e4e459ce123a748850cb5f684b7d3e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerStrongHookSwing",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "d03fceddd1c7ef44d8be0229032471a4",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerWebShoots",
+   "BlockDuplicates": 0,
+   "Volume": 0.25,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "246eb97c60567450588f3711ee6bfb8e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "2a6c34548895c4faba81b652e1982545",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "30428fec976f04142abf087e972e1f17",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "ef77f75211fd949a886afe4088615cc6",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerWebShootsImpact",
+   "BlockDuplicates": 0,
+   "Volume": 2.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 200.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "78ee3e87eda9a9241b3ba291cd79dcda",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "50441d4f354ef774cba68f9aabdbc4dd",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerHitFlying",
+   "BlockDuplicates": 0,
+   "Volume": 2.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "cd9d5f071fa6b7f469a53c6828a23c62",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "c01c87debfd3cdb499427969eb7b5af9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "d4e8de7fb09f95d43b86cb5586bfe4b2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "db4921cf3818a4c4ba17c1fa98deb1b7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "96c29bc7bd4b5db438ad71c6c511a8ae",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "3170d03a17fbc694bb2eb75f40d386bb",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "7595597fb4d76e7489abe49a08a5d95d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerHitFlyingSwing",
+   "BlockDuplicates": 0,
+   "Volume": 2.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "f6a5142f6b436b44ea0eeac4909b4088",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "56ea18f889b3aac49b3b8218c8683530",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "3ef9f5cd1fff9e94780c05ac33035abe",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "ae494d7c49542b54197fc8c041de0bd8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "0dba6f2d7b04efc44be8d1db9e71b3d2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "ba2390583faf69e499c57726259f5afb",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "9cd519bab236f8548a2c04a97b384612",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerWebSwing",
+   "BlockDuplicates": 0,
+   "Volume": 2.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "0f8d01742ed1b264a8fe40fbad09272f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerWebSwingImpact",
+   "BlockDuplicates": 0,
+   "Volume": 0.699999988079071,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "9533b693fbc380445a70f9d635766b5c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerJump",
+   "BlockDuplicates": 0,
+   "Volume": 0.30000001192092896,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a048e44e18206054aada719461e327c0",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "playerWebAirYank",
+   "BlockDuplicates": 0,
+   "Volume": 1.600000023841858,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "1abe012d42198f24bbfd4d65967ca541",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "webBreak",
+   "BlockDuplicates": 0,
+   "Volume": 2.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "7be009c6ef0d85c4bb6eb56770093c92",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "bossFury",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "428b9c20a2cdabc43a129fb632d45158",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "3efc08beff02fc74db64cd0909efc2dd",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "impactGun",
+   "BlockDuplicates": 0,
+   "Volume": 0.550000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "dfaade9174b7d6041acf05325e9a5e38",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "028097498cba7ad438b09ef47d68a8e5",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "79dbd68a9c7aa28488c55391f19d43a9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "156dfabdb794e2c4eb272ada15519f46",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "impactWeaponBody",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "91ef7c51bf979624482c72d1614e686c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "impactKnife",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a178954c41581134aa7e843012b688b8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "bossRunPrepare",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "94d1f3653477ec04287ce602895fe86d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "bossRunHit",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "8018160a1db0d9342996c6726745238b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "shootGun",
+   "BlockDuplicates": 0,
+   "Volume": 0.4000000059604645,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.800000011920929,
+    "y": 1.1299999952316284
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 1,
+   "DopplerLevel": 1.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 50.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "230ba00b37dd84b58b8f897c429677d4",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "6b934438711c649b39e782477ecac3ba",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "fbb52b6165c3e44e38308ac67d3265d7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "2d989cd53279f471a9cee2df2a0b4173",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "shootGunFar",
+   "BlockDuplicates": 0,
+   "Volume": 0.4000000059604645,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.800000011920929,
+    "y": 1.1299999952316284
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 1,
+   "DopplerLevel": 1.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 50.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "230ba00b37dd84b58b8f897c429677d4",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "6b934438711c649b39e782477ecac3ba",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "fbb52b6165c3e44e38308ac67d3265d7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "2d989cd53279f471a9cee2df2a0b4173",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "shootMachineGun",
+   "BlockDuplicates": 0,
+   "Volume": 0.699999988079071,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8600000143051147,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 1,
+   "DopplerLevel": 1.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 50.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "66a99eafd1faf40f0817374b930d0e63",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "9539f1212686a4fab9d467b48a1b0ead",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "149f35ae027f44f8b81c4214224ccf6b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "00d626c3cffac4394ad9b392d0720a8b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "shootMachineGunFar",
+   "BlockDuplicates": 0,
+   "Volume": 0.699999988079071,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8600000143051147,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 1,
+   "DopplerLevel": 1.0,
+   "Spread": 0.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 50.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "66a99eafd1faf40f0817374b930d0e63",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "9539f1212686a4fab9d467b48a1b0ead",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "149f35ae027f44f8b81c4214224ccf6b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "00d626c3cffac4394ad9b392d0720a8b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "shootRocket",
+   "BlockDuplicates": 0,
+   "Volume": 0.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "1dee6e6367a2ba64e9330fa9d1ae707c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "rocketExplosion",
+   "BlockDuplicates": 0,
+   "Volume": 0.6499999761581421,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "faaa557b286a3524191ca003ed5c736a",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "knifeSwing",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "d2a3b14355d637a4f830bd87a6a43c8d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "knifeStrongSwing",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "73254809eb7251b47b2ed6a29a373381",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "weaponSwing",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "7e7a77f5bd19c9b449c15453cf9028df",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "weaponStrongSwing",
+   "BlockDuplicates": 0,
+   "Volume": 0.25,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "d2e250528af7e434f91d932aa5107cab",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "4215651acc456634096a1256e86fff59",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "de01913b31fa5f64fa87a41e14e716d7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "punchSwing",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "8dc1e703bf68ea745a6c220e63c8a07b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "punchStrongSwing",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "572fe64d964e35a4d92d0e2bdc3acc9e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "kingpinOverhandSwing",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "9f25198c39b33c346ba1a95b69a3b33f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "kingpinOverhandImpact",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "8f978863b4fb6064d811d33ee9b3e278",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "956eedbdb432bad4ba7079dc12b46120",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b980cffb04f073545933dc7ad81bbb97",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "45ad619f5b2a91f41917a72355a67ec7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "laserScope",
+   "BlockDuplicates": 0,
+   "Volume": 0.20000000298023224,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2105118b13fbb4040885d0aa4443c3c6",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "webLaunch",
+   "BlockDuplicates": 1,
+   "Volume": 0.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "36f3e736519c94cd0a09a9ae66ef6fd6",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "58386947cb19a4476ae94f99049a17ef",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f620ebf90aa824d5dab2f28066643fa4",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "webLaunchImpact",
+   "BlockDuplicates": 0,
+   "Volume": 1.600000023841858,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "7e92d3730e039634f849b8b35676af9f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "5644104b022f83442bf9c40973537b46",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f63f0dd5b308aeb4f828bcef11ca25ae",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "webStrikeFly",
+   "BlockDuplicates": 0,
+   "Volume": 1.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "154c942156998314a9584abf1c8ff2dd",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "webStrikeImpact",
+   "BlockDuplicates": 0,
+   "Volume": 1.600000023841858,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "3083baeefd657744196d161a1ac8db9d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "webYankPull",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "154c942156998314a9584abf1c8ff2dd",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "webThrowRotate",
+   "BlockDuplicates": 0,
+   "Volume": 1.600000023841858,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2476dfc6dc520e3408c53025964cbead",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "881619e5d07e2a040a965b0ad9f49c2d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "webThrowStopRotate",
+   "BlockDuplicates": 0,
+   "Volume": 1.600000023841858,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6cbf8a18efd1c504f8fa36192eb29272",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "19681c01ff801fe4abb3b7238bef7334",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "webThrowPull",
+   "BlockDuplicates": 0,
+   "Volume": 1.600000023841858,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ff3ccd73abce5434abc439b0c8824ee8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "18436b33be3d18140b6d309df45d7888",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "webThrowHit",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ac5ffdaee0f651444b83147d57ddb594",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "1a7fbb20492811a4d979c079d9cb1be2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "bossStep",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 180.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 80.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "d0fae845380b0234996a57d3f475feee",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "5b50eaaab83951448a78de5ca003ffd3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "22ec53f6aa3f8e446945c20b5ca5b6ac",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b6ff27ad288cdf64b9091a6afbb241e2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "kingpinPunchDownUpSwing",
+   "BlockDuplicates": 0,
+   "Volume": 0.25,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "d2e250528af7e434f91d932aa5107cab",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "4215651acc456634096a1256e86fff59",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "de01913b31fa5f64fa87a41e14e716d7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "kingpinPunchDownUpImpact",
+   "BlockDuplicates": 0,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "8f978863b4fb6064d811d33ee9b3e278",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "956eedbdb432bad4ba7079dc12b46120",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b980cffb04f073545933dc7ad81bbb97",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "45ad619f5b2a91f41917a72355a67ec7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "fatalityKnee",
+   "BlockDuplicates": 0,
+   "Volume": 1.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "7db38021ae18ac047924a8350c974783",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "fatalityKneeImpact",
+   "BlockDuplicates": 0,
+   "Volume": 0.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "584751e160511d74a81d1c855fad16e8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "fatalityKick",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "fbf77401d954e0d45a5f7750d0a5cdee",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "fatalityKIckImpact",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "aeaa831cc1439d24c92c785102121e86",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f386d381ea20fe745a021fa2df4de7aa",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "fatalityFlipStrike",
+   "BlockDuplicates": 0,
+   "Volume": 1.2000000476837158,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "85c5459e9560fa64f8b1652325b78aa3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "fatalityFlipStrikeImpact",
+   "BlockDuplicates": 0,
+   "Volume": 0.4000000059604645,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "9d644fc6a99068c41bbc506d1594e16c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "IronMan_Wave_Start",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "71468a502176c294f9506581a275018d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "IronMan_Wave_Exp",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "06010ecbc16a2bb4a9ed5ba207d97dc3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_BaseCombo_Hit01",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a5d0a4d9d2a7cda46be497d92e13ab73",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_BaseCombo_Hit02",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "918d2291570861a4092846a38a092f08",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_BaseCombo_Hit03",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "228ab3f7e69409e499397fb2cb226336",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_BaseCombo_Hit04",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "1c4f403f68b5491458d8ca561057dd1c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_BaseCombo_Hit05",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6e14ac3f149000f46add65a25b9cf597",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_BaseCombo_Hit06",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "24176005c4e415945967b3ae60e26819",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_BaseCombo_Whoose01",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "99097969a2bee6b4ea0e218470053974",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_BaseCombo_Whoose02",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "99097969a2bee6b4ea0e218470053974",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_BaseCombo_Whoose03",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "99097969a2bee6b4ea0e218470053974",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_AirPunch_Hit",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "f1ca7a4eeb6be5646a0bf8329d91d674",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_AirPunch_Whoose",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "d6cd469be5b57ce43905ded8106f681b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_OneShot_Start",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "5b90bb50e893512449cc36650d93b1ce",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_OneShot_Hit",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a7d71c9e8e197fd41b1f86a062545122",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_Laser",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "eb3386b0870feb741980b40b5118298f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_LightSabers",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "3745e305eb454044c84038f91cc573dd",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_Evasion",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a30c55d73f912974e8c9a6c8c822121d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_Run_Left",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "382b703ca76f93442b182a7bd7338179",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_PunchHard_Hit01",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "28ab757c736561f44b865c190aa27b6e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_PunchHard_Hit02",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "93bb17f3d9eff2949911b89140fdca63",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_PunchHard_Whoose01",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "fbf4867817dd7be4baecf7007b63ff88",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_PunchHard_Whoose02",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "471a25c1d85990446bee196e862a10b3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Fatality01_Whoose",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "044747c2ef087ea449b68baa09c4193b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Fatality01_Hit",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "cb6d6d18058c2b5408bcb1391df37317",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Fatality02_Whoose",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "9116d7a901d26444aa62f2f6ed29098b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Fatality02_Hit",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "dc99f4a0a683809439c7e94895d094d5",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Fatality03_Whoose",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "29e8b397f1d152a4e809a23f25402f27",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Fatality03_Hit",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "be0a4224082ecdf4a912301e290eaaf2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Fatality04_Whoose",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ebc32fd510591b34e9f62cb71832f98e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Fatality04_Hit",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1714
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "7587ace23bedfd44ca095602b1aa850e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_AirShot_Start",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "060da0d66daf1014c982df3a4e421710",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_AirShot_Final",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "fc0a08d76aa41c542ac3ca0289c41021",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_Run_Right",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "f9ebada8f1114a64a9aaceefd928c767",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Iron_AirShot_Air",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "3dee1fffc440d0d4baffb6106b0f97dc",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "ExplosionMission2",
+   "BlockDuplicates": 0,
+   "Volume": 0.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "e3bf450af108d40f9849bcae834828f3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "generatorExposion",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 80.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 50.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a7d71c9e8e197fd41b1f86a062545122",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "missionComplete",
+   "BlockDuplicates": 0,
+   "Volume": 0.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1716
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "cb13c06dee1f946b9be7a064c5393574",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "disturbanceMessage1",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1718
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "29d3e8d3493cf41e686b3164360b43e2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "disturbanceMessage2",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1718
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "3bb62f3bf285043e4acd19a664f00ec2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "disturbanceMessage3",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1718
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "33d1a16af51814be9ad34fdab6d1d3dc",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "disturbanceMessage4",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1718
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "7e3ae73a40bef4601bd88d29c3c6cb98",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "disturbanceMessage5",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1718
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "d21437a0a96a84419b27afe77396e166",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "robberyMessage1",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1718
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "55c97f3db0be3475199a64e1b3f9dfae",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "robberyMessage2",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1718
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "383ed3ae998404b4680ffea8f3bb5847",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "UnlockAbility",
+   "BlockDuplicates": 0,
+   "Volume": 0.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "e3aac083224324dbcb9da3650410dcb4",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Menu_Click",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1717
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "f272ab8977ed34138af28afe5550edad",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "HeroSense_Triggered",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1717
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "eb1276d0ccf9442c3be110d3c4da480f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "spiderAttackVO",
+   "BlockDuplicates": 0,
+   "Volume": 0.3499999940395355,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 360.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 120.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2eaae0c647f9d4ff78858974d253cba9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b72ad729b2a3141ffbccfcab050a0144",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "5b2d060e9f8b74eb980ebd614e2c983b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "bb1b372f864494337a75045f1cd3b88b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f42cdcba725e641ff979fbe1b0361036",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f42cdcba725e641ff979fbe1b0361036",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "2eaae0c647f9d4ff78858974d253cba9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f42cdcba725e641ff979fbe1b0361036",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b72ad729b2a3141ffbccfcab050a0144",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f42cdcba725e641ff979fbe1b0361036",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "spiderJumpVO",
+   "BlockDuplicates": 0,
+   "Volume": 0.3499999940395355,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 360.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 120.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a223a4e4938bc4a1a81f86293f4dd2cd",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "edc25527128714c9aba92450a217b1ee",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "952b3a066b74544ff886777e4446827d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "spiderJumpSwingVO",
+   "BlockDuplicates": 0,
+   "Volume": 0.3499999940395355,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 360.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 120.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "952b3a066b74544ff886777e4446827d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "7cb089da74a14434f85d55c2e4e09a1d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "ac769dfb6d34742a682d9861a1bebf94",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "c63d409d27c1b4d02a6c1d63a00ef542",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "carHorn",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 2.0,
+   "MaxDistance": 30.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "8b6c3d70a05a3432f816d31f05836990",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "4b1ee21ac1f9141459998bdee90e972a",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "f0d097b0fcdc94062ad8f346e869b3e7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "c090f513c5a8a43b28766b0fbdbe6e0c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "91e222d80705c4d5c99d8805e96de25c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "508cac7b816174325a9dd0dca1ccbb72",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Cash_Collected",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "665999c4feb674b229e6c989504fa184",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "enemyDeath",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0700000524520874
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 3.0,
+   "MaxDistance": 30.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "b0536692025ad4d7ba8578754b201fee",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "53cba425e383a42269957a4ebc654672",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "bossBlackCatDeath",
+   "BlockDuplicates": 0,
+   "Volume": 1.2000000476837158,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": []
+  },
+  {
+   "key": "bossGangsterDeath",
+   "BlockDuplicates": 0,
+   "Volume": 1.2000000476837158,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": []
+  },
+  {
+   "key": "bossKingpinDeath",
+   "BlockDuplicates": 0,
+   "Volume": 1.2000000476837158,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": []
+  },
+  {
+   "key": "bossRhinoDeath",
+   "BlockDuplicates": 0,
+   "Volume": 1.2000000476837158,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": []
+  },
+  {
+   "key": "enemyTakeDamageVO",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0499999523162842,
+    "y": 0.949999988079071
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 3.0,
+   "MaxDistance": 30.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "781d7a1e3035647dfbcc74b495b8951c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "a1f382bb2e31c4e82bf219d22a71c5ea",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "bossBlackCatTakeDamageVO",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": []
+  },
+  {
+   "key": "bossGangsterTakeDamageVO",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": []
+  },
+  {
+   "key": "bossKingpinTakeDamageVO",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": []
+  },
+  {
+   "key": "bossRhinoTakeDamageVO",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": []
+  },
+  {
+   "key": "cutscene1RoofJump",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "90cb11a8f99087f459312dc9cf4a67d3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "cutscene1BuildingJump",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "efd241a1019dcd247882527cf45228ec",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "cutscene1PlayerRoll",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "b6f49ee14709797499b8e257aeb524fb",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "cutscene2SpiderWebShoot",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a01e11d642d5d5c45a05bb9b76729932",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "cutscene3SpiderWebShoot",
+   "BlockDuplicates": 0,
+   "Volume": 0.75,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a81775abba4ad6b49a8ea32f539347b2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "car_Horn_big",
+   "BlockDuplicates": 0,
+   "Volume": 0.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "Is3D": 1,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 2.0,
+   "MaxDistance": 30.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "0da3019b37c0e48d5abe67f4fe58c388",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "71c76a971ad99477297617e05718da48",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "e8e04785244ee42f8a877b00bdea3ce8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "ChestLootBox_Open",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "7ab1a4101f2b8494d83d233f90320297",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "GraffitiLootBox_Open",
+   "BlockDuplicates": 0,
+   "Volume": 0.6000000238418579,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6266e93f71605274d8a4ad8a4cf49ea4",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "MUSCLE_Fatality_no_voice",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ddb780f6fc01a37439839880c8a9d695",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "RingCollect",
+   "BlockDuplicates": 0,
+   "Volume": 0.30000001192092896,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1717
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2d0042df7cfa23c41bf508dd9e7d8e2c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "LastRingCollect",
+   "BlockDuplicates": 0,
+   "Volume": 0.30000001192092896,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1717
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "bf7d80fa5931ca9429f1d31f88943ae2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Graffiti_Hiphop",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1729
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "dbda74c22a3d149ea9d6f4f201c433c5",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Ven_Loop-001",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1725
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "1a6628157e5a74c51a4002abad63ec12",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Ven_Loop-002",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1725
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "207b730159c5b492e9b8a78d7e985390",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Ven_Loop-003",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1725
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "c951466df26994ff5a4a66806848aec1",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Firework",
+   "BlockDuplicates": 0,
+   "Volume": 0.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1715
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "40ff1530b03b59742809cd72a6718836",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Strider_LandVO",
+   "BlockDuplicates": 0,
+   "Volume": 0.3499999940395355,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 360.0,
+   "MinDistance": 1.0,
+   "MaxDistance": 120.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "b509fe5646916436cb2a513cf8a35614",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "347a1460e78e946b9bce3dbfce37448f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b24fc8ce9340744b094b3a046fa894dc",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "952b3a066b74544ff886777e4446827d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "edc25527128714c9aba92450a217b1ee",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "ac769dfb6d34742a682d9861a1bebf94",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "b7bc65e7649f040c39dffd84ed8bd7af",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Venom_Shot_Hit_Enemy",
+   "BlockDuplicates": 0,
+   "Volume": 0.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "44bbd9d4509c32b458d3a1f4d06f1f9d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "83870e75e9551e940a7fb08b2681d947",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Venom_BaseAttack_03",
+   "BlockDuplicates": 0,
+   "Volume": 0.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6d7cb8570a43f1d4ca357da1a729408e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Venom_Whoose_Base_Attack",
+   "BlockDuplicates": 0,
+   "Volume": 0.6000000238418579,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "397a9d6872c35a441b130f664ecff55b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Venom_Whoose_Shot",
+   "BlockDuplicates": 1,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "269c2d615b740c64bbd8fa9f625c01e3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Venom_Step_Run",
+   "BlockDuplicates": 1,
+   "Volume": 0.20000000298023224,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "0aa37157245000f48b497abcb9069217",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "8b257ee645b38274e9cb1a914c2a13f9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "1dd265fcf4f9ab646943724fe62372f2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "d4f4dd4a8741d9746bff1e270245f126",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Step_Run",
+   "BlockDuplicates": 1,
+   "Volume": 0.4749999940395355,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "cb95d719d223b424bad9d4f164de6d58",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "55cd3c9745b8c40cea443beb0b4629ec",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "5fca9b9a48d304256b573693efcdbf83",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "0111b9d4cc1914c1ab25796d1b0a052b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Paw_Step_01",
+   "BlockDuplicates": 1,
+   "Volume": 0.4749999940395355,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6bf004071e6574af398354cbc7d89170",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Paw_Step_02",
+   "BlockDuplicates": 1,
+   "Volume": 0.4749999940395355,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ff99b894d00e94be8952661223201e98",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Paw_Step_03",
+   "BlockDuplicates": 1,
+   "Volume": 0.4749999940395355,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "28dd35c82d5a74de3bfae7e0fc3d7862",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Paw_Step_04",
+   "BlockDuplicates": 1,
+   "Volume": 0.4749999940395355,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "db5be452933f54f55bcbbaa3c7c1bc9a",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Paws_Back_01",
+   "BlockDuplicates": 1,
+   "Volume": 0.4749999940395355,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "bead572d33dc340b39cd1e5833047d61",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Paws_Back_02",
+   "BlockDuplicates": 1,
+   "Volume": 0.4749999940395355,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "3feb7f5b17e764bfbaa98aa5d2d30269",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Land",
+   "BlockDuplicates": 1,
+   "Volume": 0.4749999940395355,
+   "VolumeRange": {
+    "x": 0.8999999761581421,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.07500000298023224,
+    "y": 0.20000000298023224
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "78f39e15a53ed459184e9f17d340eae9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "41774302b50ab49d29b7fde85903af57",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "7f836df7f30484c4eb8d1ce7930686d9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Land_Paws",
+   "BlockDuplicates": 1,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "bead572d33dc340b39cd1e5833047d61",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "3feb7f5b17e764bfbaa98aa5d2d30269",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_1_Layer1",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.9800000190734863,
+    "y": 1.0199999809265137
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "dcb2c99f5ef6448dcaece80222f9cc27",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_1_Layer2",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 0.75,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2663b01ef3278405fa801bd2e6c67483",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_2_Layer1",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.9800000190734863,
+    "y": 1.0199999809265137
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "330168b9ae5ab4ff0a4bab6a0f06d773",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_2_Layer2",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 0.75,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "125d671365c254d86920440d96d37b71",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_3_Layer1",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.9800000190734863,
+    "y": 1.0199999809265137
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6f598e59e76cb40e0bc315deafa19055",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_3_Layer2",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 0.75,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a017f16e5cda64b3da9a945685e76a56",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_4_Layer1",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.9800000190734863,
+    "y": 1.0199999809265137
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6143bf572b6c240d49139ba1c3034f55",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_4_Layer2",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 0.75,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8999999761581421,
+    "y": 1.100000023841858
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "aadad6f676ff64d069b6db8f468c8b73",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_3_Voice",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.10000000149011612
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6038fd2bc0f504f659f04ecdffcc9212",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_4_Voice",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.20000000298023224
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "32c718c0e4f564487853c38a4d4a1e08",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo_Whoosh_5_Voice",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.20000000298023224
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "43c39637118194ee187fe9207570d6a3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo2_Whoosh_3_Voice",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "f63d96ba77ade49d089a45a87f8eb68d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Combo1_Whoosh_5",
+   "BlockDuplicates": 0,
+   "Volume": 0.7919999957084656,
+   "VolumeRange": {
+    "x": 0.8999999761581421,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "cbf3a10e77fb14a00bc7d932085bd277",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Bite",
+   "BlockDuplicates": 0,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 0.8999999761581421,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a74483af2784b41a8839e8f93776d23d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Transform",
+   "BlockDuplicates": 1,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "f9290c99b5efc4391a3dc855bd4130e8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Transform_Back",
+   "BlockDuplicates": 1,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ddf8fbd5d24a490ea436f7b75d91200e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Beast_TakeDamage",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 0.8999999761581421,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "385f869faac84cf283be978b8d73b7a7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "a95572e6d7a34be0a58776d941334e04",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "d3a7edf967594a5da0c1088640d907bd",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "3282b283c6fa44bc9316bd2bf22fab9e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Dash_Near",
+   "BlockDuplicates": 0,
+   "Volume": 0.8960000276565552,
+   "VolumeRange": {
+    "x": 0.8999999761581421,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "edd0af4bb2db04bb4a616cd90440842e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Dash_Jump",
+   "BlockDuplicates": 0,
+   "Volume": 0.5550000071525574,
+   "VolumeRange": {
+    "x": 0.8999999761581421,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "742c91301ef4d4b4198e869c66fc4c16",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Dash_Jump_Hit",
+   "BlockDuplicates": 0,
+   "Volume": 0.7919999957084656,
+   "VolumeRange": {
+    "x": 0.8999999761581421,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "7d3c85228a9094e5d9e9f4af12eb7f01",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Jump",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 0.8999999761581421,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.9700000286102295,
+    "y": 1.0299999713897705
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "a8f78d8fe31794c8a8b1675186d5403b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "1a0218da1415c4348846be3ebd62f234",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Jump_Layer2",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 0.699999988079071,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.8799999952316284,
+    "y": 1.1200000047683716
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.10000000149011612
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "87d6cadc5258a40d1aa9d93a0003f540",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Wall_Grab",
+   "BlockDuplicates": 0,
+   "Volume": 0.1340000033378601,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "957a94c7c8c0f421e97dfd868f9c6798",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "29d888876806b4c74894e23cc759bc05",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Wall_Debris",
+   "BlockDuplicates": 0,
+   "Volume": 0.1899999976158142,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "005fe9ecd75b6413d81ea012e0095ef8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "cb385aab7facd472aa2b0afbdea8d71f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Claws_Metal",
+   "BlockDuplicates": 0,
+   "Volume": 0.1340000033378601,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "dc9c8e6a8122a4a2f84ea1a5e9bf555a",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "bcdd6e887c51f4b2da28193ddbe74882",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "75f36a2df36f248819f9a8ed38421427",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "8ca1af64ce03447a584a3ba82913faa8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Dash_Long_Whoosh",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "b3dced3c8a8d24fdeb8af6e351aff9e8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Dash_Long_Voice",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.15000000596046448
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "c9037609b06854a10846d98cbd752ae4",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "a1cbdc579c56f4fa7900cd725e07a433",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Dash_Long_Hit",
+   "BlockDuplicates": 0,
+   "Volume": 0.9509999752044678,
+   "VolumeRange": {
+    "x": 0.8500000238418579,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ea735e44983d34a73a90e8d986181ff7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "da262ce58e6d348d9aef36f07751232c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_Dash_Long_Land",
+   "BlockDuplicates": 0,
+   "Volume": 0.4749999940395355,
+   "VolumeRange": {
+    "x": 0.8999999761581421,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "78f39e15a53ed459184e9f17d340eae9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "41774302b50ab49d29b7fde85903af57",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "7f836df7f30484c4eb8d1ce7930686d9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_EvasionBackward",
+   "BlockDuplicates": 0,
+   "Volume": 0.6340000033378601,
+   "VolumeRange": {
+    "x": 0.8999999761581421,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 0.949999988079071,
+    "y": 1.0499999523162842
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "fbe5f88e00ec4902a5c9e8ac1c9ba91f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Wolverine_EvasionBackward_Voice",
+   "BlockDuplicates": 0,
+   "Volume": 0.6000000238418579,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.07999999821186066
+   },
+   "PlayChance": 0.6600000262260437,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "82298ccf63cc4109bdb920201f068069",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "3110b44df3294f57a16b08baa3a41295",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Venom_Come_To_Me",
+   "BlockDuplicates": 0,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "577d92f417ee63c4d8fb28476a35525c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Sandman_Storm_Long",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.2000000476837158
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "bbc6b7c9c8a38db45b9c3e4b6c4fb449",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Sandman_Storm_Short",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 2.5,
+    "y": 2.799999952316284
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "bbc6b7c9c8a38db45b9c3e4b6c4fb449",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Sand_attack",
+   "BlockDuplicates": 0,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ef2aebe8870dec047b64252ff1e4c4cc",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Sand_roar",
+   "BlockDuplicates": 0,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2f8d3667a0cd5f643897571a9bf49a01",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Sand_roar2",
+   "BlockDuplicates": 0,
+   "Volume": 0.30000001192092896,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2f8d3667a0cd5f643897571a9bf49a01",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Sand_roar_dop",
+   "BlockDuplicates": 0,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "60736672e172d164a980187e4fed8e87",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Sand_Shot",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "5294e506204ed6c4dac251e3045aaa52",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Sand_Rolling",
+   "BlockDuplicates": 0,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6677178a846718048bceb1b3e43bc0c7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "Sand_Impack",
+   "BlockDuplicates": 0,
+   "Volume": 0.800000011920929,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "cef2dea7123cbb94a9fad4f1d0bf4dc7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "fc04235dc743db74c8009505a0464be1",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "261eceeed09740c468109e5823e5b3fb",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "98d63111d8f243c4f812854233e69ce9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "c2a055b66bd8dec46b8242c7dd9782e0",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "HackerGirl_Voice_Hit",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "c0b11b347abfe044aa96adf546a3f477",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "6f5c7f882e5ab804d9fca1f2054b939d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "HackerGirl_BlackHole_Start",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "e6bb4ebec42028a4c8b7b0637782316b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "HackerGirl_BlackHole_Start_Explosion",
+   "BlockDuplicates": 1,
+   "Volume": 10.600000381469727,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "95dbbc7570c59da4a834bde02d1c5b9e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "HackerGirl_BlackHole_End_Explosion",
+   "BlockDuplicates": 1,
+   "Volume": 0.5,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "2ceaba9027fb9b049a066647e2e8c1e9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "HackerGirl_BlackHole_Evasion_Start",
+   "BlockDuplicates": 0,
+   "Volume": 0.6000000238418579,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "e508ff56ea99aa542a828a99ab9d72dc",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "HackerGirl_Shield",
+   "BlockDuplicates": 0,
+   "Volume": 0.6000000238418579,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6a48143a704d80c4d8f48841c622e0cf",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "HackerGirl_Enemy_Hit",
+   "BlockDuplicates": 0,
+   "Volume": 0.6000000238418579,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "5d287969d4679464ab70a7ebb861c8c9",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "ecee826378dc0c3478c7c6be5c1800cd",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "1d1ee65786cff1842a9dbea60b562172",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "96cdb66f5a817414b8f7880411f006d4",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "5cda35ea1833ffc489c5401bb8908c76",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "7ac8e72c06f8b724db19c8b5d113238d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "HackerGirl_Voice_Death",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 0.0,
+   "MaxDistance": 0.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "fe8bf2509ce4d734ca7fd0625626cff7",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "140d5915386e8ac439f8d714ccb5ffe5",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "4374bed2816d2a447851d0b1384bf364",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "HackerGirl_BalckHole_AOE",
+   "BlockDuplicates": 0,
+   "Volume": 0.05000000074505806,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 2.0,
+    "y": 2.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "0267bdeed65056048bf7e4d673e26630",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "WheelOfFortune_Music",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1729
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "5e9438c73222c46c78bd8c6fed50979c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "WheelOfFortune_Spin",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1729
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "9b0603c71016e4955b64549146804e2b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "SixSeven_Player",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1728
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "6910af9c159b14fcd9acdf9104d734d3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "SixSeven_Enemy",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "60f6cd11e6cb2463a9a7fd93ae5e80ce",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "EnemyDeath_zerg",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "87da3fc679d847a40b3c68ddb8360811",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "EnemyTakeDamage_zerg",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "12e9422291a09fe42bf6a0c26a7643ce",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "EnemyAttack_zerg",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "065291eaa4def6847943548bdef1bd01",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    {
+     "m_AssetGUID": "8b2386918fe8f7b41a45011d69afa2c8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "QueenDeath",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.5,
+    "y": 1.5
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "103a4e0a67628864e8c02e735a7c0b65",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "QueenHit",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 2.0,
+    "y": 2.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "4c3188d1ddf39b942b73fcb18a0e6f22",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "QueenSummonAttack",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 2.0,
+    "y": 2.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "b3bea1f6f1f88be4d8d0f9e1117eba3c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  },
+  {
+   "key": "QueenAttack",
+   "BlockDuplicates": 0,
+   "Volume": 1.0,
+   "VolumeRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "PitchRange": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "DelayRange": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "PlayChance": 1.0,
+   "AudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 1727
+   },
+   "Is3D": 0,
+   "DopplerLevel": 0.0,
+   "Spread": 0.0,
+   "MinDistance": 5.0,
+   "MaxDistance": 100.0,
+   "ClipsRef": [
+    {
+     "m_AssetGUID": "ac5be6e811336db4788076b7a8e11a13",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    }
+   ]
+  }
+ ]
+}

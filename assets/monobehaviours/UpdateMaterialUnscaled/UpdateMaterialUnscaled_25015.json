@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4581
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 132238016512
+ },
+ "m_Name": "",
+ "_propertyName": "_UnscaledTimeManual",
+ "_additionalMultiplier": 1.0,
+ "_images": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 25471
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24437
+  }
+ ]
+}

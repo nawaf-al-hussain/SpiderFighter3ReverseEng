@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4110
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 46137344000
+ },
+ "m_Name": "",
+ "amplitudeCurve": {
+  "m_Curve": [
+   {
+    "time": 0.009090423583984375,
+    "value": 1.002349853515625,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.996978759765625,
+    "value": -0.00235748291015625,
+    "inSlope": -1.7119898796081543,
+    "outSlope": -1.7119898796081543,
+    "weightedMode": 0,
+    "inWeight": 0.06135833263397217,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "time": 0.5,
+ "baseScale": 1.0,
+ "useBaseFrequency": 0,
+ "baseFrequency": 2.0,
+ "VirtualCamera": {
+  "m_FileID": 0,
+  "m_PathID": 21037
+ }
+}

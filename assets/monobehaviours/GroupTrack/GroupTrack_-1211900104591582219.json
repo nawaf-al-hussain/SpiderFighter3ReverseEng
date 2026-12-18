@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "apple",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -1211874754296210124
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -1211891282986767237
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1211812324434830564
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1211904845068385781
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1211860205426867804
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1211802532466556388
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1211953491753069325
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1211771561394408554
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1212006734227874101
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

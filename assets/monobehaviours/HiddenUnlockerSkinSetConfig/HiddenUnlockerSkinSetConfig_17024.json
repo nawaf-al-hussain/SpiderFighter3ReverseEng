@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 172469780480
+ },
+ "m_Name": "HiddenUnlockerSkinSetConfig",
+ "items": [
+  {
+   "value": "venom_snowman"
+  },
+  {
+   "value": "hulk_summer"
+  },
+  {
+   "value": "spider_naked_colored"
+  },
+  {
+   "value": "wolverine_beast"
+  }
+ ]
+}

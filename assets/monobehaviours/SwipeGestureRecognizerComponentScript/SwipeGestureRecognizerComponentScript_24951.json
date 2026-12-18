@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5942
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 89942654976
+ },
+ "m_Name": "",
+ "GestureStateUpdated": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "GestureView": {
+  "m_FileID": 0,
+  "m_PathID": 2551
+ },
+ "RestrictToGestureView": 1,
+ "MinimumNumberOfTouchesToTrack": 1,
+ "MaximumNumberOfTouchesToTrack": 1,
+ "AllowSimultaneousExecutionWith": [],
+ "AllowSimultaneousExecutionWithAllGestures": 0,
+ "RequireGestureRecognizersToFail": [],
+ "ClearTrackedTouchesOnEndOrFail": 0,
+ "Mask": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Direction": 4,
+ "MinimumDistanceUnits": 0.30000001192092896,
+ "MinimumSpeedUnits": 0.20000000298023224,
+ "DirectionThreshold": 1.5,
+ "EndMode": 0,
+ "FailOnDirectionChange": 0,
+ "SendBeginExecutingStates": 1
+}

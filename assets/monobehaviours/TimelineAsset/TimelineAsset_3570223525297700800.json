@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "CinematicBank_KingPin",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3570071896110000705
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3570040608860809285
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3570070784994034630
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3570087587175872035
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3570003332371019413
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3569963075252943756
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3531298576606749498
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5767678546973556736
+ },
+ "m_Name": "",
+ "showBoundsGizmo": 0,
+ "driveReceivers": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3531246142606440982
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3531255025300467254
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3531206205640302240
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3531183197262849272
+  }
+ ],
+ "COM": {
+  "m_FileID": 0,
+  "m_PathID": 3531153347224713659
+ },
+ "BaseViews": [],
+ "FirstPersonCameraPos": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "vehicleModuleSystem": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "vehicleSFX": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "vehicleVFX": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "carControllerSimplified": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TrailerConnectorMask": {
+  "m_Bits": 0
+ },
+ "TrailerConnectorPosition": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "SteerWheelMaxAngle": 120.0,
+ "SteerWheel": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "StartEngineInAwake": 0,
+ "StartEngineDellay": 0.5,
+ "EngineDamageableObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Engine": {
+  "MaxMotorTorque": 250.0,
+  "MotorTorqueFromRpmCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 6.5,
+     "value": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 7.0,
+     "value": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.4579453468322754,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "MaxRPM": 7000.0,
+  "MinRPM": 700.0,
+  "RPMEngineToRPMWheelsFast": 8.0,
+  "RPMEngineToRPMWheelsSlow": 3.0,
+  "SpeedLimit": 0.0,
+  "CutOffRPM": 6600.0,
+  "TargetCutOffRPM": 6000.0,
+  "CutOffTime": 0.05000000074505806,
+  "EnableTurbo": 0,
+  "TurboIncreaseSpeed": 3.0,
+  "TurboDecreaseSpeed": 10.0,
+  "TurboAdditionalTorque": 0.20000000298023224,
+  "EnableBoost": 1,
+  "BoostAmount": 30.0,
+  "BoostAdditionalPower": 1.0,
+  "ProbabilityBackfire": 0.0,
+  "RPMToNextGear": 6500.0,
+  "RPMToPrevGearDiff": 1000.0
+ },
+ "Steer": {
+  "MaxSteerAngle": 50.0,
+  "EnableSteerLimit": 1,
+  "SteerLimitCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 1.0,
+     "inSlope": -0.01599312573671341,
+     "outSlope": -0.01599312573671341,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.05021824687719345
+    },
+    {
+     "time": 150.0,
+     "value": 0.10000000149011612,
+     "inSlope": -0.00019742864242289215,
+     "outSlope": -0.00019742864242289215,
+     "weightedMode": 0,
+     "inWeight": 0.08441558480262756,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "SteerChangeSpeedToVelocity": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 200.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 30.0,
+     "value": 240.0,
+     "inSlope": -0.21885040402412415,
+     "outSlope": -0.21885040402412415,
+     "weightedMode": 0,
+     "inWeight": 0.15538813173770905,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "SteerChangeSpeedFromVelocity": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 200.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 30.0,
+     "value": 80.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.06241874769330025,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "MaxVelocityAngleForHelp": 120.0,
+  "MinSpeedForHelp": 1.5,
+  "HelpDriftIntensity": 0.5,
+  "HandBrakeAngularHelpCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 2.0,
+     "inSlope": -0.009999994188547134,
+     "outSlope": -0.009999994188547134,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.0714285746216774
+    },
+    {
+     "time": 0.10000000149011612,
+     "value": 0.5,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.07672300934791565
+    },
+    {
+     "time": 2.0,
+     "value": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0721500962972641,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "DriftResistanceCurve": {
+   "m_Curve": [
+    {
+     "time": -0.5,
+     "value": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 0.0,
+     "value": 10.0,
+     "inSlope": 9.241946230531539e-08,
+     "outSlope": 9.241946230531539e-08,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.12595653533935547
+    },
+    {
+     "time": 6.0,
+     "value": 30.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "MaxSpeedForMaxAngularHelp": 20.0,
+  "DriftLimitAngle": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "MaxSpeedForDriftLimit": 30.0,
+  "ABS": 1.0,
+  "TCS": 0.0
+ },
+ "Gearbox": {
+  "ChangeUpGearTime": 0.30000001192092896,
+  "ChangeDownGearTime": 0.15000000596046448,
+  "AutomaticGearBox": 1,
+  "GearsRatio": [
+   3.0,
+   2.0,
+   1.2999999523162842,
+   1.0499999523162842,
+   0.8500000238418579
+  ],
+  "MainRatio": 4.5,
+  "HasRGear": 1,
+  "ReversGearRatio": 3.5899999141693115
+ }
+}

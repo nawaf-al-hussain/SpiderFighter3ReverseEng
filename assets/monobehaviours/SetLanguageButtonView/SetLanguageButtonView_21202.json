@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3963
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 164181835776
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "languageNameLabel": {
+  "m_FileID": 0,
+  "m_PathID": 20557
+ },
+ "selectBtn": {
+  "m_FileID": 0,
+  "m_PathID": 22573
+ },
+ "buttonImage": {
+  "m_FileID": 0,
+  "m_PathID": 20845
+ },
+ "enableImage": {
+  "m_FileID": 0,
+  "m_PathID": 813
+ },
+ "disableImage": {
+  "m_FileID": 0,
+  "m_PathID": 813
+ }
+}

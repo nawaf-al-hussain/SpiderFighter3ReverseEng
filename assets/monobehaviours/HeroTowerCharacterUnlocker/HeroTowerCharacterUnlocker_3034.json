@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 795
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 153377308672
+ },
+ "m_Name": "",
+ "characterId": {
+  "value": "Sandman"
+ },
+ "lockedPrefabs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 262
+  }
+ ],
+ "unlockedPrefab": []
+}

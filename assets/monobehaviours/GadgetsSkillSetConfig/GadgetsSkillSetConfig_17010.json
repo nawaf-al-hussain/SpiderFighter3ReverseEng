@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 128379256832
+ },
+ "m_Name": "GadgetsSkillSetConfig",
+ "items": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17009
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17008
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17004
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17007
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17006
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17005
+  }
+ ]
+}

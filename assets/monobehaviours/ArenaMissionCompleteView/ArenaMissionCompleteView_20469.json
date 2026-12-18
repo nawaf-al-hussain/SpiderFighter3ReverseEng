@@ -1,0 +1,104 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6503
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 51304726528
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "contentWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 3527
+ },
+ "sliderFillGradient": {
+  "m_FileID": 0,
+  "m_PathID": 25499
+ },
+ "progressLocalized": {
+  "m_FileID": 0,
+  "m_PathID": 20160
+ },
+ "progressTextBlock": {
+  "m_FileID": 0,
+  "m_PathID": 2903
+ },
+ "progressText": {
+  "m_FileID": 0,
+  "m_PathID": 23669
+ },
+ "contentParent": {
+  "m_FileID": 0,
+  "m_PathID": 5738
+ },
+ "separateParent": {
+  "m_FileID": 0,
+  "m_PathID": 4751
+ },
+ "missionProgressSlider": {
+  "m_FileID": 0,
+  "m_PathID": 24034
+ },
+ "missionProgressCountText": {
+  "m_FileID": 0,
+  "m_PathID": 24425
+ },
+ "separatorPrototype": {
+  "m_FileID": 0,
+  "m_PathID": 4903
+ },
+ "rewardGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6296
+ },
+ "rewardImage": {
+  "m_FileID": 0,
+  "m_PathID": 21407
+ },
+ "rewardAmount": {
+  "m_FileID": 0,
+  "m_PathID": 20568
+ },
+ "resourceWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 3387
+ },
+ "missionCountText": {
+  "m_FileID": 0,
+  "m_PathID": 20341
+ },
+ "rewardResourceImage": {
+  "m_FileID": 0,
+  "m_PathID": 21641
+ },
+ "rewardResourceLabelLocalized": {
+  "m_FileID": 0,
+  "m_PathID": 19900
+ },
+ "rewardResourceLabelLocalizedParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 23031
+ },
+ "rewardDescriptionLocalized": {
+  "m_FileID": 0,
+  "m_PathID": 22103
+ },
+ "headerBackgroundImage": {
+  "m_FileID": 0,
+  "m_PathID": 24037
+ },
+ "continueButton": {
+  "m_FileID": 0,
+  "m_PathID": 22654
+ },
+ "exitButton": {
+  "m_FileID": 0,
+  "m_PathID": 20830
+ }
+}

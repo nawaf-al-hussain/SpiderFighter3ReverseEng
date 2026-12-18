@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6562897025057161216
+ },
+ "m_Name": "PFX_Venom_Frozen_Shot_Hand_Right",
+ "EffectId": {
+  "value": "PFX_Venom_Frozen_Shot_Hand"
+ },
+ "Lifetime": 2.0,
+ "useRealtime": 0,
+ "UseUnitMesh": 0,
+ "UseCustomMesh": 0,
+ "CustomMeshName": "",
+ "AttachToBoneRotation": 1,
+ "AttachToBoneTranslation": 1,
+ "Bone": 18,
+ "NonHumanoidBone": "",
+ "Offset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": -0.20000000298023224
+ },
+ "isRelativeOffset": 0,
+ "boneRotation": 1,
+ "Rotation": {
+  "x": -80.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "setScale": 0,
+ "Scale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ }
+}

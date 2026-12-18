@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5824
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 155927445504
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16399
+ },
+ "categoryChangeOffset": 30,
+ "emptySpacePrefab": {
+  "m_FileID": 0,
+  "m_PathID": 22601
+ },
+ "buttonPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 25409
+ },
+ "rootForButtons": {
+  "m_FileID": 0,
+  "m_PathID": 11781
+ },
+ "rootForCategories": {
+  "m_FileID": 0,
+  "m_PathID": 15643
+ },
+ "scroll": {
+  "m_FileID": 0,
+  "m_PathID": 24743
+ },
+ "backBtn": {
+  "m_FileID": 0,
+  "m_PathID": 23431
+ },
+ "hardCurrencyTutorialButton": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

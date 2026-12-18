@@ -1,0 +1,116 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 133848629248
+ },
+ "m_Name": "QualitySettingsConfig",
+ "qualityDetectionType": 0,
+ "isQualityLevelControlEnabled": 1,
+ "performanceScoreThresholds": [
+  30,
+  100
+ ],
+ "performanceRAMThresholds": [
+  3072,
+  5120
+ ],
+ "performanceSettingsSet": [
+  {
+   "qualityLevel": -1,
+   "unitsOutline": 0,
+   "unityQualityLevel": 0,
+   "activeShaders": [],
+   "resolutionScale": 0.699999988079071,
+   "lodBias": 0.4000000059604645,
+   "targetSFR": 22,
+   "sfrThreshold": 1.0,
+   "sfrLowerLimit": 0.20000000298023224,
+   "textureQuality": 3,
+   "activateCellDistance": 20.0,
+   "dynamicObjectConfig": {
+    "m_FileID": 0,
+    "m_PathID": 16806
+   },
+   "unitsOutlineDistance": 0.0,
+   "targetDPI": 200
+  },
+  {
+   "qualityLevel": 0,
+   "unitsOutline": 0,
+   "unityQualityLevel": 0,
+   "activeShaders": [],
+   "resolutionScale": 1.0,
+   "lodBias": 0.5,
+   "targetSFR": 30,
+   "sfrThreshold": 0.20000000298023224,
+   "sfrLowerLimit": 0.05000000074505806,
+   "textureQuality": 0,
+   "activateCellDistance": 60.0,
+   "dynamicObjectConfig": {
+    "m_FileID": 0,
+    "m_PathID": 16808
+   },
+   "unitsOutlineDistance": 50.0,
+   "targetDPI": 200
+  },
+  {
+   "qualityLevel": 1,
+   "unitsOutline": 1,
+   "unityQualityLevel": 1,
+   "activeShaders": [],
+   "resolutionScale": 1.0,
+   "lodBias": 0.699999988079071,
+   "targetSFR": 33,
+   "sfrThreshold": 0.20000000298023224,
+   "sfrLowerLimit": 0.05000000074505806,
+   "textureQuality": 0,
+   "activateCellDistance": 80.0,
+   "dynamicObjectConfig": {
+    "m_FileID": 0,
+    "m_PathID": 16809
+   },
+   "unitsOutlineDistance": 70.0,
+   "targetDPI": 240
+  },
+  {
+   "qualityLevel": 2,
+   "unitsOutline": 1,
+   "unityQualityLevel": 2,
+   "activeShaders": [],
+   "resolutionScale": 1.0,
+   "lodBias": 1.0,
+   "targetSFR": 40,
+   "sfrThreshold": 0.20000000298023224,
+   "sfrLowerLimit": 0.05000000074505806,
+   "textureQuality": 0,
+   "activateCellDistance": 100.0,
+   "dynamicObjectConfig": {
+    "m_FileID": 0,
+    "m_PathID": 16807
+   },
+   "unitsOutlineDistance": 100.0,
+   "targetDPI": 320
+  }
+ ],
+ "isForceLowQualityForRAMThresholdEnabled": 0,
+ "forceLowQualityForRAMThreshold": 3072,
+ "isLowQualitySceneFallbackEnabled": 0,
+ "sceneFallbackConfigSet": [
+  {
+   "mainSceneId": {
+    "value": "New-York_4x_Test_China"
+   },
+   "fallbackSceneId": {
+    "value": "New-York_4x_Test_China"
+   }
+  }
+ ],
+ "defaultUIFramerate": 60,
+ "defaultBattleFramerate": 60,
+ "defaultFixedTimestep": 0.05000000074505806
+}

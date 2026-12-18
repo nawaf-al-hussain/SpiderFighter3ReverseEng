@@ -1,0 +1,47 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6501
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15451815936
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16371
+ },
+ "closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 23611
+ },
+ "scratchCardManager": {
+  "m_FileID": 0,
+  "m_PathID": 24187
+ },
+ "hint": {
+  "m_FileID": 0,
+  "m_PathID": 16176
+ },
+ "timeToHintInSeconds": 2.0,
+ "startPos": {
+  "x": -400.0,
+  "y": 0.0
+ },
+ "endPos": {
+  "x": 400.0,
+  "y": 0.0
+ },
+ "targetPercent": 0.6700000166893005,
+ "afterClearDelayIntervalInSeconds": 1,
+ "enemyTagIamge": {
+  "m_FileID": 0,
+  "m_PathID": 20317
+ },
+ "defaultEnemyTag": {
+  "m_FileID": 0,
+  "m_PathID": 1080
+ }
+}

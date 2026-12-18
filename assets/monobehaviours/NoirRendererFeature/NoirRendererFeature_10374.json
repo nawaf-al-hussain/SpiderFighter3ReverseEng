@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 155843559424
+ },
+ "m_Name": "NoirRendererFeature",
+ "m_Active": 0,
+ "settings": {
+  "targetShader": {
+   "m_FileID": 0,
+   "m_PathID": 40
+  },
+  "fade": 1.0,
+  "intensity": 0.20000000298023224,
+  "contrast": 0.5,
+  "crushBlacks": 1.0,
+  "liftWhites": 0.0,
+  "threshold": 0.10000000149011612,
+  "softness": 0.10000000149011612,
+  "vignette": 0.5,
+  "bandingIntensity": 0.10000000149011612,
+  "bandingSteps": 2.0,
+  "hatchIntensity": 0.0,
+  "hatchScale": 256.0,
+  "hatchThreshold": 0.25,
+  "hatchContrast": 0.5,
+  "selectiveColor": 0.2750000059604645,
+  "selectiveRed": 0.4000000059604645,
+  "selectiveYellow": 0.10000000149011612,
+  "selectiveGreen": 0.0,
+  "shadowBoost": 0.5,
+  "useLayerExclusion": 1,
+  "exclusionLayerMask": {
+   "m_Bits": 640
+  },
+  "useRenderingLayerExclusion": 0,
+  "exclusionRenderingLayerMask": 1,
+  "injectionPoint": 550,
+  "gameViewOnly": 0
+ }
+}

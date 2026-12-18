@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5597
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 139603214336
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16335
+ },
+ "hitsDamageView": {
+  "m_FileID": 0,
+  "m_PathID": 22576
+ },
+ "heroSquadView": {
+  "m_FileID": 0,
+  "m_PathID": 23198
+ },
+ "settingsBtn": {
+  "m_FileID": 0,
+  "m_PathID": 24231
+ },
+ "skillsBtn": {
+  "m_FileID": 0,
+  "m_PathID": 22438
+ },
+ "cashShopBtn": {
+  "m_FileID": 0,
+  "m_PathID": 20842
+ },
+ "heroTowerBtn": {
+  "m_FileID": 0,
+  "m_PathID": 20286
+ },
+ "battlePassBtn": {
+  "m_FileID": 0,
+  "m_PathID": 24183
+ },
+ "leaveBtn": {
+  "m_FileID": 0,
+  "m_PathID": 25663
+ },
+ "youCanLeave": {
+  "m_FileID": 0,
+  "m_PathID": 6999
+ },
+ "battlePassButtonView": {
+  "m_FileID": 0,
+  "m_PathID": 25678
+ },
+ "subscriptionRewardBtn": {
+  "m_FileID": 0,
+  "m_PathID": 23970
+ },
+ "fireworks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 7517
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7523
+  }
+ ]
+}

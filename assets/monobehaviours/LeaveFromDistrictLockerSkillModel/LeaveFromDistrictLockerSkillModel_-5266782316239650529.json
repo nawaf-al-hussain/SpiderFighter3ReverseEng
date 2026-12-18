@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -1116938502039142400
+ },
+ "m_Name": "LeaveFromDistrictLocker",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "LeaveFromDistrict",
+ "skillFamily": 0,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 0,
+ "useButtonTrigger": 1,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "extraSearchConfigs": [],
+ "jumpBeginAnimation": {
+  "parameterName": "Jump",
+  "parameterValue": 1
+ },
+ "jumpFlyAnimation": {
+  "parameterName": "Jump",
+  "parameterValue": 2
+ },
+ "jumpVerticalVelocity": 9.0,
+ "jumpForwardVelocity": 9.0,
+ "increaseVelocityDuration": 0.10000000149011612
+}

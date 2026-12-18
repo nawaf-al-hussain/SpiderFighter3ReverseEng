@@ -1,0 +1,57 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "05_HeroBase_Virus_CutdceneTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 4299929631047860648
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4300023002671368714
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4299903982337666264
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4300091791044550443
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4300085167109870072
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4299838821761237717
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4300089026682237547
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4299965271147329081
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

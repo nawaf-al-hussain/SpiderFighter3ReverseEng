@@ -1,0 +1,234 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "Deadpool Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "DeadpoolEvasion"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17229
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17230
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "ShockingShoot"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17247
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "PowerStrike"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17242
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "DashStrike"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17228
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Deadpool_ShockingRain"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17246
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Deadpool_ChainStrike"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17226
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Deadpool_FatalityMelee2"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17232
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17231
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Deadpool_ShockingGrenade"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17245
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Deadpool_PowerStrikeSplash"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17838
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Deadpool_ShadowStrike"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17244
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Deadpool_ExtraShockTime"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17868
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17969
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Deadpool_FastRecharge"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17859
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Deadpool_FatalityBike"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17237
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  }
+ ]
+}

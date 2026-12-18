@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Fight_scene_1",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -2572428397187916519
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572610281382111159
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572614124933014236
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572554464498199051
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572656975058410961
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572611649407026653
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572674781529992591
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572571871359406687
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572611116010454228
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572640486156020610
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572625473769024701
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 933809875322516485
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8361416181407547392
+ },
+ "m_Name": "",
+ "_effectId": {
+  "value": "FX_Fire"
+ },
+ "playOnAwake": 1,
+ "positionOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "scale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ }
+}

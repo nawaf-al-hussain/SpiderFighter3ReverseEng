@@ -1,0 +1,179 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 85815459840
+ },
+ "m_Name": "FerrariSkin_1",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "type": 1,
+ "isMissionHandleType": 0,
+ "debug": 0,
+ "_prefabReference": {
+  "m_AssetGUID": "1c99f35663cbdb242aa55064115de040",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "clearance": 0.1599999964237213,
+ "_health": 3,
+ "explosionEffectId": {
+  "value": "bazookaHitEffect"
+ },
+ "minimalStopDuration": 0.5,
+ "minimalDistanceToStop": 9.0,
+ "maxSpeed": 13.0,
+ "turnMaxSpeed": 8.0,
+ "moveAxeleration": 15.0,
+ "stopAxeleration": 20.0,
+ "wheelRadius": 0.3633382320404053,
+ "turnSpeed": 1.5,
+ "maxDegreesWheelRotation": 30.0,
+ "stopForceProgression": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 3.219801425933838,
+    "outSlope": 3.219801425933838,
+    "weightedMode": 0,
+    "inWeight": 0.04561406373977661,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "rotationSpeed": {
+  "x": 120.0,
+  "y": 130.0
+ },
+ "rotationSpeedCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 1.0,
+    "inSlope": -0.2705180048942566,
+    "outSlope": -0.2705180048942566,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.07392995804548264
+   },
+   {
+    "time": 1.0,
+    "value": 0.00548553466796875,
+    "inSlope": -2.8381597995758057,
+    "outSlope": -0.5934855341911316,
+    "weightedMode": 0,
+    "inWeight": 0.026264607906341553,
+    "outWeight": 0.3333333432674408
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "extraRotationSpeed": {
+  "x": 0.0,
+  "y": 100.0
+ },
+ "extraRotationSpeedCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 3.219801425933838,
+    "outSlope": 3.219801425933838,
+    "weightedMode": 0,
+    "inWeight": 0.04561406373977661,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "extraRotationDuration": 5.0,
+ "minDistanceFromPlayer": 30.0,
+ "raycastDistance": {
+  "x": 5.0,
+  "y": 12.0
+ },
+ "groundLayers": {
+  "m_Bits": 2049
+ },
+ "carLayers": {
+  "m_Bits": 16777216
+ },
+ "obstaclesLayers": {
+  "m_Bits": 50332417
+ },
+ "minimalAngleForTurnSignal": 50.0,
+ "distanceToBreakSpeedOnTurn": 15.0,
+ "forceLeaveObstacleDelay": 3.0,
+ "durationObstacleLeave": 3.0,
+ "obstacleRayLength": 10.0,
+ "rayToObstacleAngle": 30.0,
+ "raySphereRadius": 1.0,
+ "enemyDetectorRadius": 6.0,
+ "enemyDetectorLayer": 29,
+ "changeLaneMinimalDelay": 5.0,
+ "changeLaneMinimalDistanceToCrossroad": 10.0,
+ "changeLaneFinalPointDistance": 0.0,
+ "laneDetectorsAmount": 8,
+ "laneDetectorsLength": 12.0,
+ "pursuedDistance": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "hornSound": {
+  "value": "carHorn"
+ },
+ "hornSoundProbability": 9.999999747378752e-05,
+ "engineSound": {
+  "m_FileID": 0,
+  "m_PathID": 666
+ },
+ "pursuedExtraSpeed": 0.0,
+ "pursuedDistanceForExtraSpeed": 0.0,
+ "pursuedSpeedProgression": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ }
+}

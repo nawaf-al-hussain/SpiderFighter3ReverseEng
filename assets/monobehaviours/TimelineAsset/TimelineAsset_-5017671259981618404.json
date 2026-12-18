@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "03_AntifanStriderWallTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017723490235595782
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017576215185632862
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017576200931823449
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017663596338781546
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017788974671363335
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017749916686478957
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

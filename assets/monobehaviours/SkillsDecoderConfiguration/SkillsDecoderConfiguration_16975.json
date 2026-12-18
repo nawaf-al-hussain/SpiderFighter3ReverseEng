@@ -1,0 +1,234 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "Iron Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "IronEvasion"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17466
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17467
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronPunchHard"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17492
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronAirPunchHard"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17456
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronOneRocket"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17502
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronFourRockets"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17496
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronSixRockets"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17503
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronLaser"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17486
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronLightsaber"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17489
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronWave"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17506
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronEnergyRecharger"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17859
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronFatalityBase"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17473
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17474
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronFatalityImproved"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17481
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 17482
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "IronExtraFocusOnFullCombo"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17865
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

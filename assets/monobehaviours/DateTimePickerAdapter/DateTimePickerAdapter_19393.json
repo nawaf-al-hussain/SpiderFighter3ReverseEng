@@ -1,0 +1,155 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2019
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 164735483904
+ },
+ "m_Name": "",
+ "_Params": {
+  "_Content": {
+   "m_FileID": 0,
+   "m_PathID": 11478
+  },
+  "_Viewport": {
+   "m_FileID": 0,
+   "m_PathID": 11480
+  },
+  "_Orientation": 0,
+  "_Scrollbar": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "_ScrollSensivity": 100.0,
+  "_ScrollSensivityOnXAxis": 100.0,
+  "_ContentPadding": {
+   "m_Left": 0,
+   "m_Right": 0,
+   "m_Top": 0,
+   "m_Bottom": 0
+  },
+  "_Gravity": 1,
+  "_ContentSpacing": 0.0,
+  "_DefaultItemSize": 60.0,
+  "_ForwardDragToParents": 0,
+  "_ForwardDragSameDirectionAtBoundary": 0,
+  "_DragEnabled": 1,
+  "_ScrollEnabled": 1,
+  "_UseUnscaledTime": 1,
+  "_ItemTransversalSize": 0.0,
+  "_Effects": {
+   "_ContentVisual": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "_ElasticMovement": 0,
+   "_PullElasticity": 0.30000001192092896,
+   "_ReleaseTime": 0.10000000149011612,
+   "_Inertia": 1,
+   "_InertiaDecelerationRate": 0.8650000095367432,
+   "_CutMovementOnPointerDown": 1,
+   "_MaxSpeed": 10000.0,
+   "_TransientSpeedBetweenDrags": 1,
+   "_LoopItems": 1,
+   "_ContentVisualParallaxEffect": -0.5,
+   "_Gallery": {
+    "_OverallAmount": 0.20000000298023224,
+    "_Scale": {
+     "_Amount": 1.0,
+     "_ViewportPivot": 0.5,
+     "_Exponent": 1.0,
+     "_MinValue": 0.0,
+     "_TransformSpace": {
+      "_From": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "_To": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      }
+     }
+    },
+    "_Rotation": {
+     "_Amount": 0.0,
+     "_ViewportPivot": 0.5,
+     "_Exponent": 1.0,
+     "_TransformSpace": {
+      "_From": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "_To": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      }
+     }
+    }
+   },
+   "_GalleryEffectAmount": 0.0,
+   "_GalleryEffectViewportPivot": 0.5
+  },
+  "_Navigation": {
+   "_Enabled": 0,
+   "_MaxSearchDepthForViewsHolder": 2,
+   "_ScrollDuration": 0.10000000149011612,
+   "_Centered": 0,
+   "_AdditionalSpacingTowardsEdge": 0.0
+  },
+  "_Animation": {
+   "_SmoothScrollType": 0,
+   "_Cancel": {
+    "_SmoothScroll": {
+     "_OnCountChanges": 1,
+     "_OnSizeChanges": 1,
+     "_OnScrollTo": 1
+    },
+    "_UserAnimations": {
+     "_OnCountChanges": 1,
+     "_OnSizeChanges": 1,
+     "_OnScrollTo": 1,
+     "_OnBeginSmoothScroll": 1
+    }
+   },
+   "_OnDoneWhenCancelled": 0
+  },
+  "_Optimization": {
+   "_RecycleBinCapacity": -1,
+   "_ScaleToZeroInsteadOfDisable": 0,
+   "_ForceLayoutRebuildOnBeginSmoothScroll": 1,
+   "_ForceLayoutRebuildOnDrag": 0,
+   "_KeepItemsSortedInHierarchy": 0,
+   "_KeepItemsPoolOnEmptyList": 0,
+   "_KeepItemsPoolOnLayoutRebuild": 0,
+   "_KeepItemsSizesOnLayoutRebuild": 0,
+   "_ResponsiveOnScrollViewSizeChange": 0
+  },
+  "_ItemPrefab": {
+   "m_FileID": 0,
+   "m_PathID": 11464
+  },
+  "_PrefabControlsDefaultItemSize": 1,
+  "_AlsoControlItemTransversalSize": 0,
+  "startItemNumber": 1,
+  "increment": 1,
+  "selectedColor": {
+   "r": 0.0,
+   "g": 0.6196078658103943,
+   "b": 0.0,
+   "a": 0.3529411852359772
+  },
+  "nonSelectedColor": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 0.3529411852359772
+  }
+ }
+}

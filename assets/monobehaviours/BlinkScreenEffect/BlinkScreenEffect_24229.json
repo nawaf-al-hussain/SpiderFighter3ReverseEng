@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5046
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29494345728
+ },
+ "m_Name": "",
+ "blinkBG": {
+  "m_FileID": 0,
+  "m_PathID": 20552
+ },
+ "showColor": {
+  "r": 0.501960813999176,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.5490196347236633
+ },
+ "hideColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "curve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 13.975515365600586,
+    "outSlope": 13.975515365600586,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.08062387257814407
+   },
+   {
+    "time": 0.1547175496816635,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -3.8157992362976074,
+    "outSlope": -3.8157992362976074,
+    "weightedMode": 0,
+    "inWeight": 0.06065619736909866,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "duration": 4.0,
+ "stopActiveAction": 1,
+ "imageAlwaysActive": 1,
+ "loop": 0
+}

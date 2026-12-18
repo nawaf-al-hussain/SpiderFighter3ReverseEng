@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2120
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 90496303104
+ },
+ "m_Name": "SR_",
+ "UpdateFrequency": 1.0,
+ "_text": {
+  "m_FileID": 0,
+  "m_PathID": 19586
+ }
+}

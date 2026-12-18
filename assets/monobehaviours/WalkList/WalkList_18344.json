@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 124621160448
+ },
+ "m_Name": "waitMelee Fisk",
+ "arrCount": 3,
+ "arr": [
+  0.6504629850387573,
+  0.9467592835426331
+ ],
+ "values": [
+  1,
+  2,
+  0
+ ]
+}

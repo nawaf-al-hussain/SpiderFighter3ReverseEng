@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1929
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 127842385920
+ },
+ "m_Name": "SR_",
+ "Format": "SRDebugger {0}",
+ "Text": {
+  "m_FileID": 0,
+  "m_PathID": 19204
+ }
+}

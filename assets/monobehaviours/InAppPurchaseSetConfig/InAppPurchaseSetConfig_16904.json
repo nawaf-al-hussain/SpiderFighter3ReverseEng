@@ -1,0 +1,214 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 130694512640
+ },
+ "m_Name": "InAppPurchaseSetConfig",
+ "items": [
+  {
+   "id": "subscription.premium",
+   "type": 2,
+   "priceUSD": 7.99,
+   "discount": 0.0,
+   "iOsId": "ow.subscription.premium",
+   "androidId": "subscription.premium"
+  },
+  {
+   "id": "subscription.premium.yearly",
+   "type": 2,
+   "priceUSD": 129.0,
+   "discount": 0.0,
+   "iOsId": "ow.subscription.premium.yearly",
+   "androidId": "subscription.premium.yearly"
+  },
+  {
+   "id": "promo.iron",
+   "type": 1,
+   "priceUSD": 5.99,
+   "discount": 0.5,
+   "iOsId": "ow.promocharacter.iron",
+   "androidId": "promo.iron"
+  },
+  {
+   "id": "promo.hulk",
+   "type": 1,
+   "priceUSD": 9.99,
+   "discount": 0.5,
+   "iOsId": "ow.promocharacter.muscle2",
+   "androidId": "promo.muscle"
+  },
+  {
+   "id": "promo.noads",
+   "type": 1,
+   "priceUSD": 9.99,
+   "discount": 0.5,
+   "iOsId": "ow.onetimeoffer",
+   "androidId": "noads"
+  },
+  {
+   "id": "cash.small",
+   "type": 0,
+   "priceUSD": 2.99,
+   "discount": 0.0,
+   "iOsId": "ow.cash.small",
+   "androidId": "cash.small"
+  },
+  {
+   "id": "cash.medium",
+   "type": 0,
+   "priceUSD": 5.99,
+   "discount": 0.0,
+   "iOsId": "ow.cash.medium",
+   "androidId": "cash.medium"
+  },
+  {
+   "id": "cash.big",
+   "type": 0,
+   "priceUSD": 14.99,
+   "discount": 0.0,
+   "iOsId": "ow.cash.big",
+   "androidId": "cash.big"
+  },
+  {
+   "id": "cash.bigger",
+   "type": 0,
+   "priceUSD": 29.99,
+   "discount": 0.0,
+   "iOsId": "ow.cash.bigger",
+   "androidId": "cash.bigger"
+  },
+  {
+   "id": "cash.biggest",
+   "type": 0,
+   "priceUSD": 74.99,
+   "discount": 0.0,
+   "iOsId": "ow.cash.biggest",
+   "androidId": "cash.biggest"
+  },
+  {
+   "id": "cash.grand",
+   "type": 0,
+   "priceUSD": 149.99,
+   "discount": 0.0,
+   "iOsId": "ow.cash.grand",
+   "androidId": "cash.grand"
+  },
+  {
+   "id": "premium.virus",
+   "type": 1,
+   "priceUSD": 15.99,
+   "discount": 0.2,
+   "iOsId": "ow.premium.virus",
+   "androidId": "premium.virus"
+  },
+  {
+   "id": "premium.hacker.girl",
+   "type": 1,
+   "priceUSD": 15.99,
+   "discount": 0.2,
+   "iOsId": "ow.premium.hacker.girl",
+   "androidId": "premium.hacker.girl"
+  },
+  {
+   "id": "frozen.skins.pack",
+   "type": 1,
+   "priceUSD": 15.99,
+   "discount": 0.5,
+   "iOsId": "ow.frozen.skins.pack",
+   "androidId": "frozen.skins.pack"
+  },
+  {
+   "id": "battlepass.premium",
+   "type": 1,
+   "priceUSD": 15.99,
+   "discount": 0.2,
+   "iOsId": "ow.battle.pass",
+   "androidId": "battle.pass"
+  },
+  {
+   "id": "summer.hacker_girl",
+   "type": 1,
+   "priceUSD": 5.99,
+   "discount": 0.3,
+   "iOsId": "ow.summer.hacker.girl",
+   "androidId": "summer.hacker.girl"
+  },
+  {
+   "id": "sandman",
+   "type": 1,
+   "priceUSD": 20.99,
+   "discount": 0.3,
+   "iOsId": "ow.premium.sandstroke",
+   "androidId": "premium.sandstroke"
+  },
+  {
+   "id": "christmas.skins.pack",
+   "type": 1,
+   "priceUSD": 0.01,
+   "discount": 0.3,
+   "iOsId": "ow.christmas.skins.pack",
+   "androidId": "christmas.skins.pack"
+  },
+  {
+   "id": "harley.hacker_girl",
+   "type": 1,
+   "priceUSD": 15.99,
+   "discount": 0.3,
+   "iOsId": "ow.hacker.queen.pack",
+   "androidId": "hacker.queen.pack"
+  },
+  {
+   "id": "noir.strider",
+   "type": 1,
+   "priceUSD": 9.99,
+   "discount": 0.3,
+   "iOsId": "ow.noir.strider2",
+   "androidId": "noir.strider"
+  },
+  {
+   "id": "housemaid.skins.pack",
+   "type": 1,
+   "priceUSD": 0.01,
+   "discount": 0.3,
+   "iOsId": "ow.housemaid.skins.pack",
+   "androidId": "housemaid.skins.pack"
+  },
+  {
+   "id": "summer.deadx",
+   "type": 1,
+   "priceUSD": 9.99,
+   "discount": 0.3,
+   "iOsId": "ow.deadx.summer.pack",
+   "androidId": "summer.deadx"
+  },
+  {
+   "id": "whitegold.strider.bnd",
+   "type": 1,
+   "priceUSD": 9.99,
+   "discount": 0.3,
+   "iOsId": "ow.premium.strider.bnd",
+   "androidId": "premium.strider.bnd"
+  },
+  {
+   "id": "mega.pack",
+   "type": 1,
+   "priceUSD": 79.99,
+   "discount": 0.30000001192092896,
+   "iOsId": "ow.mega.pack",
+   "androidId": "mega.pack"
+  },
+  {
+   "id": "black.friday",
+   "type": 0,
+   "priceUSD": 19.99,
+   "discount": 0.0,
+   "iOsId": "ow.black.friday",
+   "androidId": "black.friday"
+  }
+ ]
+}

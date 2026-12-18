@@ -1,0 +1,110 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "BrassKnucles Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "Spider_Gadget_Brass_Knuckles"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17676
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_Brass_Knuckles_Not_Enough_Time"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17975
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_Brass_Knuckles_Need_More_Charges"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17974
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_Brass_Knuckles_Still_Not_Enough_Time"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17976
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_Brass_Knuckles_Need_Even_More_Charges"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17973
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_Brass_Knuckles_Banned_Technique"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17972
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

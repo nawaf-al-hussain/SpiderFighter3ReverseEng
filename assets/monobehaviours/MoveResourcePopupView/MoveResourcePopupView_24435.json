@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3773
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 66722988032
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "splashEffectRadius": {
+  "x": 10.0,
+  "y": 20.0
+ },
+ "particlesCountCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.24584026634693146,
+    "outSlope": 0.24584026634693146,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.06165381148457527
+   },
+   {
+    "time": 23.0,
+    "value": 23.0,
+    "inSlope": 0.022345632314682007,
+    "outSlope": 0.022345632314682007,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0950547382235527
+   },
+   {
+    "time": 1000.0,
+    "value": 30.0,
+    "inSlope": 0.0016843992052599788,
+    "outSlope": 0.0016843992052599788,
+    "weightedMode": 0,
+    "inWeight": 0.11265546828508377,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "particlesAnimator": {
+  "m_FileID": 0,
+  "m_PathID": 23210
+ }
+}

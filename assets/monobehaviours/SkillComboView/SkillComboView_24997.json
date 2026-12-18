@@ -1,0 +1,61 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6051
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 64021856256
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_label": {
+  "m_FileID": 0,
+  "m_PathID": 25705
+ },
+ "_passiveString": {
+  "mTerm": "common_combo_view/passive",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "_tapString": {
+  "mTerm": "common_combo_view/tap",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "_holdString": {
+  "mTerm": "common_combo_view/hold",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "_beforeZipString": {
+  "mTerm": "common_combo_view/beforeZip",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 3089
+ },
+ "_parent": {
+  "m_FileID": 0,
+  "m_PathID": 12143
+ },
+ "_counter": {
+  "m_FileID": 0,
+  "m_PathID": 21112
+ },
+ "_counterFormat": "<size=42>x</size>{0}"
+}

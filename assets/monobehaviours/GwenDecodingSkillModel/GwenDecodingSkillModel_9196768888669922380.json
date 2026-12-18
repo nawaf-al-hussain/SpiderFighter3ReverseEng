@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -1095754468483399680
+ },
+ "m_Name": "HackerGirlDecodingBank",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "gwen_decoding_panel",
+ "skillFamily": 0,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 6,
+ "useButtonTrigger": 0,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "extraSearchConfigs": [],
+ "loopAnimation": {
+  "parameterName": "BehaviourScenario",
+  "parameterValue": 2000
+ },
+ "shieldPassiveSkill": {
+  "m_FileID": 0,
+  "m_PathID": -1003551595653412303
+ },
+ "decodingPanelAssetId": {
+  "value": "Hologram_Decoding_Without_robot"
+ }
+}

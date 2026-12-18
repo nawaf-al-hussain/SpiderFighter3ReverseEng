@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1965
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 156430761984
+ },
+ "m_Name": "SR_",
+ "m_Material": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Color": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "m_RaycastTarget": 1,
+ "m_RaycastPadding": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "VerticalAlignment": 1,
+ "FloatingScale": 1,
+ "TargetFpsUseApplication": 0,
+ "DrawAxes": 1,
+ "TargetFps": 60,
+ "Clip": 1,
+ "VerticalPadding": 10,
+ "LineColours": [
+  {
+   "r": 0.20392157137393951,
+   "g": 0.5176470875740051,
+   "b": 0.6352941393852234,
+   "a": 1.0
+  },
+  {
+   "r": 0.4627451002597809,
+   "g": 0.5960784554481506,
+   "b": 0.027450980618596077,
+   "a": 1.0
+  },
+  {
+   "r": 0.5921568870544434,
+   "g": 0.45974308252334595,
+   "b": 0.027450991794466972,
+   "a": 1.0
+  }
+ ]
+}

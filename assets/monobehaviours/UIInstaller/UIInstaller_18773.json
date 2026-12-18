@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3431
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4378853376
+ },
+ "m_Name": "",
+ "screensConfig": {
+  "m_FileID": 0,
+  "m_PathID": 18706
+ },
+ "popupsConfig": {
+  "m_FileID": 0,
+  "m_PathID": 18705
+ },
+ "notificationsConfig": {
+  "m_FileID": 0,
+  "m_PathID": 18704
+ },
+ "componentsConfig": {
+  "m_FileID": 0,
+  "m_PathID": 18703
+ },
+ "popupsParent": {
+  "m_FileID": 0,
+  "m_PathID": 2950
+ },
+ "screensParent": {
+  "m_FileID": 0,
+  "m_PathID": 6099
+ },
+ "notificationsParent": {
+  "m_FileID": 0,
+  "m_PathID": 5926
+ },
+ "uiComponentsPool": {
+  "m_FileID": 0,
+  "m_PathID": 6744
+ }
+}

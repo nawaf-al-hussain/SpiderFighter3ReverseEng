@@ -1,0 +1,174 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "Hacker Girl Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "HackerGirlEvasion"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17397
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "HackerGirlSpecialEvasion"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17406
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "HackerGirlHexbladesBarrage"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17401
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "HackerGirlMorePower"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17873
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "HackerGirlFatality"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17393
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "HackerGirlFatalityImproved"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17872
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "HackerGirlRainOfHexblades"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17874
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "HackerGirlExtraFocus"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17871
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "HackerGirlCooldown"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17859
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "HackerGirlHoloGuard"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17403
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  }
+ ]
+}

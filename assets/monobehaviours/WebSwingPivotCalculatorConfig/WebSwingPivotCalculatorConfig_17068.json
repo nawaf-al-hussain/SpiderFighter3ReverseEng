@@ -1,0 +1,79 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 170406182912
+ },
+ "m_Name": "WebSwingPivotCalculatorConfig",
+ "swingFrustumHorizontalAngle": 45.0,
+ "swingFrustumVerticalAngleBySpeedCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 60.0,
+    "inSlope": -0.04826504737138748,
+    "outSlope": -0.04826504737138748,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.10918725281953812
+   },
+   {
+    "time": 50.0,
+    "value": 35.0,
+    "inSlope": -1.5051833391189575,
+    "outSlope": -1.5051833391189575,
+    "weightedMode": 0,
+    "inWeight": 0.07438498735427856,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "swingFrustumSideLiftAngle": -35.0,
+ "availablePivotDistance": {
+  "x": 23.0,
+  "y": 35.0
+ },
+ "availablePivotDistanceBySpeedCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0181818176060915,
+    "outSlope": 0.0181818176060915,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 55.0,
+    "value": 1.0,
+    "inSlope": 0.0181818176060915,
+    "outSlope": 0.0181818176060915,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "sphereCastsCount": 10,
+ "sphereCastRadius": 1.0,
+ "trackedEnvironmentLayerMask": {
+  "m_Bits": 2048
+ },
+ "pendulumPointShiftDistance": 3.0,
+ "distanceScoreMultiplier": 1.0,
+ "inputDirectionScoreMultiplier": 100.0,
+ "velocityScoreMultiplier": 30.0,
+ "arcClearanceScoreMultiplier": 40.0,
+ "arcClearanceTarget": 2.5
+}

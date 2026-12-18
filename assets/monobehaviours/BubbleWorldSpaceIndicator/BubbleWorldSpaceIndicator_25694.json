@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2692
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 166396428288
+ },
+ "m_Name": "",
+ "lockYRotation": 1,
+ "icon": {
+  "m_FileID": 0,
+  "m_PathID": 7543
+ },
+ "indicatorTransform": {
+  "m_FileID": 0,
+  "m_PathID": 7068
+ },
+ "showDistance": 15.0
+}

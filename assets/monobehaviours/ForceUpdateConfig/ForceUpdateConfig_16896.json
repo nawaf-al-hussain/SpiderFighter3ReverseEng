@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 51824820224
+ },
+ "m_Name": "ForceUpdateConfig",
+ "isActive": 0,
+ "campaignLevelRequired": 14,
+ "requiredUpdateVersion": "3.34.0",
+ "cooldownHours": 2.0,
+ "canSkip": 1
+}

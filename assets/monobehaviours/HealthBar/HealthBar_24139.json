@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5673
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 131348824064
+ },
+ "m_Name": "",
+ "root": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "healthBar": {
+  "m_FileID": 0,
+  "m_PathID": 22874
+ },
+ "healthBarSlider": {
+  "m_FileID": 0,
+  "m_PathID": 20405
+ },
+ "healthBarImpact": {
+  "m_FileID": 0,
+  "m_PathID": 25782
+ },
+ "healthBarImpactSlider": {
+  "m_FileID": 0,
+  "m_PathID": 25359
+ },
+ "healthBarSeparator": {
+  "m_FileID": 0,
+  "m_PathID": 24145
+ },
+ "gradientMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 79
+ },
+ "ignoreChangeAlpha": 0,
+ "_isSkipPlayEnableAnimation": 1
+}

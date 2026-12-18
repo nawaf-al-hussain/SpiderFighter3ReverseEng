@@ -1,0 +1,205 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4104
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39678115840
+ },
+ "m_Name": "",
+ "standCamera": {
+  "m_FileID": 0,
+  "m_PathID": 7163
+ },
+ "cameraRotationRoot": {
+  "m_FileID": 0,
+  "m_PathID": 7047
+ },
+ "characterRoot": {
+  "m_FileID": 0,
+  "m_PathID": 7093
+ },
+ "circleRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 7179
+ },
+ "rotationSensitivity": 0.30000001192092896,
+ "characterStandVisualConfigs": [
+  {
+   "characterId": {
+    "value": "Spider"
+   },
+   "playerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "playerRotation": {
+    "x": 0.0,
+    "y": 0.04361938685178757,
+    "z": 0.0,
+    "w": 0.9990482330322266
+   },
+   "cameraFOV": 20.0
+  },
+  {
+   "characterId": {
+    "value": "IronMan"
+   },
+   "playerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "playerRotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+   },
+   "cameraFOV": 20.0
+  },
+  {
+   "characterId": {
+    "value": "Hulk"
+   },
+   "playerOffset": {
+    "x": 0.03999999910593033,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "playerRotation": {
+    "x": 0.0,
+    "y": 0.10452846437692642,
+    "z": 0.0,
+    "w": 0.9945219159126282
+   },
+   "cameraFOV": 20.0
+  },
+  {
+   "characterId": {
+    "value": "Deadpool"
+   },
+   "playerOffset": {
+    "x": 0.019999999552965164,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "playerRotation": {
+    "x": 0.0,
+    "y": 0.2164396196603775,
+    "z": 0.0,
+    "w": 0.9762960076332092
+   },
+   "cameraFOV": 20.0
+  },
+  {
+   "characterId": {
+    "value": "Captain"
+   },
+   "playerOffset": {
+    "x": 0.0,
+    "y": -0.02500000037252903,
+    "z": 0.0
+   },
+   "playerRotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+   },
+   "cameraFOV": 20.0
+  },
+  {
+   "characterId": {
+    "value": "Wolverine"
+   },
+   "playerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "playerRotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+   },
+   "cameraFOV": 22.0
+  },
+  {
+   "characterId": {
+    "value": "Venom"
+   },
+   "playerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "playerRotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+   },
+   "cameraFOV": 20.0
+  },
+  {
+   "characterId": {
+    "value": "HackerGirl"
+   },
+   "playerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "playerRotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+   },
+   "cameraFOV": 20.0
+  },
+  {
+   "characterId": {
+    "value": "Sandman"
+   },
+   "playerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "playerRotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 1.0
+   },
+   "cameraFOV": 20.0
+  },
+  {
+   "characterId": {
+    "value": "Spider_BND"
+   },
+   "playerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "playerRotation": {
+    "x": 0.0,
+    "y": 0.04361938685178757,
+    "z": 0.0,
+    "w": 0.9990482330322266
+   },
+   "cameraFOV": 20.0
+  }
+ ],
+ "rotator": {
+  "m_FileID": 0,
+  "m_PathID": 22211
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Strider",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 2891068219507891079
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2891191132722622776
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2891044921375244865
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2891201403254406733
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2891085235912192673
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2891049012519451903
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

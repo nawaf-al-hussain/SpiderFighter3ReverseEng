@@ -1,0 +1,68 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6996
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41137733632
+ },
+ "m_Name": "",
+ "m_RecenterTarget": 0,
+ "m_VerticalAxis": {
+  "Value": 0.0,
+  "m_SpeedMode": 0,
+  "m_MaxSpeed": 450.0,
+  "m_AccelTime": 0.10000000149011612,
+  "m_DecelTime": 0.10000000149011612,
+  "m_InputAxisName": "",
+  "m_InputAxisValue": 0.0,
+  "m_InvertInput": 0,
+  "m_MinValue": -70.0,
+  "m_MaxValue": 60.0,
+  "m_Wrap": 0,
+  "m_Recentering": {
+   "m_enabled": 0,
+   "m_WaitTime": 1.0,
+   "m_RecenteringTime": 2.0,
+   "m_LegacyHeadingDefinition": -1,
+   "m_LegacyVelocityFilterStrength": -1
+  }
+ },
+ "m_VerticalRecentering": {
+  "m_enabled": 0,
+  "m_WaitTime": 1.0,
+  "m_RecenteringTime": 2.0,
+  "m_LegacyHeadingDefinition": -1,
+  "m_LegacyVelocityFilterStrength": -1
+ },
+ "m_HorizontalAxis": {
+  "Value": 0.0,
+  "m_SpeedMode": 0,
+  "m_MaxSpeed": 450.0,
+  "m_AccelTime": 0.10000000149011612,
+  "m_DecelTime": 0.10000000149011612,
+  "m_InputAxisName": "",
+  "m_InputAxisValue": 0.0,
+  "m_InvertInput": 0,
+  "m_MinValue": -360.0,
+  "m_MaxValue": 360.0,
+  "m_Wrap": 0,
+  "m_Recentering": {
+   "m_enabled": 0,
+   "m_WaitTime": 1.0,
+   "m_RecenteringTime": 2.0,
+   "m_LegacyHeadingDefinition": -1,
+   "m_LegacyVelocityFilterStrength": -1
+  }
+ },
+ "m_HorizontalRecentering": {
+  "m_enabled": 0,
+  "m_WaitTime": 1.0,
+  "m_RecenteringTime": 2.0,
+  "m_LegacyHeadingDefinition": -1,
+  "m_LegacyVelocityFilterStrength": -1
+ },
+ "m_ApplyBeforeBody": 0
+}

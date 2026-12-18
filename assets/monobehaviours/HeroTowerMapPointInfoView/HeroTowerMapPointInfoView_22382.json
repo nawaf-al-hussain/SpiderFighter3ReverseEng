@@ -1,0 +1,60 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5577
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 71504494592
+ },
+ "m_Name": "",
+ "missionDivider": {
+  "m_FileID": 0,
+  "m_PathID": 3168
+ },
+ "missionTitleLocale": {
+  "m_FileID": 0,
+  "m_PathID": 22095
+ },
+ "missionDescriptionImage": {
+  "m_FileID": 0,
+  "m_PathID": 21815
+ },
+ "missionDescriptionLocale": {
+  "m_FileID": 0,
+  "m_PathID": 22325
+ },
+ "teleportButton": {
+  "m_FileID": 0,
+  "m_PathID": 25712
+ },
+ "layoutGroup": {
+  "m_FileID": 0,
+  "m_PathID": 25385
+ },
+ "titleLayoutGroup": {
+  "m_FileID": 0,
+  "m_PathID": 24201
+ },
+ "bossIndicatorWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 6708
+ },
+ "bossMissionBackground": {
+  "m_FileID": 0,
+  "m_PathID": 20750
+ },
+ "bossMissionIcon": {
+  "m_FileID": 0,
+  "m_PathID": 23397
+ },
+ "simpleIndicatorWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 5322
+ },
+ "simpleMissionIcon": {
+  "m_FileID": 0,
+  "m_PathID": 22930
+ }
+}

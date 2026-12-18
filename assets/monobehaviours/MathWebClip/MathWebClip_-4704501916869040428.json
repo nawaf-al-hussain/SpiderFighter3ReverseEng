@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -3504727991924031488
+ },
+ "m_Name": "MathWebClip(Clone)",
+ "state": 3,
+ "behaviour": {
+  "m_FileID": 3,
+  "m_PathID": -7109497202444171957
+ },
+ "spawnAnchor": {
+  "exposedName": {
+   "id": "-311463075"
+  },
+  "defaultValue": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "connectionAnchor": {
+  "exposedName": {
+   "id": "304001742"
+  },
+  "defaultValue": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ }
+}

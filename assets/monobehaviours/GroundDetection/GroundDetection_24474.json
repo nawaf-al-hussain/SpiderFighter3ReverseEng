@@ -1,0 +1,91 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5982
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 53854863360
+ },
+ "m_Name": "",
+ "dontDestroyOnLoad": 0,
+ "DefaultGroundType": 1,
+ "Configs": [
+  {
+   "Caption": "Asphalt",
+   "GroundType": 1,
+   "IdleParticles": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "SlipParticles": {
+    "m_FileID": 0,
+    "m_PathID": 7518
+   },
+   "TemperatureDependent": 1,
+   "SpeedDependent": 0,
+   "WheelStiffness": 1.0
+  },
+  {
+   "Caption": "Ground",
+   "GroundType": 2,
+   "IdleParticles": {
+    "m_FileID": 0,
+    "m_PathID": 7519
+   },
+   "SlipParticles": {
+    "m_FileID": 0,
+    "m_PathID": 7519
+   },
+   "TemperatureDependent": 0,
+   "SpeedDependent": 1,
+   "WheelStiffness": 0.800000011920929
+  },
+  {
+   "Caption": "Sand",
+   "GroundType": 3,
+   "IdleParticles": {
+    "m_FileID": 0,
+    "m_PathID": 7519
+   },
+   "SlipParticles": {
+    "m_FileID": 0,
+    "m_PathID": 7519
+   },
+   "TemperatureDependent": 0,
+   "SpeedDependent": 1,
+   "WheelStiffness": 0.699999988079071
+  },
+  {
+   "Caption": "Gravel",
+   "GroundType": 4,
+   "IdleParticles": {
+    "m_FileID": 0,
+    "m_PathID": 7520
+   },
+   "SlipParticles": {
+    "m_FileID": 0,
+    "m_PathID": 7520
+   },
+   "TemperatureDependent": 0,
+   "SpeedDependent": 1,
+   "WheelStiffness": 0.800000011920929
+  },
+  {
+   "Caption": "Dust",
+   "GroundType": 6,
+   "IdleParticles": {
+    "m_FileID": 0,
+    "m_PathID": 7515
+   },
+   "SlipParticles": {
+    "m_FileID": 0,
+    "m_PathID": 7515
+   },
+   "TemperatureDependent": 0,
+   "SpeedDependent": 1,
+   "WheelStiffness": 0.699999988079071
+  }
+ ]
+}

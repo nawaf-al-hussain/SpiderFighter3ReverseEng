@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Knife_Shot_01",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -787557183856355133
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -787537496544933183
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787319756252619298
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787342879260786642
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787438347288657992
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787312080193554930
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787554292324924427
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

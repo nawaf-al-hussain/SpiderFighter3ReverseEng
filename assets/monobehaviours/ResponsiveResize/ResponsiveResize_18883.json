@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1784
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39007027200
+ },
+ "m_Name": "SR_",
+ "Elements": [
+  {
+   "SizeDefinitions": [
+    {
+     "ElementWidth": 95.0,
+     "ThresholdWidth": 360.0
+    },
+    {
+     "ElementWidth": 185.0,
+     "ThresholdWidth": 800.0
+    }
+   ],
+   "Target": {
+    "m_FileID": 0,
+    "m_PathID": 14568
+   }
+  }
+ ]
+}

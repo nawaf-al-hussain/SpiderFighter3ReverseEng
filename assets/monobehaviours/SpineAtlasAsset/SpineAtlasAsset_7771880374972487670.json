@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6336752099107274752
+ },
+ "m_Name": "Promo_HG_HarleyQuinn_for_Spine2_Atlas",
+ "atlasFile": {
+  "m_FileID": 0,
+  "m_PathID": -7660132815757566351
+ },
+ "materials": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 6314627555046377295
+  }
+ ]
+}

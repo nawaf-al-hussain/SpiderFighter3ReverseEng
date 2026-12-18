@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2751
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 145508794368
+ },
+ "m_Name": "",
+ "_button": {
+  "m_FileID": 0,
+  "m_PathID": 20804
+ },
+ "_adRoot": {
+  "m_FileID": 0,
+  "m_PathID": 24921
+ },
+ "_timerRoot": {
+  "m_FileID": 0,
+  "m_PathID": 5421
+ },
+ "_timerFill": {
+  "m_FileID": 0,
+  "m_PathID": 21490
+ },
+ "_timerText": {
+  "m_FileID": 0,
+  "m_PathID": 20415
+ }
+}

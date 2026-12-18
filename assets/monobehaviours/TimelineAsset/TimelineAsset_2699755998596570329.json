@@ -1,0 +1,81 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "21_SandArenaTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699645609824257297
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699796657603335330
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699846520866298618
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699777578691931631
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699682578044970842
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699743473302041646
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699859655339510861
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699907546949043264
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699632883979925876
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699641145688418847
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699888264554057330
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699885849224143581
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699863916981544856
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699891503663493907
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

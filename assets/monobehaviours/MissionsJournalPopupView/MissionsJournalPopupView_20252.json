@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6495
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 105075703808
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16515
+ },
+ "missionIcon": {
+  "m_FileID": 0,
+  "m_PathID": 24273
+ },
+ "message": {
+  "m_FileID": 0,
+  "m_PathID": 19935
+ },
+ "revealDuration": 0.5,
+ "hideDuration": 1.0,
+ "messagePanel": {
+  "m_FileID": 0,
+  "m_PathID": 16415
+ }
+}

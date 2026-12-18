@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Locomotion Enemy",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -5298858242954766162
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -5298811224574241378
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5298782239126709869
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5298812106874452558
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5298919229450619521
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5299033802110908520
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6088
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 168191590400
+ },
+ "m_Name": "",
+ "m_FitTarget": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_FitOnLateUpdate": 0,
+ "m_OnlyForChildren": 0,
+ "m_ShowUnmaskGraphic": 0,
+ "m_EdgeSmoothing": 1.0
+}

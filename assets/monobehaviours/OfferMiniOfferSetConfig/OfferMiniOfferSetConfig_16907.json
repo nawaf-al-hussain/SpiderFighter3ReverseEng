@@ -1,0 +1,518 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14965276672
+ },
+ "m_Name": "OfferMiniOfferSetConfig",
+ "items": [
+  {
+   "offerId": {
+    "value": "Offer_MegaPack"
+   },
+   "backgroundColor": {
+    "r": 0.7803921699523926,
+    "g": 0.10588235408067703,
+    "b": 0.23137255012989044,
+    "a": 1.0
+   },
+   "iconId": {
+    "value": "MiniOffer_Megapack"
+   },
+   "title": {
+    "key": {
+     "mTerm": "cash_shop_screen/RevengersPack",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "color": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "style": {
+     "value": "SingleSleeve_Shadow5px"
+    }
+   },
+   "button": {
+    "textKey": {
+     "mTerm": "common_button/Show",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "textColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "textStyle": {
+     "value": "SingleSleeve_Shadow5px"
+    },
+    "backgroundColor": {
+     "r": 0.1411764770746231,
+     "g": 0.1411764770746231,
+     "b": 0.1411764770746231,
+     "a": 1.0
+    }
+   }
+  },
+  {
+   "offerId": {
+    "value": "Offer_Skin_Strider_Noir"
+   },
+   "backgroundColor": {
+    "r": 0.9803921580314636,
+    "g": 0.9803921580314636,
+    "b": 0.9803921580314636,
+    "a": 1.0
+   },
+   "iconId": {
+    "value": "MiniOffer_Noir"
+   },
+   "title": {
+    "key": {
+     "mTerm": "cash_shop_screen/StriderNoirTitle",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "color": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    },
+    "style": {
+     "value": "SingleSleeve"
+    }
+   },
+   "button": {
+    "textKey": {
+     "mTerm": "common_button/Show",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "textColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "textStyle": {
+     "value": "SingleSleeve_Shadow5px"
+    },
+    "backgroundColor": {
+     "r": 0.1411764770746231,
+     "g": 0.1411764770746231,
+     "b": 0.1411764770746231,
+     "a": 1.0
+    }
+   }
+  },
+  {
+   "offerId": {
+    "value": "Offer_Skin_Venom_Full"
+   },
+   "backgroundColor": {
+    "r": 0.9333333373069763,
+    "g": 0.8313725590705872,
+    "b": 0.33725491166114807,
+    "a": 1.0
+   },
+   "iconId": {
+    "value": "MiniOffer_Virus"
+   },
+   "title": {
+    "key": {
+     "mTerm": "cash_shop_screen/PremiumOfferVenomFullTitle",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "color": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    },
+    "style": {
+     "value": "SingleSleeve"
+    }
+   },
+   "button": {
+    "textKey": {
+     "mTerm": "common_button/Show",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "textColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "textStyle": {
+     "value": "SingleSleeve_Shadow5px"
+    },
+    "backgroundColor": {
+     "r": 0.1411764770746231,
+     "g": 0.1411764770746231,
+     "b": 0.1411764770746231,
+     "a": 1.0
+    }
+   }
+  },
+  {
+   "offerId": {
+    "value": "Offer_Skin_Venom_Lite"
+   },
+   "backgroundColor": {
+    "r": 0.9333333373069763,
+    "g": 0.8313725590705872,
+    "b": 0.33725491166114807,
+    "a": 1.0
+   },
+   "iconId": {
+    "value": "MiniOffer_Virus"
+   },
+   "title": {
+    "key": {
+     "mTerm": "cash_shop_screen/PremiumOfferVenomLiteTitle",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "color": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    },
+    "style": {
+     "value": "SingleSleeve"
+    }
+   },
+   "button": {
+    "textKey": {
+     "mTerm": "common_button/Show",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "textColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "textStyle": {
+     "value": "SingleSleeve_Shadow5px"
+    },
+    "backgroundColor": {
+     "r": 0.1411764770746231,
+     "g": 0.1411764770746231,
+     "b": 0.1411764770746231,
+     "a": 1.0
+    }
+   }
+  },
+  {
+   "offerId": {
+    "value": "Offer_Skin_HackerGirl_Full"
+   },
+   "backgroundColor": {
+    "r": 0.45098039507865906,
+    "g": 0.3176470696926117,
+    "b": 0.8941176533699036,
+    "a": 1.0
+   },
+   "iconId": {
+    "value": "MiniOffer_HackerGirl"
+   },
+   "title": {
+    "key": {
+     "mTerm": "cash_shop_screen/PremiumOfferHackergirlFullTitle",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "color": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "style": {
+     "value": "SingleSleeve_Shadow5px"
+    }
+   },
+   "button": {
+    "textKey": {
+     "mTerm": "common_button/Show",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "textColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "textStyle": {
+     "value": "SingleSleeve_Shadow5px"
+    },
+    "backgroundColor": {
+     "r": 0.1411764770746231,
+     "g": 0.1411764770746231,
+     "b": 0.1411764770746231,
+     "a": 1.0
+    }
+   }
+  },
+  {
+   "offerId": {
+    "value": "Offer_Skin_HackerGirl_Lite"
+   },
+   "backgroundColor": {
+    "r": 0.45098039507865906,
+    "g": 0.3176470696926117,
+    "b": 0.8941176533699036,
+    "a": 1.0
+   },
+   "iconId": {
+    "value": "MiniOffer_HackerGirl"
+   },
+   "title": {
+    "key": {
+     "mTerm": "cash_shop_screen/PremiumOfferHackergirlFullTitle",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "color": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "style": {
+     "value": "SingleSleeve_Shadow5px"
+    }
+   },
+   "button": {
+    "textKey": {
+     "mTerm": "common_button/Show",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "textColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "textStyle": {
+     "value": "SingleSleeve_Shadow5px"
+    },
+    "backgroundColor": {
+     "r": 0.1411764770746231,
+     "g": 0.1411764770746231,
+     "b": 0.1411764770746231,
+     "a": 1.0
+    }
+   }
+  },
+  {
+   "offerId": {
+    "value": "Offer_Skin_Sandman_Full"
+   },
+   "backgroundColor": {
+    "r": 0.45098039507865906,
+    "g": 0.3176470696926117,
+    "b": 0.8941176533699036,
+    "a": 1.0
+   },
+   "iconId": {
+    "value": "MiniOffer_Sandstroke"
+   },
+   "title": {
+    "key": {
+     "mTerm": "cash_shop_screen/PremiumOfferSandmanFullTitle",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "color": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "style": {
+     "value": "SingleSleeve_Shadow5px"
+    }
+   },
+   "button": {
+    "textKey": {
+     "mTerm": "common_button/Show",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "textColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "textStyle": {
+     "value": "SingleSleeve_Shadow5px"
+    },
+    "backgroundColor": {
+     "r": 0.1411764770746231,
+     "g": 0.1411764770746231,
+     "b": 0.1411764770746231,
+     "a": 1.0
+    }
+   }
+  },
+  {
+   "offerId": {
+    "value": "Offer_Skin_Sandman_Lite"
+   },
+   "backgroundColor": {
+    "r": 0.45098039507865906,
+    "g": 0.3176470696926117,
+    "b": 0.8941176533699036,
+    "a": 1.0
+   },
+   "iconId": {
+    "value": "MiniOffer_Sandstroke"
+   },
+   "title": {
+    "key": {
+     "mTerm": "cash_shop_screen/PremiumOfferSandmanFullTitle",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "color": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "style": {
+     "value": "SingleSleeve_Shadow5px"
+    }
+   },
+   "button": {
+    "textKey": {
+     "mTerm": "common_button/Show",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "textColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "textStyle": {
+     "value": "SingleSleeve_Shadow5px"
+    },
+    "backgroundColor": {
+     "r": 0.1411764770746231,
+     "g": 0.1411764770746231,
+     "b": 0.1411764770746231,
+     "a": 1.0
+    }
+   }
+  },
+  {
+   "offerId": {
+    "value": "Offer_Skin_Wolverine_Beast"
+   },
+   "backgroundColor": {
+    "r": 0.43921568989753723,
+    "g": 0.7372549176216125,
+    "b": 0.9960784316062927,
+    "a": 1.0
+   },
+   "iconId": {
+    "value": "MiniOffer_Wolverine"
+   },
+   "title": {
+    "key": {
+     "mTerm": "cash_shop_screen/RazorwolfBeastForm",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "color": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "style": {
+     "value": "SingleSleeve_Shadow5px"
+    }
+   },
+   "button": {
+    "textKey": {
+     "mTerm": "common_button/Show",
+     "mRTL_IgnoreArabicFix": 0,
+     "mRTL_MaxLineLength": 0,
+     "mRTL_ConvertNumbers": 0,
+     "m_DontLocalizeParameters": 0
+    },
+    "textColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "textStyle": {
+     "value": "SingleSleeve_Shadow5px"
+    },
+    "backgroundColor": {
+     "r": 0.1411764770746231,
+     "g": 0.1411764770746231,
+     "b": 0.1411764770746231,
+     "a": 1.0
+    }
+   }
+  }
+ ]
+}

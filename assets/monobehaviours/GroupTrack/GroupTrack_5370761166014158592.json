@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "FX",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 5370588301460114808
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370730684527850727
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370680791379171839
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370560296064399752
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370711889609552176
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370628872064687216
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370644283417443639
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370575950108714327
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370664177402306386
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370588527475893820
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370791777940965582
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 34242297856
+ },
+ "m_Name": "HackerGirlMorePower",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "hacker_girl_more_power",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "stats": [
+  {
+   "operation": 0,
+   "stat": {
+    "name": "baseDamageMultiplier",
+    "value": 1.2999999523162842
+   }
+  }
+ ]
+}

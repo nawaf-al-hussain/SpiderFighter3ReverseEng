@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3977
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 156598534144
+ },
+ "m_Name": "",
+ "triggerLayers": {
+  "m_Bits": 768
+ },
+ "thrower": {
+  "m_FileID": 0,
+  "m_PathID": 23078
+ },
+ "breakSound": {
+  "value": "empty"
+ },
+ "col": {
+  "m_FileID": 0,
+  "m_PathID": 7504
+ },
+ "_rigidbody": {
+  "m_FileID": 0,
+  "m_PathID": 7232
+ },
+ "spawnEffectId": {
+  "value": "Graffitist_PaintGrenade"
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "CloneBooster Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17949
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster_Level_1"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17935
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster_Level_2"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17936
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster_Level_3"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17938
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster_Level_4"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17939
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster_Level_5"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17940
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster_Level_6"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17942
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster_Level_7"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17944
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster_Level_8"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17946
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster_Level_9"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17947
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Sandman_Gadget_Clone_Booster_Level_10"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17933
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

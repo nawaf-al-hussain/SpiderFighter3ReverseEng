@@ -1,0 +1,162 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5474
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 69172461568
+ },
+ "m_Name": "",
+ "colorDefault": {
+  "r": 0.800000011920929,
+  "g": 0.800000011920929,
+  "b": 0.800000011920929,
+  "a": 1.0
+ },
+ "colorSelected": {
+  "r": 0.25,
+  "g": 0.6499999761581421,
+  "b": 0.800000011920929,
+  "a": 1.0
+ },
+ "nameLabel": {
+  "m_FileID": 0,
+  "m_PathID": 23760
+ },
+ "valueToggle": {
+  "m_FileID": 0,
+  "m_PathID": 23754
+ },
+ "toggles": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 22257
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23323
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25318
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22088
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20972
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24044
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24744
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22753
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25151
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24721
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22295
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25117
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21104
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24129
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21574
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21940
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22386
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25393
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24930
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24166
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25675
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23362
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25664
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25156
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23846
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21478
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21084
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25472
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24470
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24258
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21053
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22970
+  }
+ ]
+}

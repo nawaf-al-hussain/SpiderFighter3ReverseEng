@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3492
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 134972702720
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_infoBar": {
+  "m_FileID": 0,
+  "m_PathID": 25068
+ },
+ "_slotView1": {
+  "m_FileID": 0,
+  "m_PathID": 21858
+ },
+ "_slotView2": {
+  "m_FileID": 0,
+  "m_PathID": 24709
+ },
+ "_slotView3": {
+  "m_FileID": 0,
+  "m_PathID": 23614
+ },
+ "_slotView4": {
+  "m_FileID": 0,
+  "m_PathID": 23619
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 83516981248
+ },
+ "m_Name": "SandArmor",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "sandman_sand_armor",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "healthThresholds": [
+  {
+   "healthPercentageLimit": 0.800000011920929,
+   "appliedSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17962
+    }
+   ]
+  },
+  {
+   "healthPercentageLimit": 0.5,
+   "appliedSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17963
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17965
+    }
+   ]
+  },
+  {
+   "healthPercentageLimit": 0.30000001192092896,
+   "appliedSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17964
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17965
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17866
+    }
+   ]
+  }
+ ]
+}

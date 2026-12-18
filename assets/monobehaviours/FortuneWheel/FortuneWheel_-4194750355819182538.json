@@ -1,0 +1,85 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -4194721130035259882
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1107781159082786816
+ },
+ "m_Name": "",
+ "radius": 1.0,
+ "arcResolution": 8,
+ "meshFilter": {
+  "m_FileID": 0,
+  "m_PathID": -4194783560362643221
+ },
+ "easing": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 2.0,
+    "outSlope": 2.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.28062471747398376,
+    "value": 0.6106032133102417,
+    "inSlope": 1.9089813232421875,
+    "outSlope": 1.9089813232421875,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.03809073194861412
+   },
+   {
+    "time": 0.6173844933509827,
+    "value": 0.8537510633468628,
+    "inSlope": 1.5758535861968994,
+    "outSlope": 1.5758535861968994,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7486161589622498,
+    "value": 0.9269578456878662,
+    "inSlope": 1.0675653219223022,
+    "outSlope": 1.0675653219223022,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9670789241790771,
+    "value": 0.9902352094650269,
+    "inSlope": 0.32767045497894287,
+    "outSlope": 0.32767045497894287,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "spinDuration": 4.0,
+ "extraRotations": 12,
+ "spinSound": {
+  "value": "WheelOfFortune_Spin"
+ },
+ "radiusMultiplier": 0.6499999761581421
+}

@@ -1,0 +1,627 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5055376819098338172
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -1838023496723070976
+ },
+ "m_Name": "",
+ "serializeData": {
+  "clothType": 1,
+  "sourceRenderers": [],
+  "paintMode": 0,
+  "paintMaps": [],
+  "rootBones": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 5055409626030726723
+   }
+  ],
+  "connectionMode": 1,
+  "rotationalInterpolation": 0.5,
+  "rootRotation": 0.5,
+  "updateMode": 10,
+  "animationPoseRatio": 0.0,
+  "reductionSetting": {
+   "simpleDistance": 0.0,
+   "shapeDistance": 0.0
+  },
+  "customSkinningSetting": {
+   "enable": 0,
+   "skinningBones": []
+  },
+  "normalAlignmentSetting": {
+   "alignmentMode": 2,
+   "adjustmentTransform": {
+    "m_FileID": 0,
+    "m_PathID": 5055349474249877424
+   }
+  },
+  "cullingSettings": {
+   "cameraCullingMode": 30,
+   "cameraCullingMethod": 0,
+   "cameraCullingRenderers": []
+  },
+  "normalAxis": 1,
+  "gravity": 0.0,
+  "gravityDirection": {
+   "x": 0.0,
+   "y": -1.0,
+   "z": 0.0
+  },
+  "gravityFalloff": 0.0,
+  "stablizationTimeAfterReset": 0.10000000149011612,
+  "damping": {
+   "value": 0.05000000074505806,
+   "useCurve": 0,
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   }
+  },
+  "radius": {
+   "value": 0.03099999949336052,
+   "useCurve": 0,
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   }
+  },
+  "inertiaConstraint": {
+   "anchor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "anchorInertia": 1.0,
+   "worldInertia": 1.0,
+   "movementInertiaSmoothing": 0.5,
+   "movementSpeedLimit": {
+    "value": 5.0,
+    "use": 1
+   },
+   "rotationSpeedLimit": {
+    "value": 720.0,
+    "use": 1
+   },
+   "localInertia": 1.0,
+   "localMovementSpeedLimit": {
+    "value": 3.0,
+    "use": 1
+   },
+   "localRotationSpeedLimit": {
+    "value": 360.0,
+    "use": 1
+   },
+   "depthInertia": 0.0,
+   "centrifualAcceleration": 0.0,
+   "particleSpeedLimit": {
+    "value": 4.0,
+    "use": 1
+   },
+   "teleportMode": 0,
+   "teleportDistance": 0.5,
+   "teleportRotation": 90.0
+  },
+  "tetherConstraint": {
+   "distanceCompression": 0.800000011920929
+  },
+  "distanceConstraint": {
+   "stiffness": {
+    "value": 1.0,
+    "useCurve": 0,
+    "curve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 1.0,
+       "inSlope": 0.0,
+       "outSlope": -0.5,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      },
+      {
+       "time": 1.0,
+       "value": 0.5,
+       "inSlope": -0.5,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 4
+    }
+   }
+  },
+  "triangleBendingConstraint": {
+   "stiffness": 0.5
+  },
+  "angleRestorationConstraint": {
+   "useAngleRestoration": 1,
+   "stiffness": {
+    "value": 0.10000000149011612,
+    "useCurve": 1,
+    "curve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 1.0,
+       "inSlope": -1.5032808780670166,
+       "outSlope": -1.5032808780670166,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.03353310376405716
+      },
+      {
+       "time": 1.0,
+       "value": 0.09733137488365173,
+       "inSlope": -0.1739719808101654,
+       "outSlope": -0.1739719808101654,
+       "weightedMode": 0,
+       "inWeight": 0.045376718044281006,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 4
+    }
+   },
+   "velocityAttenuation": 0.5,
+   "gravityFalloff": 0.0
+  },
+  "angleLimitConstraint": {
+   "useAngleLimit": 1,
+   "limitAngle": {
+    "value": 40.0,
+    "useCurve": 1,
+    "curve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.0,
+       "outSlope": 1.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": 1.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 4
+    }
+   },
+   "stiffness": 1.0
+  },
+  "motionConstraint": {
+   "useMaxDistance": 1,
+   "maxDistance": {
+    "value": 0.30000001192092896,
+    "useCurve": 0,
+    "curve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 1.0,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 4
+    }
+   },
+   "useBackstop": 1,
+   "backstopRadius": 8.050000190734863,
+   "backstopDistance": {
+    "value": 0.12399999797344208,
+    "useCurve": 0,
+    "curve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 1.0,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 4
+    }
+   },
+   "stiffness": 1.0
+  },
+  "colliderCollisionConstraint": {
+   "mode": 2,
+   "friction": 0.35600000619888306,
+   "colliderList": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055408791244587587
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055366189192763157
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055473028446621342
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055318834708203218
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055507676107844103
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055440172164179619
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055409019884990653
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055333678185083592
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055292368412206987
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055402432599058302
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5055430742372271558
+    }
+   ],
+   "collisionBones": [],
+   "limitDistance": {
+    "value": 0.05000000074505806,
+    "useCurve": 0,
+    "curve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 1.0,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 4
+    }
+   }
+  },
+  "selfCollisionConstraint": {
+   "selfMode": 0,
+   "surfaceThickness": {
+    "value": 0.004999999888241291,
+    "useCurve": 0,
+    "curve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.5,
+       "inSlope": 0.0,
+       "outSlope": 0.5,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": 0.5,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 4
+    }
+   },
+   "syncMode": 0,
+   "syncPartner": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "clothMass": 0.0
+  },
+  "wind": {
+   "influence": 0.20000000298023224,
+   "frequency": 1.0,
+   "turbulence": 1.0,
+   "blend": 0.699999988079071,
+   "synchronization": 0.699999988079071,
+   "depthWeight": 0.0,
+   "movingWind": 0.0
+  },
+  "springConstraint": {
+   "useSpring": 1,
+   "springPower": 0.009999999776482582,
+   "limitDistance": 0.05000000074505806,
+   "normalLimitRatio": 1.0,
+   "springNoise": 0.0
+  }
+ },
+ "serializeData2": {
+  "selectionData": {
+   "positions": [
+    {
+     "x": -1.2852251529693604e-07,
+     "y": 1.4359997510910034,
+     "z": -0.11200010776519775
+    },
+    {
+     "x": 0.19759361445903778,
+     "y": 1.3220263719558716,
+     "z": -0.14505714178085327
+    },
+    {
+     "x": 0.21286015212535858,
+     "y": 1.2195560932159424,
+     "z": -0.14389383792877197
+    },
+    {
+     "x": 0.22972963750362396,
+     "y": 1.0897506475448608,
+     "z": -0.1396382451057434
+    },
+    {
+     "x": 0.24600468575954437,
+     "y": 0.9436966776847839,
+     "z": -0.13761365413665771
+    },
+    {
+     "x": 0.26152509450912476,
+     "y": 0.8018229603767395,
+     "z": -0.1309717893600464
+    },
+    {
+     "x": 0.2753952741622925,
+     "y": 0.6603756546974182,
+     "z": -0.1318671703338623
+    },
+    {
+     "x": 0.29072168469429016,
+     "y": 0.5180078744888306,
+     "z": -0.12990039587020874
+    },
+    {
+     "x": 0.30611634254455566,
+     "y": 0.3973209261894226,
+     "z": -0.12980926036834717
+    },
+    {
+     "x": -0.1975938379764557,
+     "y": 1.3220263719558716,
+     "z": -0.1450570821762085
+    },
+    {
+     "x": -0.2128603458404541,
+     "y": 1.2195559740066528,
+     "z": -0.1438937783241272
+    },
+    {
+     "x": -0.2297297716140747,
+     "y": 1.0897506475448608,
+     "z": -0.13963818550109863
+    },
+    {
+     "x": -0.2460048496723175,
+     "y": 0.9436966776847839,
+     "z": -0.13761365413665771
+    },
+    {
+     "x": -0.2615252435207367,
+     "y": 0.801823079586029,
+     "z": -0.1309717893600464
+    },
+    {
+     "x": -0.27539539337158203,
+     "y": 0.6603755354881287,
+     "z": -0.13186705112457275
+    },
+    {
+     "x": -0.2907218039035797,
+     "y": 0.5180076956748962,
+     "z": -0.12990039587020874
+    },
+    {
+     "x": -0.30611652135849,
+     "y": 0.3973209261894226,
+     "z": -0.12980931997299194
+    }
+   ],
+   "attributes": [
+    {
+     "Value": 9
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    },
+    {
+     "Value": 2
+    }
+   ],
+   "maxConnectionDistance": 0.6122328639030457,
+   "userEdit": 1
+  },
+  "preBuildData": {
+   "enabled": 0,
+   "buildId": "efb8fc31",
+   "preBuildScriptableObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "uniquePreBuildData": {
+    "version": 0,
+    "buildResult": {
+     "result": 0,
+     "warning": 0
+    },
+    "renderSetupDataList": [],
+    "proxyMesh": {
+     "transformData": {
+      "transformArray": []
+     }
+    },
+    "renderMeshList": []
+   }
+  }
+ },
+ "animationPoseRatioProperty": 0.0,
+ "gravityProperty": 0.0,
+ "dampingProperty": 0.0,
+ "worldInertiaProperty": 0.0,
+ "localInertiaProperty": 0.0,
+ "windInfluenceProperty": 0.0
+}

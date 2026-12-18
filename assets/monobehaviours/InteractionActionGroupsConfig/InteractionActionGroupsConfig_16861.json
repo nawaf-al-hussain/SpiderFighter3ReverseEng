@@ -1,0 +1,63 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 93012885504
+ },
+ "m_Name": "Maskot",
+ "actionGroupId": "Maskot",
+ "actionGroup": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 16862
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16866
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16867
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16868
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16869
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16870
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16871
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16872
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16873
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16863
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16864
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16865
+  }
+ ]
+}

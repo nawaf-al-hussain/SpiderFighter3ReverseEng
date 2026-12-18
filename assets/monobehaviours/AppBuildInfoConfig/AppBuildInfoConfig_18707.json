@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15737028608
+ },
+ "m_Name": "AppBuildInfoConfig",
+ "_buildNumber": "1797511425",
+ "_commitHash": "6b5eae194a53fbc2c676987620f8db2fc2c711ce",
+ "_isProdBuild": 1
+}

@@ -1,0 +1,89 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "02_GadgetBomb 1_Timeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931490707778917908
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931702238334538994
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931690484133475745
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931694781743519494
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931754880085797273
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931748619157655601
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931650312490691729
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931585002297861672
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931540945405015235
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931516645709645959
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931698112968732631
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931487077546026691
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931646999140500209
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931733386916769011
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931590456201914988
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1931689327539941760
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 30.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

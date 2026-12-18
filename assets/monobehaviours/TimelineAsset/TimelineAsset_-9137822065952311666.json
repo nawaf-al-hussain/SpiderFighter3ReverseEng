@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "08_BattleWithBugQueenTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -9137871949184951262
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -9137875100281558290
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -9137971590380827998
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -9138074808644287254
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -9137864694114820622
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -9137884312998692246
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

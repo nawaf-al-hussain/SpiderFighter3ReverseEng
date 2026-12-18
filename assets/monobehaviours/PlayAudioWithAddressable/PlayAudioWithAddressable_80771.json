@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 11669
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21676163072
+ },
+ "m_Name": "",
+ "assetId": {
+  "value": "Ven_Loop-002"
+ },
+ "audioSource": {
+  "m_FileID": 0,
+  "m_PathID": 71830
+ },
+ "playOnAwake": 1
+}

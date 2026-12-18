@@ -1,0 +1,93 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 135811563520
+ },
+ "m_Name": "",
+ "m_graphyMode": 1,
+ "m_enableOnStartup": 1,
+ "m_keepAlive": 1,
+ "m_background": 0,
+ "m_backgroundColor": {
+  "r": 0.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.30000001192092896
+ },
+ "m_enableHotkeys": 0,
+ "m_toggleModeKeyCode": 103,
+ "m_toggleModeCtrl": 1,
+ "m_toggleModeAlt": 0,
+ "m_toggleActiveKeyCode": 104,
+ "m_toggleActiveCtrl": 1,
+ "m_toggleActiveAlt": 0,
+ "m_graphModulePosition": 0,
+ "m_fpsModuleState": 3,
+ "m_timeToResetMinMaxFps": 120,
+ "m_goodFpsColor": {
+  "r": 0.4627451002597809,
+  "g": 0.8313725590705872,
+  "b": 0.22745098173618317,
+  "a": 1.0
+ },
+ "m_goodFpsThreshold": 60,
+ "m_cautionFpsColor": {
+  "r": 0.9529411792755127,
+  "g": 0.9098039269447327,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "m_cautionFpsThreshold": 30,
+ "m_criticalFpsColor": {
+  "r": 0.8627451062202454,
+  "g": 0.16078431904315948,
+  "b": 0.11764705926179886,
+  "a": 1.0
+ },
+ "m_fpsGraphResolution": 128,
+ "m_fpsTextUpdateRate": 60,
+ "m_ramModuleState": 4,
+ "m_allocatedRamColor": {
+  "r": 1.0,
+  "g": 0.7450980544090271,
+  "b": 0.23529411852359772,
+  "a": 1.0
+ },
+ "m_reservedRamColor": {
+  "r": 0.8039215803146362,
+  "g": 0.3294117748737335,
+  "b": 0.8980392217636108,
+  "a": 1.0
+ },
+ "m_monoRamColor": {
+  "r": 0.30000001192092896,
+  "g": 0.6499999761581421,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "m_ramGraphResolution": 150,
+ "m_ramTextUpdateRate": 3,
+ "m_audioModuleState": 4,
+ "m_findAudioListenerInCameraIfNull": 2,
+ "m_audioListener": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_audioGraphColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "m_audioGraphResolution": 81,
+ "m_audioTextUpdateRate": 3,
+ "m_FFTWindow": 0,
+ "m_spectrumSize": 512,
+ "m_advancedModulePosition": 3,
+ "m_advancedModuleState": 4
+}

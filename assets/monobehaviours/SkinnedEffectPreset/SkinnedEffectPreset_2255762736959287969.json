@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5533716534926508032
+ },
+ "m_Name": "Skinned_PFX_Venom_Shot_Hand_Left",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 7487716752455205601
+ },
+ "effectPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "venom_frozen"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 1962732102528646527
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "venom_premium"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 7625304636032602022
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "venom_snowman"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 199397350124095628
+   }
+  }
+ ]
+}

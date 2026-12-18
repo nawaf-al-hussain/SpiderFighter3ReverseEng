@@ -1,0 +1,104 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3517
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 136398766080
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16458
+ },
+ "rootForVisual": {
+  "m_FileID": 0,
+  "m_PathID": 12484
+ },
+ "rootForOverlayVisual": {
+  "m_FileID": 0,
+  "m_PathID": 11846
+ },
+ "backgroundFrameImage": {
+  "m_FileID": 0,
+  "m_PathID": 23296
+ },
+ "closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 24221
+ },
+ "downloadButton": {
+  "m_FileID": 0,
+  "m_PathID": 23525
+ },
+ "buttonLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 24242
+ },
+ "decors": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 6681
+  }
+ ],
+ "sparkleTransform": {
+  "m_FileID": 0,
+  "m_PathID": 15094
+ },
+ "sparkleConfig": {
+  "startOffset": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "startDelay": 0.0,
+  "durationToEndPosition": 1.0,
+  "durationToStartPosition": 0.0,
+  "endPosition": {
+   "x": 700.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "endDelay": 1.600000023841858,
+  "ease": 1,
+  "loop": -1
+ },
+ "videoPlayer": {
+  "m_FileID": 0,
+  "m_PathID": 22149
+ },
+ "videoBlockDecor": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 21200
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21366
+  }
+ ],
+ "sideFrame": {
+  "m_FileID": 0,
+  "m_PathID": 23828
+ },
+ "sideDescriptionImages": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 25609
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23744
+  }
+ ],
+ "sideDescriptionLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 20984
+ },
+ "sideDescriptionText": {
+  "m_FileID": 0,
+  "m_PathID": 22634
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5929
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 78165049344
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_viewRoot": {
+  "m_FileID": 0,
+  "m_PathID": 6041
+ },
+ "_masterySkillViews": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 21817
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25500
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20629
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20874
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20431
+  }
+ ],
+ "_powerText": {
+  "m_FileID": 0,
+  "m_PathID": 25140
+ },
+ "_showTooltipButton": {
+  "m_FileID": 0,
+  "m_PathID": 20838
+ },
+ "_tip": {
+  "m_FileID": 0,
+  "m_PathID": 16509
+ },
+ "_videoPlayerComponent": {
+  "m_FileID": 0,
+  "m_PathID": 25198
+ },
+ "_fadeAnimationConfig": {
+  "fadeDelay": 0.0,
+  "fadeDuration": 0.25,
+  "startFadeValue": 0.0,
+  "middleDelay": 3.0,
+  "endFadeValue": 1.0,
+  "endDelay": 0.0,
+  "ease": 1,
+  "loop": 1
+ }
+}

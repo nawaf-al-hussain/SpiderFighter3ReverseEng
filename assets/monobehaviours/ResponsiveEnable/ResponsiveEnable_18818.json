@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1745
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24847056896
+ },
+ "m_Name": "SR_",
+ "Entries": [
+  {
+   "Components": [],
+   "GameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 1742
+    }
+   ],
+   "Mode": 0,
+   "ThresholdHeight": 0.0,
+   "ThresholdWidth": 160.0
+  },
+  {
+   "Components": [],
+   "GameObjects": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 1747
+    }
+   ],
+   "Mode": 0,
+   "ThresholdHeight": 0.0,
+   "ThresholdWidth": 61.0
+  }
+ ]
+}

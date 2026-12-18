@@ -1,0 +1,145 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 138764353536
+ },
+ "m_Name": "SpawnCompanions",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "sandman_fatality",
+ "skillFamily": 3,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 1,
+ "buttonReloadType": 0,
+ "breakPriority": 6,
+ "useButtonTrigger": 2,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17211
+ },
+ "extraSearchConfigs": [],
+ "_companionCount": 1,
+ "_companionModel": {
+  "lifetime": 20.0,
+  "attractivenessAsTarget": 1.0,
+  "preset": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "useCharacterSkin": 0
+ },
+ "_damageCompanionBoosters": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17937
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17941
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17948
+  }
+ ],
+ "_hpCompanionBoosters": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17943
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17945
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17934
+  }
+ ],
+ "_companionSkillEnergy": {
+  "m_FileID": 0,
+  "m_PathID": 17950
+ },
+ "_spawnOffset": 2.0,
+ "_spawnAngles": [
+  60,
+  0,
+  -60
+ ],
+ "_skinnedCompanionPreset": {
+  "defaultUnitPreset": {
+   "m_FileID": 0,
+   "m_PathID": 18319
+  },
+  "unitPresetsBySkin": [
+   {
+    "CharacterSkinId": {
+     "value": "sandman_air"
+    },
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18320
+    }
+   },
+   {
+    "CharacterSkinId": {
+     "value": "sandman_lava"
+    },
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18322
+    }
+   },
+   {
+    "CharacterSkinId": {
+     "value": "sandman_water"
+    },
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18323
+    }
+   },
+   {
+    "CharacterSkinId": {
+     "value": "sandman_gold"
+    },
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18321
+    }
+   }
+  ]
+ },
+ "_spawnEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 17615
+ },
+ "_spawnAnimation": {
+  "parameterName": "Sandman",
+  "parameterValue": 47
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "Skomoroh_CutsceneTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -7209571334673595390
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7209427280635600715
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7209450595798787556
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7209488440263309630
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7209613625642763620
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

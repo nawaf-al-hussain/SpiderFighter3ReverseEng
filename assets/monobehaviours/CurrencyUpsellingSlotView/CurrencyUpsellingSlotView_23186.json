@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3267
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 70128762880
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "currencyIcon": {
+  "m_FileID": 0,
+  "m_PathID": 22227
+ },
+ "currencyAmount": {
+  "m_FileID": 0,
+  "m_PathID": 25567
+ },
+ "additionalCurrencyAmount": {
+  "m_FileID": 0,
+  "m_PathID": 24922
+ },
+ "currencyExtraAmountValueView": {
+  "m_FileID": 0,
+  "m_PathID": 24797
+ },
+ "priceView": {
+  "m_FileID": 0,
+  "m_PathID": 22300
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 19916
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 86134226944
+ },
+ "m_Name": "PoolableElementsDictionary",
+ "items": [
+  {
+   "tag": "webSphere",
+   "prefabReference": {
+    "m_AssetGUID": "c2941548dc7df3746817ed9d1d70bd53",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "dustJumpEffect",
+   "prefabReference": {
+    "m_AssetGUID": "aa01e8fe85c4b55498cb17f0e85d5b2f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "defendEffect",
+   "prefabReference": {
+    "m_AssetGUID": "103ca3ac1720c8445935db20b30e3305",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "webEndEffect",
+   "prefabReference": {
+    "m_AssetGUID": "b675c6894f8b8f14cbbe64d1590fd12f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "healthEffect",
+   "prefabReference": {
+    "m_AssetGUID": "0d88cc715b7cb424d91d86a5e738f4f6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "vampirismEffect",
+   "prefabReference": {
+    "m_AssetGUID": "26afe7676c4414440940f89a26224e08",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "collectCashEffect",
+   "prefabReference": {
+    "m_AssetGUID": "6261c6003e23737489ad7d86eb8caace",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "bazookaProjectile",
+   "prefabReference": {
+    "m_AssetGUID": "3c93550675f87494ba2edb2e4f67386b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "bazookaMuzzle",
+   "prefabReference": {
+    "m_AssetGUID": "2574ca206a571a342a7fab69fdfb87aa",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "bulletProjectile",
+   "prefabReference": {
+    "m_AssetGUID": "edc555170136714468e06ae43a7e0c86",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "bulletMuzzle",
+   "prefabReference": {
+    "m_AssetGUID": "01e91ba42e028824b86d47ee5f416589",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "throwTrail",
+   "prefabReference": {
+    "m_AssetGUID": "2da4dcf64f4a3664799964513454616a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "throwTrailWeapon",
+   "prefabReference": {
+    "m_AssetGUID": "3cd1879bd682242459273e53a4b5c441",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "molotovExplosion",
+   "prefabReference": {
+    "m_AssetGUID": "d053a82fad70504428d3a5d14192ee73",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "LandIndicator",
+   "prefabReference": {
+    "m_AssetGUID": "2afdb96599a3da748a9cc223fb685304",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "bulletStunProjectile",
+   "prefabReference": {
+    "m_AssetGUID": "d2d1ac6b8b1b84ce49b88008a7d3316e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "hulkFeetWave",
+   "prefabReference": {
+    "m_AssetGUID": "6c5d9bf6f4a6b4bddb0758454780c3cd",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "hulkStoneProjectile",
+   "prefabReference": {
+    "m_AssetGUID": "372915f9121a44996a5b9d11b0c09c9f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "hulkBigStoneProjectile",
+   "prefabReference": {
+    "m_AssetGUID": "6f6f40bc12b514c50abbe2a8dfaa15e2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "heroToken",
+   "prefabReference": {
+    "m_AssetGUID": "c4aff4e0b179046368a180c428f173d0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cash",
+   "prefabReference": {
+    "m_AssetGUID": "42398d13be7754048a877793a31e041b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "iron_rocket",
+   "prefabReference": {
+    "m_AssetGUID": "9349dd9244e27624ca4274af30a244f2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Dead_X_GranateExpPool",
+   "prefabReference": {
+    "m_AssetGUID": "59eac5e1d7ab01448b89405569ae7d4e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Suitcase",
+   "prefabReference": {
+    "m_AssetGUID": "7aec4be79c3f2854f850749c2be5c8f2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "CollectableCash",
+   "prefabReference": {
+    "m_AssetGUID": "ec8bf71fbd2bb4f2f9bc210df695be0b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Venom_Projectile",
+   "prefabReference": {
+    "m_AssetGUID": "94e144bd9a0815949be8e36ee64bcdd2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "hulkMoneyProjectile",
+   "prefabReference": {
+    "m_AssetGUID": "975ce0f5d78545b48abd665419cc4fb5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "hulkIncosatorProjectile",
+   "prefabReference": {
+    "m_AssetGUID": "3a10c5deabb75ed4b86ca9e70dc37a81",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_Shield",
+   "prefabReference": {
+    "m_AssetGUID": "92aeb0911a1604e9c973eadaa43e2986",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Tornado",
+   "prefabReference": {
+    "m_AssetGUID": "a8a54eefa94a6884fa361d8a1b305493",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "SandmanBigRockWithHydrant",
+   "prefabReference": {
+    "m_AssetGUID": "7172e73075ae77e4c805e9e5d329b000",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "SandRockProjectile",
+   "prefabReference": {
+    "m_AssetGUID": "beffe261f6fdb31489c082ca7792c331",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "SandmanIncosatorTrash",
+   "prefabReference": {
+    "m_AssetGUID": "338dafcf748e798428008d7df0dd779f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "SandmanBigRock",
+   "prefabReference": {
+    "m_AssetGUID": "5b3168b531c6f6945ba53ca2baf8f707",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_projectile",
+   "prefabReference": {
+    "m_AssetGUID": "9b5be22408f1c7940afea299467b7236",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_projectile_air",
+   "prefabReference": {
+    "m_AssetGUID": "91246be039b237a46bceb3514d8294fe",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_projectile_lava",
+   "prefabReference": {
+    "m_AssetGUID": "dcfaddb4d6796fa4f834ce9d8f6ecbae",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_projectile_water",
+   "prefabReference": {
+    "m_AssetGUID": "9f4e4ed32483ebc4581a4ad85a6e23a9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_Tornado_VFX",
+   "prefabReference": {
+    "m_AssetGUID": "96b88456d66e03c4a9419d4df2652ea7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl_Blade",
+   "prefabReference": {
+    "m_AssetGUID": "f9115476492ac03479e4c2d305011cc7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl_Holo_Guard",
+   "prefabReference": {
+    "m_AssetGUID": "ef09894d28d126f429f2e2168c40b23a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_Air_Tornado_VFX",
+   "prefabReference": {
+    "m_AssetGUID": "4dcf2776b35ba4c41902712db07c238d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_Lava_Tornado_VFX",
+   "prefabReference": {
+    "m_AssetGUID": "87d322da34106ee43a62322dd8c58f79",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_Water_Tornado_VFX",
+   "prefabReference": {
+    "m_AssetGUID": "2e35960304ff6e247959ddf6b5ee7fde",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "SmokeGrenade",
+   "prefabReference": {
+    "m_AssetGUID": "99bab0ad397e9184e80e26a0e3e138c0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Graffitist_PaintGrenade",
+   "prefabReference": {
+    "m_AssetGUID": "5bd2e60b64843984cb1761036c0abb63",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Graffitist_ShootingProjectail",
+   "prefabReference": {
+    "m_AssetGUID": "0fc0b2779a0b4ac46952159664e84f57",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl_Barrage_Projectile_Upgraded",
+   "prefabReference": {
+    "m_AssetGUID": "4913d504fe1bffc4c959fd77b2706472",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "CollectableMedkit",
+   "prefabReference": {
+    "m_AssetGUID": "01465ae6895c045578a708e318954549",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "CollectableMedkit_AutoDestroy",
+   "prefabReference": {
+    "m_AssetGUID": "34783f6a299114224b0743c2e9aa8d5e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_Gold_Tornado_VFX",
+   "prefabReference": {
+    "m_AssetGUID": "f5f2b7027d6f56541ae75c09b32f0c39",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_SandFin",
+   "prefabReference": {
+    "m_AssetGUID": "00733a6e250af924ca75073bfa77b2d9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_SandFin_Air",
+   "prefabReference": {
+    "m_AssetGUID": "57a071504c1b6d346bd337ffa270a298",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_SandFin_Water",
+   "prefabReference": {
+    "m_AssetGUID": "76571c938f00a1d4592ec3c3f5f165e7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_SandFin_Lava",
+   "prefabReference": {
+    "m_AssetGUID": "50370f5d6fa410f4599cce4d9932ed7f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman_SandFin_Gold",
+   "prefabReference": {
+    "m_AssetGUID": "6beb6be83d52cf64f8806b0de7362d8a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_Shield_Agent",
+   "prefabReference": {
+    "m_AssetGUID": "67a40b83643834042be707c252cf56f6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_Shield_Valentine",
+   "prefabReference": {
+    "m_AssetGUID": "2509e007966bd44f19ad28abb428d831",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  }
+ ]
+}

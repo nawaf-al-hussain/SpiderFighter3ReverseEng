@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 112726114304
+ },
+ "m_Name": "Bank_Test_Event_SpawnPointConfigs",
+ "points": [
+  {
+   "id": "NoirEventMission03_Start",
+   "position": {
+    "x": 16.613162994384766,
+    "y": 4.475738525390625,
+    "z": 95.21601104736328
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  }
+ ]
+}

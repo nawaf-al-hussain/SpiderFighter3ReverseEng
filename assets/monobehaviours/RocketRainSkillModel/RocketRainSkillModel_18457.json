@@ -1,0 +1,75 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29074915328
+ },
+ "m_Name": "IronRocketRain",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "iron_six_rockets_forward",
+ "skillFamily": 6,
+ "maxCharges": 1,
+ "chargeCooldown": 12.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 5,
+ "useButtonTrigger": 4,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 18459
+ },
+ "extraSearchConfigs": [],
+ "projectileExplosionEffectId": {
+  "value": "Iron_bazooka_hit_big"
+ },
+ "projectileLifetime": 3.0,
+ "projectileKeyId": {
+  "value": "iron_rocket"
+ },
+ "projectileScale": {
+  "x": 0.699999988079071,
+  "y": 0.699999988079071,
+  "z": 0.699999988079071
+ },
+ "projectileSpeed": 30.0,
+ "projectileRotationSpeed": 400.0,
+ "projectileExtraRotationWithNoTarget": {
+  "x": 25.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "hasSplash": 1,
+ "splashTriggerDistance": 0.10000000149011612,
+ "splashRadius": 2.0,
+ "rocketSpreadRadius": 1.100000023841858,
+ "rightRocketShootAnimationEvent": "rightShoot",
+ "leftRocketShootAnimationEvent": "leftShoot",
+ "bothRocketsShootAnimationEvent": "bothShoot",
+ "combo": {
+  "m_FileID": 0,
+  "m_PathID": 18458
+ }
+}

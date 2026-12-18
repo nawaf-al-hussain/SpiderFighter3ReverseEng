@@ -1,0 +1,110 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "StunTurret Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "Spider_Gadget_StunTurret_Spawn"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17679
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_StunTurret_MoreRange"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17981
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_StunTurret_MoreCharges"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17980
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_StunTurret_FastShot"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17979
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_StunTurret_EvenMoreCharges"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17978
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Spider_Gadget_StunTurret_Detonation"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17977
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

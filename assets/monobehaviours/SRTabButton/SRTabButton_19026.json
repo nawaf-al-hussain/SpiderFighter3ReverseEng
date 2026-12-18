@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1745
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 143612968960
+ },
+ "m_Name": "SR_",
+ "ActiveToggle": {
+  "m_FileID": 0,
+  "m_PathID": 18814
+ },
+ "Button": {
+  "m_FileID": 0,
+  "m_PathID": 18817
+ },
+ "ExtraContentContainer": {
+  "m_FileID": 0,
+  "m_PathID": 11206
+ },
+ "IconStyleComponent": {
+  "m_FileID": 0,
+  "m_PathID": 19083
+ },
+ "TitleText": {
+  "m_FileID": 0,
+  "m_PathID": 18821
+ }
+}

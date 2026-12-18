@@ -1,0 +1,61 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "09_DefeatBugQueenTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174481932099393400
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174566867583234695
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174546435763369832
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174705299648911905
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174482807010709066
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174478150531411803
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174629740228481084
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174504997544918320
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174610050957547343
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

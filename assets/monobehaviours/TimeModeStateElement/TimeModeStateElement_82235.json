@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5083
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 53083111424
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 80234
+ },
+ "DefaultState": {
+  "UseDefaultTimeMode": 0,
+  "TimeMode": 1
+ },
+ "States": [
+  {
+   "Name": "Enable",
+   "IsDefault": 1,
+   "Data": {
+    "UseDefaultTimeMode": 0,
+    "TimeMode": 0
+   }
+  },
+  {
+   "Name": "Disable",
+   "IsDefault": 0,
+   "Data": {
+    "UseDefaultTimeMode": 1,
+    "TimeMode": 0
+   }
+  }
+ ]
+}

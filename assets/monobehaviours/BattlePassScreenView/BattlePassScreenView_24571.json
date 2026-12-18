@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6502
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 86989864960
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16372
+ },
+ "_closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 23612
+ },
+ "_pagesButtonsViewport": {
+  "m_FileID": 0,
+  "m_PathID": 14466
+ },
+ "_swipeGestureRecognizer": {
+  "m_FileID": 0,
+  "m_PathID": 24951
+ },
+ "_contentBundleViewport": {
+  "m_FileID": 0,
+  "m_PathID": 13653
+ },
+ "_contentScrollAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 24108
+ },
+ "_contentDescriptionBlockView": {
+  "m_FileID": 0,
+  "m_PathID": 21919
+ },
+ "_previewViewport": {
+  "m_FileID": 0,
+  "m_PathID": 15792
+ },
+ "_obtainButtonView": {
+  "m_FileID": 0,
+  "m_PathID": 21372
+ }
+}

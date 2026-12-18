@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "00_HeroBase_Hulk_Strider_WavermaTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -787549893351644014
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787444311028046815
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787499934311762481
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787339160279061121
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787411276066846826
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787365473649885375
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -787410044429541847
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

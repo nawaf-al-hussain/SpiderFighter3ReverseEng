@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8485
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 93298098176
+ },
+ "m_Name": "",
+ "_scriptableObjectInstallers": [],
+ "_monoInstallers": [],
+ "_installerPrefabs": [],
+ "_autoRun": 1,
+ "OnPreInstall": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnPostInstall": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnPreResolve": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "OnPostResolve": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "_parentNewObjectsUnderSceneContext": 0,
+ "_contractNames": [],
+ "_parentContractNames": []
+}

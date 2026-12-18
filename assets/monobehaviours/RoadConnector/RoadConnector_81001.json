@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 18260
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 117725724672
+ },
+ "m_Name": "",
+ "input": {
+  "m_FileID": 0,
+  "m_PathID": 82348
+ },
+ "outputs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 81218
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 79502
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 80648
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6966
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 50398756864
+ },
+ "m_Name": "",
+ "_wrapper": {
+  "m_FileID": 0,
+  "m_PathID": 6966
+ },
+ "_icon": {
+  "panel": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "backrgound": {
+   "m_FileID": 0,
+   "m_PathID": 21602
+  },
+  "activeBackrgoundColor": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "disabledBackrgoundColor": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 0.3921568691730499
+  },
+  "isActiveAnimation": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "_activeAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 7437
+ },
+ "_backgroundImage": {
+  "m_FileID": 0,
+  "m_PathID": 23562
+ },
+ "_flameImage": {
+  "m_FileID": 0,
+  "m_PathID": 23513
+ },
+ "_activeImage": {
+  "m_FileID": 0,
+  "m_PathID": 25199
+ },
+ "_activateAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 649
+ },
+ "_activeAnimationClip": {
+  "m_FileID": 0,
+  "m_PathID": 650
+ },
+ "_fillProgress": {
+  "m_FileID": 0,
+  "m_PathID": 22977
+ },
+ "_fillColorStart": {
+  "r": 1.0,
+  "g": 0.843137264251709,
+  "b": 0.23529411852359772,
+  "a": 1.0
+ },
+ "_fillColorEnd": {
+  "r": 1.0,
+  "g": 0.239215686917305,
+  "b": 0.2862745225429535,
+  "a": 1.0
+ },
+ "_activeUltimateSprite": {
+  "m_FileID": 0,
+  "m_PathID": 888
+ },
+ "_nonActiveUltimateSprite": {
+  "m_FileID": 0,
+  "m_PathID": 1117
+ }
+}

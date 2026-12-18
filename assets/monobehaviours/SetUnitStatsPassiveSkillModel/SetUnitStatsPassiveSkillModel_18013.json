@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 34242297856
+ },
+ "m_Name": "Wolverine_FuryWhirlwind_ElectricClaw",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "wolverine_fury_whirlwind_electric_claw",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "stats": [
+  {
+   "operation": 0,
+   "stat": {
+    "name": "WOLVERINE_FURY_WHIRLWIND_DAMAGE_ELECTRIC_CLAWS",
+    "value": 1.0
+   }
+  }
+ ]
+}

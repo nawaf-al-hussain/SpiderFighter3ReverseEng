@@ -1,0 +1,162 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 148579024896
+ },
+ "m_Name": "KingpinBossSpawnUnitActiveSkillModel",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "kingpin_hrow",
+ "skillFamily": 6,
+ "maxCharges": 1,
+ "chargeCooldown": 5.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 0,
+ "useButtonTrigger": 0,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "extraSearchConfigs": [],
+ "throwAnimation": {
+  "parameterName": "Kingpin",
+  "parameterValue": 108
+ },
+ "unitsForSpawn": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18540
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18541
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18543
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18542
+  }
+ ],
+ "targetSpawnPointIds": [
+  {
+   "value": "MissionE"
+  },
+  {
+   "value": "MissionF"
+  },
+  {
+   "value": "MissionG"
+  },
+  {
+   "value": "MissionH"
+  },
+  {
+   "value": "MissionI"
+  },
+  {
+   "value": "MissionJ"
+  },
+  {
+   "value": "MissionK"
+  }
+ ],
+ "cameraFollowBone": 0,
+ "maxHeight": 20.0,
+ "heightCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 1.502971887588501,
+    "outSlope": 1.502971887588501,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.05959261581301689
+   },
+   {
+    "time": 0.20912492275238037,
+    "value": 0.9998303651809692,
+    "inSlope": 0.36405739188194275,
+    "outSlope": -0.35724520683288574,
+    "weightedMode": 0,
+    "inWeight": 0.06320403516292572,
+    "outWeight": 0.051278576254844666
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -2.66744065284729,
+    "outSlope": -2.66744065284729,
+    "weightedMode": 0,
+    "inWeight": 0.05131471902132034,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "distanceCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "thrownUnitAnimation": {
+  "parameterName": "Interaction",
+  "parameterValue": 14
+ },
+ "spawnDelay": 0.5,
+ "thrownUnitDurationScale": 0.6499999761581421,
+ "landingEffect": {
+  "m_FileID": 0,
+  "m_PathID": 16642
+ },
+ "targetUnitCount": 4
+}

@@ -1,0 +1,86 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -4639252113203920896
+ },
+ "m_Name": "Signal Track",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -2343522379664952698
+ },
+ "m_Children": [],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": [
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343285944805342868
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343453905168812311
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343511718164240197
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343338362824671903
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343328854933660228
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343350938058905776
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343376441828566942
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343538097712654059
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343487146234213819
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343520027963195935
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343519127911097334
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343301992287465884
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": -2343284159692112725
+   }
+  ]
+ }
+}

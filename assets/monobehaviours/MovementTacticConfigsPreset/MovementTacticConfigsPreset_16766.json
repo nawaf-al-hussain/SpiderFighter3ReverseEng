@@ -1,0 +1,999 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 69055021056
+ },
+ "m_Name": "MovementTacticConfigsPreset",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "ConfigSet": [
+  {
+   "Key": "MeleBase",
+   "idleConfig": {
+    "executeDuration": {
+     "x": 3.0,
+     "y": 4.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 0,
+    "angleToStartRotate": 30.0,
+    "angleToStopRotate": 20.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 1.0,
+     "y": 1.0
+    },
+    "animationRotateAngle": 180.0
+   },
+   "keepDistance": {
+    "executeDuration": {
+     "x": 10.0,
+     "y": 12.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "allowedDistance": {
+     "x": 1.2000000476837158,
+     "y": 4.0
+    }
+   },
+   "randomMoveInAttackReady": {
+    "executeDuration": {
+     "x": 7.0,
+     "y": 9.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "targetAreasRadius": {
+     "x": 4.0,
+     "y": 6.0
+    },
+    "unitAreasRadius": {
+     "x": 0.0,
+     "y": 8.0
+    },
+    "stayInPointDuration": {
+     "x": 1.0,
+     "y": 2.0
+    }
+   },
+   "randomMoveInAttackRecovery": {
+    "executeDuration": {
+     "x": 4.0,
+     "y": 4.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "targetAreasRadius": {
+     "x": 7.0,
+     "y": 9.0
+    },
+    "unitAreasRadius": {
+     "x": 1.0,
+     "y": 10.0
+    },
+    "stayInPointDuration": {
+     "x": 1.0,
+     "y": 2.0
+    }
+   },
+   "retreat": {
+    "executeDuration": {
+     "x": 2.0,
+     "y": 3.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 0,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "distanceRange": {
+     "x": 3.0,
+     "y": 5.0
+    },
+    "angleRange": {
+     "x": 20.0,
+     "y": 45.0
+    }
+   },
+   "lostTarget": {
+    "executeDuration": {
+     "x": 10.0,
+     "y": 12.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.009999999776482582,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "distanceRange": {
+     "x": 1.0,
+     "y": 3.0
+    }
+   },
+   "runAway": {
+    "executeDuration": {
+     "x": 0.0,
+     "y": 10.0
+    },
+    "lookAtTarget": 0,
+    "moveSpeed": 1,
+    "wallBehaviour": 2,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.009999999776482582,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 90.0
+   }
+  },
+  {
+   "Key": "RangeBase",
+   "idleConfig": {
+    "executeDuration": {
+     "x": 2.0,
+     "y": 43.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 0,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0
+   },
+   "keepDistance": {
+    "executeDuration": {
+     "x": 1.0,
+     "y": 5.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "allowedDistance": {
+     "x": 4.5,
+     "y": 15.0
+    }
+   },
+   "randomMoveInAttackReady": {
+    "executeDuration": {
+     "x": 2.0,
+     "y": 5.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "targetAreasRadius": {
+     "x": 10.0,
+     "y": 15.0
+    },
+    "unitAreasRadius": {
+     "x": 0.0,
+     "y": 15.0
+    },
+    "stayInPointDuration": {
+     "x": 0.5,
+     "y": 1.1100000143051147
+    }
+   },
+   "randomMoveInAttackRecovery": {
+    "executeDuration": {
+     "x": 3.0,
+     "y": 6.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "targetAreasRadius": {
+     "x": 10.0,
+     "y": 15.0
+    },
+    "unitAreasRadius": {
+     "x": 0.0,
+     "y": 15.0
+    },
+    "stayInPointDuration": {
+     "x": 0.5,
+     "y": 1.0
+    }
+   },
+   "retreat": {
+    "executeDuration": {
+     "x": 2.0,
+     "y": 4.0
+    },
+    "lookAtTarget": 0,
+    "moveSpeed": 0,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "distanceRange": {
+     "x": 10.0,
+     "y": 15.0
+    },
+    "angleRange": {
+     "x": 10.0,
+     "y": 20.0
+    }
+   },
+   "lostTarget": {
+    "executeDuration": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "lookAtTarget": 0,
+    "moveSpeed": 0,
+    "wallBehaviour": 0,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.009999999776482582,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 90.0,
+    "distanceRange": {
+     "x": 0.0,
+     "y": 0.0
+    }
+   },
+   "runAway": {
+    "executeDuration": {
+     "x": 0.0,
+     "y": 10.0
+    },
+    "lookAtTarget": 0,
+    "moveSpeed": 1,
+    "wallBehaviour": 2,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.009999999776482582,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 90.0
+   }
+  },
+  {
+   "Key": "MeleBaseFisk",
+   "idleConfig": {
+    "executeDuration": {
+     "x": 0.5,
+     "y": 1.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 2,
+    "wallBehaviour": 0,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0
+   },
+   "keepDistance": {
+    "executeDuration": {
+     "x": 2.0,
+     "y": 2.5
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0,
+    "allowedDistance": {
+     "x": 3.0,
+     "y": 6.0
+    }
+   },
+   "randomMoveInAttackReady": {
+    "executeDuration": {
+     "x": 1.0,
+     "y": 1.5
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0,
+    "targetAreasRadius": {
+     "x": 2.0,
+     "y": 3.0
+    },
+    "unitAreasRadius": {
+     "x": 5.0,
+     "y": 6.0
+    },
+    "stayInPointDuration": {
+     "x": 1.0,
+     "y": 2.0
+    }
+   },
+   "randomMoveInAttackRecovery": {
+    "executeDuration": {
+     "x": 2.0,
+     "y": 2.5
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 30.0,
+    "targetAreasRadius": {
+     "x": 6.0,
+     "y": 7.0
+    },
+    "unitAreasRadius": {
+     "x": 6.0,
+     "y": 8.0
+    },
+    "stayInPointDuration": {
+     "x": 2.0,
+     "y": 3.0
+    }
+   },
+   "retreat": {
+    "executeDuration": {
+     "x": 3.0,
+     "y": 4.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0,
+    "distanceRange": {
+     "x": 8.0,
+     "y": 10.0
+    },
+    "angleRange": {
+     "x": 20.0,
+     "y": 45.0
+    }
+   },
+   "lostTarget": {
+    "executeDuration": {
+     "x": 6.0,
+     "y": 7.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 1.0,
+     "y": 2.0
+    },
+    "animationRotateAngle": 30.0,
+    "distanceRange": {
+     "x": 7.0,
+     "y": 8.0
+    }
+   },
+   "runAway": {
+    "executeDuration": {
+     "x": 0.5,
+     "y": 1.0
+    },
+    "lookAtTarget": 0,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 1.0
+    },
+    "animationRotateAngle": 30.0
+   }
+  },
+  {
+   "Key": "RangeBaseFisk",
+   "idleConfig": {
+    "executeDuration": {
+     "x": 1.0,
+     "y": 2.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 2,
+    "wallBehaviour": 0,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0
+   },
+   "keepDistance": {
+    "executeDuration": {
+     "x": 3.0,
+     "y": 4.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0,
+    "allowedDistance": {
+     "x": 7.0,
+     "y": 8.0
+    }
+   },
+   "randomMoveInAttackReady": {
+    "executeDuration": {
+     "x": 2.0,
+     "y": 2.5
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0,
+    "targetAreasRadius": {
+     "x": 7.0,
+     "y": 8.0
+    },
+    "unitAreasRadius": {
+     "x": 6.0,
+     "y": 7.0
+    },
+    "stayInPointDuration": {
+     "x": 2.0,
+     "y": 3.0
+    }
+   },
+   "randomMoveInAttackRecovery": {
+    "executeDuration": {
+     "x": 2.0,
+     "y": 3.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 30.0,
+    "targetAreasRadius": {
+     "x": 9.0,
+     "y": 10.0
+    },
+    "unitAreasRadius": {
+     "x": 7.0,
+     "y": 9.0
+    },
+    "stayInPointDuration": {
+     "x": 1.0,
+     "y": 3.0
+    }
+   },
+   "retreat": {
+    "executeDuration": {
+     "x": 3.0,
+     "y": 4.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0,
+    "distanceRange": {
+     "x": 8.0,
+     "y": 10.0
+    },
+    "angleRange": {
+     "x": 20.0,
+     "y": 45.0
+    }
+   },
+   "lostTarget": {
+    "executeDuration": {
+     "x": 6.0,
+     "y": 7.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 1.0,
+     "y": 2.0
+    },
+    "animationRotateAngle": 30.0,
+    "distanceRange": {
+     "x": 7.0,
+     "y": 8.0
+    }
+   },
+   "runAway": {
+    "executeDuration": {
+     "x": 0.5,
+     "y": 1.0
+    },
+    "lookAtTarget": 0,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 1.0
+    },
+    "animationRotateAngle": 30.0
+   }
+  },
+  {
+   "Key": "PhantomsConfig",
+   "idleConfig": {
+    "executeDuration": {
+     "x": 0.5,
+     "y": 1.0
+    },
+    "lookAtTarget": 0,
+    "moveSpeed": 1,
+    "wallBehaviour": 0,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0
+   },
+   "keepDistance": {
+    "executeDuration": {
+     "x": 1.0,
+     "y": 2.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0,
+    "allowedDistance": {
+     "x": 1.0,
+     "y": 2.0
+    }
+   },
+   "randomMoveInAttackReady": {
+    "executeDuration": {
+     "x": 1.0,
+     "y": 2.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0,
+    "targetAreasRadius": {
+     "x": 2.0,
+     "y": 3.0
+    },
+    "unitAreasRadius": {
+     "x": 2.0,
+     "y": 3.0
+    },
+    "stayInPointDuration": {
+     "x": 1.0,
+     "y": 2.0
+    }
+   },
+   "randomMoveInAttackRecovery": {
+    "executeDuration": {
+     "x": 2.0,
+     "y": 3.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 30.0,
+    "targetAreasRadius": {
+     "x": 2.0,
+     "y": 3.0
+    },
+    "unitAreasRadius": {
+     "x": 3.0,
+     "y": 4.0
+    },
+    "stayInPointDuration": {
+     "x": 1.0,
+     "y": 2.0
+    }
+   },
+   "retreat": {
+    "executeDuration": {
+     "x": 2.0,
+     "y": 6.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.5
+    },
+    "animationRotateAngle": 30.0,
+    "distanceRange": {
+     "x": 8.0,
+     "y": 10.0
+    },
+    "angleRange": {
+     "x": 20.0,
+     "y": 45.0
+    }
+   },
+   "lostTarget": {
+    "executeDuration": {
+     "x": 6.0,
+     "y": 7.0
+    },
+    "lookAtTarget": 0,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 1.0,
+     "y": 2.0
+    },
+    "animationRotateAngle": 30.0,
+    "distanceRange": {
+     "x": 7.0,
+     "y": 8.0
+    }
+   },
+   "runAway": {
+    "executeDuration": {
+     "x": 0.5,
+     "y": 1.0
+    },
+    "lookAtTarget": 0,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 60.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.20000000298023224,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 1.0
+    },
+    "animationRotateAngle": 30.0
+   }
+  },
+  {
+   "Key": "Companion",
+   "idleConfig": {
+    "executeDuration": {
+     "x": 3.0,
+     "y": 4.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 0,
+    "wallBehaviour": 0,
+    "angleToStartRotate": 30.0,
+    "angleToStopRotate": 20.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 1.0,
+     "y": 1.0
+    },
+    "animationRotateAngle": 180.0
+   },
+   "keepDistance": {
+    "executeDuration": {
+     "x": 10.0,
+     "y": 12.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "allowedDistance": {
+     "x": 1.2000000476837158,
+     "y": 4.0
+    }
+   },
+   "randomMoveInAttackReady": {
+    "executeDuration": {
+     "x": 7.0,
+     "y": 9.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "targetAreasRadius": {
+     "x": 4.0,
+     "y": 6.0
+    },
+    "unitAreasRadius": {
+     "x": 0.0,
+     "y": 8.0
+    },
+    "stayInPointDuration": {
+     "x": 1.0,
+     "y": 2.0
+    }
+   },
+   "randomMoveInAttackRecovery": {
+    "executeDuration": {
+     "x": 4.0,
+     "y": 4.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "targetAreasRadius": {
+     "x": 7.0,
+     "y": 9.0
+    },
+    "unitAreasRadius": {
+     "x": 1.0,
+     "y": 10.0
+    },
+    "stayInPointDuration": {
+     "x": 1.0,
+     "y": 2.0
+    }
+   },
+   "retreat": {
+    "executeDuration": {
+     "x": 1.0,
+     "y": 3.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 2,
+    "wallBehaviour": 0,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.0020000000949949026,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "distanceRange": {
+     "x": 1.0,
+     "y": 4.0
+    },
+    "angleRange": {
+     "x": 20.0,
+     "y": 45.0
+    }
+   },
+   "lostTarget": {
+    "executeDuration": {
+     "x": 10.0,
+     "y": 12.0
+    },
+    "lookAtTarget": 1,
+    "moveSpeed": 1,
+    "wallBehaviour": 1,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.009999999776482582,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 180.0,
+    "distanceRange": {
+     "x": 1.0,
+     "y": 3.0
+    }
+   },
+   "runAway": {
+    "executeDuration": {
+     "x": 0.0,
+     "y": 10.0
+    },
+    "lookAtTarget": 0,
+    "moveSpeed": 1,
+    "wallBehaviour": 2,
+    "angleToStartRotate": 45.0,
+    "angleToStopRotate": 10.0,
+    "rotateStep": 0.009999999776482582,
+    "rotateToTargetDelay": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "animationRotateAngle": 90.0
+   }
+  }
+ ]
+}

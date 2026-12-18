@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26625441792
+ },
+ "m_Name": "CharactersSkinSetConfig",
+ "items": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17019
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17016
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17015
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17020
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17021
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17013
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17012
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17014
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17017
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17018
+  }
+ ]
+}

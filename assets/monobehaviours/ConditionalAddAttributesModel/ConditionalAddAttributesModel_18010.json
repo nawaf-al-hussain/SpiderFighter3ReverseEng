@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14847836160
+ },
+ "m_Name": "Wolverine_Beast_SuperArmorWhileUsingSkill",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "wolverine_beast_super_armor_while_using_skill",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "whileAnyAttributes": [
+  {
+   "name": "UsingSkill"
+  }
+ ],
+ "attributes": [
+  {
+   "name": "DontReactToHit"
+  }
+ ]
+}

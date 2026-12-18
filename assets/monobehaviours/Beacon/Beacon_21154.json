@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2995
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 166799081472
+ },
+ "m_Name": "",
+ "_beaconTransform": {
+  "m_FileID": 0,
+  "m_PathID": 7156
+ },
+ "_renderers": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 7187
+  }
+ ]
+}

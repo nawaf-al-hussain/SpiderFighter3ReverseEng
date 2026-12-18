@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "16_Enter_Sand_Island_Timeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -5658861429715054581
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5658825924498957554
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5659015053473797774
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5659050219447415185
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5658892846175738682
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5658773561194880074
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5658786362422324620
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5658875512781016977
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5658781355221031073
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5658850068061049638
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

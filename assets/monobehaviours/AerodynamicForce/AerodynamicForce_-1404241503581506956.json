@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -1404119989031075429
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 2804880092163997696
+ },
+ "m_Name": "",
+ "MaxForvardForce": 0.0,
+ "MaxUpForce": -14000.0,
+ "MaxSpeed": 83.0
+}

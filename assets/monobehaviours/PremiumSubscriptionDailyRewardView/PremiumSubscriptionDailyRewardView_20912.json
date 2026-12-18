@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4011
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 102206799872
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_rewardsRoot": {
+  "m_FileID": 0,
+  "m_PathID": 21002
+ },
+ "_timer": {
+  "text": {
+   "m_FileID": 0,
+   "m_PathID": 23665
+  },
+  "pattern": "",
+  "frase": {
+   "mTerm": "",
+   "mRTL_IgnoreArabicFix": 0,
+   "mRTL_MaxLineLength": 0,
+   "mRTL_ConvertNumbers": 0,
+   "m_DontLocalizeParameters": 0
+  }
+ },
+ "_closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 22306
+ },
+ "_collectButton": {
+  "m_FileID": 0,
+  "m_PathID": 21048
+ },
+ "_timerButton": {
+  "m_FileID": 0,
+  "m_PathID": 24261
+ }
+}

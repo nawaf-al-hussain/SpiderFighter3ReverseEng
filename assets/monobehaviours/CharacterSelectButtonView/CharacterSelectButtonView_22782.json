@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4611
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 158309810176
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "selectButton": {
+  "m_FileID": 0,
+  "m_PathID": 20450
+ },
+ "icon": {
+  "m_FileID": 0,
+  "m_PathID": 20720
+ },
+ "selectedImages": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 4499
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6952
+  }
+ ],
+ "notObtainetMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 80
+ },
+ "dnaProgressView": {
+  "m_FileID": 0,
+  "m_PathID": 23132
+ },
+ "upgradeIndicator": {
+  "m_FileID": 0,
+  "m_PathID": 4724
+ },
+ "unavailableIndicator": {
+  "m_FileID": 0,
+  "m_PathID": 2764
+ },
+ "unavailableIndicatorImage": {
+  "m_FileID": 0,
+  "m_PathID": 20708
+ },
+ "health": {
+  "m_FileID": 0,
+  "m_PathID": 20598
+ }
+}

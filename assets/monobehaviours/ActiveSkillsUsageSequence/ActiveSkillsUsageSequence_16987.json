@@ -1,0 +1,432 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 85916123136
+ },
+ "m_Name": "ActiveSkillsUsageSequence Spider",
+ "skillsExecutionOrderByFamily": [
+  {
+   "SkillFamily": 1,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17692
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17694
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17644
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17640
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17666
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17663
+    }
+   ]
+  },
+  {
+   "SkillFamily": 6,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17712
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17692
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17694
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17691
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17710
+    }
+   ]
+  },
+  {
+   "SkillFamily": 3,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17669
+    }
+   ]
+  },
+  {
+   "SkillFamily": 2,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17699
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17209
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17208
+    }
+   ]
+  },
+  {
+   "SkillFamily": 4,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17701
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17702
+    }
+   ]
+  },
+  {
+   "SkillFamily": 8,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17216
+    }
+   ]
+  },
+  {
+   "SkillFamily": 9,
+   "randomSequence": [],
+   "sequence": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17215
+    }
+   ]
+  }
+ ],
+ "skillRunsAsSequence": [
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17640
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17691
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17644
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17208
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17666
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17663
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17640
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17663
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17640
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17666
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17640
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17696
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17640
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17698
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17640
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17691
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17640
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17707
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17640
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17712
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17710
+    }
+   ]
+  }
+ ],
+ "skillInterruptors": [
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17644
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17209
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17208
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17663
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17209
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17208
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17691
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17699
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17669
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17681
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17666
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17209
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17208
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17691
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17699
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17669
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17681
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17212
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17712
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17701
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17710
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17712
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17692
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17694
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17691
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17712
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17692
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17694
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17685
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17701
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17208
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17701
+    }
+   ]
+  },
+  {
+   "skill": {
+    "m_FileID": 0,
+    "m_PathID": 17710
+   },
+   "nextAvailableSkills": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 17692
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 17694
+    }
+   ]
+  }
+ ]
+}

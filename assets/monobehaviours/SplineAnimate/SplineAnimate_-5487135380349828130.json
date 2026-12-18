@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -5487076514172111826
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -520431157771239424
+ },
+ "m_Name": "",
+ "m_Target": {
+  "m_FileID": 0,
+  "m_PathID": -5487227047524440306
+ },
+ "m_PlayOnAwake": 0,
+ "m_LoopMode": 0,
+ "m_Method": 1,
+ "m_Duration": 1.846983551979065,
+ "m_MaxSpeed": 22.10311508178711,
+ "m_EasingMode": 0,
+ "m_AlignmentMode": 2,
+ "m_ObjectForwardAxis": 2,
+ "m_ObjectUpAxis": 1,
+ "m_StartOffset": 0.0
+}

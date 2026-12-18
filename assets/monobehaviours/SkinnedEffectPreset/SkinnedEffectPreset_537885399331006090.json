@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5533716534926508032
+ },
+ "m_Name": "PFX_Skinned_Spider_BND_Fatality_Wave",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 5501126109642055973
+ },
+ "effectPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_default"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 5501126109642055973
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_whitegold"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -3314227330853884755
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_zergkiller"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -298810774921501947
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "spider_bnd_insectkiller"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -298810774921501947
+   }
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 79456894976
+ },
+ "m_Name": "WorldSpaceIndicatorConfig",
+ "items": [
+  {
+   "id": "Bubble",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 25694
+   },
+   "offset": {
+    "x": -0.6000000238418579,
+    "y": 1.899999976158142,
+    "z": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "PunchHydrant",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 20183
+   },
+   "offset": {
+    "x": 0.0,
+    "y": 1.2000000476837158,
+    "z": 0.0
+   },
+   "scale": {
+    "x": 0.5,
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "PunchCrystal",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 20183
+   },
+   "offset": {
+    "x": 0.0,
+    "y": 2.944000005722046,
+    "z": 0.0
+   },
+   "scale": {
+    "x": 0.699999988079071,
+    "y": 0.699999988079071,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "PunchHittableDummy",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 20183
+   },
+   "offset": {
+    "x": 0.0,
+    "y": 1.0,
+    "z": 0.0
+   },
+   "scale": {
+    "x": 0.5,
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "PunchWheelOfFortune",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 20183
+   },
+   "offset": {
+    "x": 0.0,
+    "y": 0.699999988079071,
+    "z": 0.0
+   },
+   "scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "id": "TargetLockHittableDummy",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 21714
+   },
+   "offset": {
+    "x": 0.0,
+    "y": 0.5529999732971191,
+    "z": 0.0
+   },
+   "scale": {
+    "x": 0.2857142984867096,
+    "y": 0.2857142984867096,
+    "z": 0.5714284777641296
+   }
+  },
+  {
+   "id": "TargetLockHydrant",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 21714
+   },
+   "offset": {
+    "x": 0.0,
+    "y": 0.7289999723434448,
+    "z": 0.0
+   },
+   "scale": {
+    "x": 0.5,
+    "y": 0.5,
+    "z": 0.5714284777641296
+   }
+  }
+ ]
+}

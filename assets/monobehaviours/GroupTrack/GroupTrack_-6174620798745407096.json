@@ -1,0 +1,94 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Queens",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -6174585576581555427
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174709399008306085
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174634136992229868
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174466185692613730
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174708539480004702
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174670205025098567
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174660615560679300
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174654299550340816
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174550732101053727
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174679147718868982
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174538164592917439
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174709678460426897
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174474215390372253
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174646367927127115
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174479061625081288
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174467620080572308
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

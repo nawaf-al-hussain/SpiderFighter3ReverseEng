@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5602
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 34024194048
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16338
+ },
+ "progressLabel": {
+  "m_FileID": 0,
+  "m_PathID": 20290
+ },
+ "progressLabelParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 20302
+ },
+ "unitNameLabel": {
+  "m_FileID": 0,
+  "m_PathID": 22205
+ },
+ "unitImage": {
+  "m_FileID": 0,
+  "m_PathID": 23923
+ },
+ "health": {
+  "m_FileID": 0,
+  "m_PathID": 22014
+ },
+ "decimalsAfter": 5.0,
+ "rootPopup": {
+  "m_FileID": 0,
+  "m_PathID": 6925
+ }
+}

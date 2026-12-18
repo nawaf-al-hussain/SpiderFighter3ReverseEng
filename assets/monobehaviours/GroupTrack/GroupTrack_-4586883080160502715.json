@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Odometer",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -4586816624296274349
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4586636878542683680
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4586754488893669097
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4586822559023761581
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4586899727893574813
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4586722842597962752
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4586746584440153983
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

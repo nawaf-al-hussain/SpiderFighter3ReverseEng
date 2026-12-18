@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "03_07_End_Third_Mission_ColoredTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1193597110532835396
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1193606718082145243
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1193551038468769426
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1193634754727970240
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1193485729505948820
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

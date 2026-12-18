@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8678971554561770399
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1494756771787440128
+ },
+ "m_Name": "",
+ "_movePlayerToSpawnPoint": 1,
+ "_disableTurnPlayerToMission": 1,
+ "_isOnPillar": 0
+}

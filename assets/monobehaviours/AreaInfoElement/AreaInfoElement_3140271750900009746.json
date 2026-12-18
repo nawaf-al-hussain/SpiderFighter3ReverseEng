@@ -1,0 +1,73 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3140370386493366131
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -609827121426071552
+ },
+ "m_Name": "",
+ "mode": 0,
+ "readyColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "completedColor": {
+  "r": 0.2549019753932953,
+  "g": 0.30588236451148987,
+  "b": 0.7098039388656616,
+  "a": 1.0
+ },
+ "indicatorIcon": {
+  "m_FileID": 0,
+  "m_PathID": 3140291874843607182
+ },
+ "label": {
+  "m_FileID": 0,
+  "m_PathID": 3140369453941314519
+ },
+ "labelLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 3140356174863768509
+ },
+ "progressBarFill": {
+  "m_FileID": 0,
+  "m_PathID": 3140162618880738939
+ },
+ "counter": {
+  "m_FileID": 0,
+  "m_PathID": 3140228029972152379
+ },
+ "readyRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3140240836725199475
+ },
+ "completedRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3140325890497555551
+ },
+ "simpleCountRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3140212287256379469
+ },
+ "textRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3140181655375939492
+ },
+ "textLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 3140141442213163548
+ },
+ "background": {
+  "m_FileID": 0,
+  "m_PathID": 3140175172656294679
+ },
+ "simpleCountLabel": {
+  "m_FileID": 0,
+  "m_PathID": 3140205319062167030
+ }
+}

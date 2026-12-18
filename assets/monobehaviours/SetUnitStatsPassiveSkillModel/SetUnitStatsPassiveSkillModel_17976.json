@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 34242297856
+ },
+ "m_Name": "BrassKnucklesStillNotEnoughTime",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "spider_gadget_brass_knuckles_still_not_enough_time",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "stats": [
+  {
+   "operation": 0,
+   "stat": {
+    "name": "GADGET_BRASS_KNUCKLES_COOLDOWN_DECREASE",
+    "value": 5.0
+   }
+  }
+ ]
+}

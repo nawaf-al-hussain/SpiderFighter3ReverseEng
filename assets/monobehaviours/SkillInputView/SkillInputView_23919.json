@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4239
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 49610227712
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "inputButton": {
+  "m_FileID": 0,
+  "m_PathID": 23863
+ },
+ "defaultRoot": {
+  "m_FileID": 0,
+  "m_PathID": 20642
+ },
+ "cooldownRoot": {
+  "m_FileID": 0,
+  "m_PathID": 22818
+ },
+ "chargeRoot": {
+  "m_FileID": 0,
+  "m_PathID": 21625
+ },
+ "ultimatePanel": {
+  "m_FileID": 0,
+  "m_PathID": 23496
+ },
+ "passiveCooldownPanel": {
+  "m_FileID": 0,
+  "m_PathID": 20386
+ },
+ "improvementRoot": {
+  "m_FileID": 0,
+  "m_PathID": 20276
+ },
+ "adRoot": {
+  "m_FileID": 0,
+  "m_PathID": 24989
+ },
+ "iconImage": {
+  "m_FileID": 0,
+  "m_PathID": 23413
+ }
+}

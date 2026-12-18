@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -8723793533390839923
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5733318371122872320
+ },
+ "m_Name": "",
+ "m_Events": {
+  "m_Signals": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  ],
+  "m_Events": [
+   {
+    "m_PersistentCalls": {
+     "m_Calls": []
+    }
+   }
+  ]
+ }
+}

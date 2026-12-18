@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6388
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 85412806656
+ },
+ "m_Name": "",
+ "audioSource": {
+  "m_FileID": 0,
+  "m_PathID": 7244
+ },
+ "audioMixer": {
+  "m_FileID": 0,
+  "m_PathID": 1713
+ },
+ "musicVolumeParameters": [
+  "MusicVolume",
+  "CutsceneMusicVolume"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6805215059105285260
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3807851031983816704
+ },
+ "m_Name": "",
+ "animator": {
+  "m_FileID": 0,
+  "m_PathID": 6805097975010054363
+ },
+ "boneSettings": [],
+ "switchToSpecialIdleDelay": 2.0,
+ "inSpecialIdleDuration": 2.0,
+ "isHumanoid": 1,
+ "boneEntries": [],
+ "fallbackBoneToRoot": 0,
+ "selectSkinMeshSet": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 6805090710582891532
+  }
+ ],
+ "skinEquipmentSet": [],
+ "elementContainers": [],
+ "modules": [],
+ "references": {
+  "version": 2,
+  "RefIds": []
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 172620775424
+ },
+ "m_Name": "SandmanSandBoltPoolableElementPreset",
+ "defaultPoolableElementId": {
+  "value": "Sandman_projectile"
+ },
+ "poolableElementPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "sandman_air"
+   },
+   "PoolableElementId": {
+    "value": "Sandman_projectile_air"
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_lava"
+   },
+   "PoolableElementId": {
+    "value": "Sandman_projectile_lava"
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_water"
+   },
+   "PoolableElementId": {
+    "value": "Sandman_projectile_water"
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_gold"
+   },
+   "PoolableElementId": {
+    "value": "Sandman_projectile"
+   }
+  }
+ ]
+}

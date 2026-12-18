@@ -1,0 +1,83 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 103129546752
+ },
+ "m_Name": "DamageColliderSpawnerActiveSkill",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "SandmanTakingDamageActiveSkill",
+ "skillFamily": 1,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 6,
+ "useButtonTrigger": 0,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "extraSearchConfigs": [],
+ "spherePosition": {
+  "x": 0.6000000238418579,
+  "y": 1.5,
+  "z": 0.8999999761581421
+ },
+ "radius": 0.30000001192092896,
+ "isMovedFromStartPosition": 1,
+ "startPosition": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "moveDuration": 2.0,
+ "isScaledFromStartRadius": 1,
+ "startRadius": 0.0,
+ "scaleDuration": 2.0,
+ "takeDamageTriggerInfo": {
+  "parameterName": "Hit",
+  "parameterValue": 90
+ },
+ "standUpAnimationTriggerInfo": {
+  "parameterName": "Hit",
+  "parameterValue": 93
+ },
+ "takingDamageTriggerInfo": {
+  "parameterName": "Defend",
+  "parameterValue": 0
+ },
+ "hasTakingDamageAnimation": 0,
+ "CameraFolowBone": 18,
+ "HealthChanged": 2500,
+ "Duration": 8.0,
+ "TargetBoneName": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.r/arm_stretch.r/forearm_stretch.r/hand.r/c_middle1.r",
+ "TargetBoneOffset": {
+  "x": 3.0,
+  "y": -0.5,
+  "z": 0.0
+ }
+}

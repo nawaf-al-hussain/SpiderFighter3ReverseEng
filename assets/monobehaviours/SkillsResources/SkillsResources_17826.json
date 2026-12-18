@@ -1,0 +1,79 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 80094429184
+ },
+ "m_Name": "ActiveSkillsResources Deadpool",
+ "resourcesList": [
+  {
+   "skillFamily": 1,
+   "defaultIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1537
+   },
+   "skillIconOverrides": []
+  },
+  {
+   "skillFamily": 2,
+   "defaultIcon": {
+    "m_FileID": 0,
+    "m_PathID": 981
+   },
+   "skillIconOverrides": []
+  },
+  {
+   "skillFamily": 3,
+   "defaultIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1264
+   },
+   "skillIconOverrides": []
+  },
+  {
+   "skillFamily": 4,
+   "defaultIcon": {
+    "m_FileID": 0,
+    "m_PathID": 875
+   },
+   "skillIconOverrides": []
+  },
+  {
+   "skillFamily": 5,
+   "defaultIcon": {
+    "m_FileID": 0,
+    "m_PathID": 858
+   },
+   "skillIconOverrides": []
+  },
+  {
+   "skillFamily": 6,
+   "defaultIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1008
+   },
+   "skillIconOverrides": []
+  },
+  {
+   "skillFamily": 8,
+   "defaultIcon": {
+    "m_FileID": 0,
+    "m_PathID": 800
+   },
+   "skillIconOverrides": []
+  },
+  {
+   "skillFamily": 9,
+   "defaultIcon": {
+    "m_FileID": 0,
+    "m_PathID": 1004
+   },
+   "skillIconOverrides": []
+  }
+ ],
+ "improvementList": []
+}

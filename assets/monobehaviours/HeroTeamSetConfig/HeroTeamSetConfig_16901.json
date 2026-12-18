@@ -1,0 +1,155 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 110863843328
+ },
+ "m_Name": "HeroTeamSetConfig",
+ "heroes": [
+  {
+   "characterId": {
+    "value": "Spider"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18333
+    },
+    "useCharacterSkin": 1
+   }
+  },
+  {
+   "characterId": {
+    "value": "IronMan"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18330
+    },
+    "useCharacterSkin": 1
+   }
+  },
+  {
+   "characterId": {
+    "value": "Hulk"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18329
+    },
+    "useCharacterSkin": 1
+   }
+  },
+  {
+   "characterId": {
+    "value": "Deadpool"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18327
+    },
+    "useCharacterSkin": 1
+   }
+  },
+  {
+   "characterId": {
+    "value": "Captain"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18326
+    },
+    "useCharacterSkin": 1
+   }
+  },
+  {
+   "characterId": {
+    "value": "Wolverine"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18336
+    },
+    "useCharacterSkin": 1
+   }
+  },
+  {
+   "characterId": {
+    "value": "Venom"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18335
+    },
+    "useCharacterSkin": 1
+   }
+  },
+  {
+   "characterId": {
+    "value": "HackerGirl"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18328
+    },
+    "useCharacterSkin": 1
+   }
+  },
+  {
+   "characterId": {
+    "value": "Sandman"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18331
+    },
+    "useCharacterSkin": 1
+   }
+  },
+  {
+   "characterId": {
+    "value": "Spider_BND"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18334
+    },
+    "useCharacterSkin": 1
+   }
+  }
+ ],
+ "spawnVariantType": 4
+}

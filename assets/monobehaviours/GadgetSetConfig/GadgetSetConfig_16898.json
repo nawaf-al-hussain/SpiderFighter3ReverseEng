@@ -1,0 +1,110 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 48905584640
+ },
+ "m_Name": "GadgetSetConfig",
+ "items": [
+  {
+   "id": "SpiderGadgetWebShot",
+   "familyId": "ActiveGadget",
+   "characterIds": [
+    {
+     "value": "Spider"
+    }
+   ],
+   "defaultSkills": [
+    {
+     "value": "Spider_Gadget_WebShot_Shot"
+    }
+   ],
+   "isLevelDotVisible": 1
+  },
+  {
+   "id": "SpiderGadgetStunTurret",
+   "familyId": "ActiveGadget",
+   "characterIds": [
+    {
+     "value": "Spider"
+    }
+   ],
+   "defaultSkills": [
+    {
+     "value": "Spider_Gadget_StunTurret_Spawn"
+    }
+   ],
+   "isLevelDotVisible": 1
+  },
+  {
+   "id": "SpiderGadgetBrassKnuckles",
+   "familyId": "PassiveGadget",
+   "characterIds": [
+    {
+     "value": "Spider"
+    },
+    {
+     "value": "Spider_BND"
+    },
+    {
+     "value": "Hulk"
+    }
+   ],
+   "defaultSkills": [
+    {
+     "value": "Spider_Gadget_Brass_Knuckles"
+    }
+   ],
+   "isLevelDotVisible": 1
+  },
+  {
+   "id": "IronGadgetEnergeticShield",
+   "familyId": "PassiveGadget",
+   "characterIds": [
+    {
+     "value": "IronMan"
+    }
+   ],
+   "defaultSkills": [
+    {
+     "value": "Iron_Gadget_EnergeticShield_Shield"
+    }
+   ],
+   "isLevelDotVisible": 1
+  },
+  {
+   "id": "IronGadgetFireflyDrone",
+   "familyId": "PassiveGadget",
+   "characterIds": [
+    {
+     "value": "IronMan"
+    }
+   ],
+   "defaultSkills": [
+    {
+     "value": "Iron_Gadget_FireflyDrone"
+    }
+   ],
+   "isLevelDotVisible": 1
+  },
+  {
+   "id": "SandmanGadgetCloneBooster",
+   "familyId": "PassiveGadget",
+   "characterIds": [
+    {
+     "value": "Sandman"
+    }
+   ],
+   "defaultSkills": [
+    {
+     "value": "Sandman_Gadget_Clone_Booster"
+    }
+   ],
+   "isLevelDotVisible": 0
+  }
+ ]
+}

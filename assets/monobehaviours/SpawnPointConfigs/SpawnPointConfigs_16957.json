@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 112726114304
+ },
+ "m_Name": "TowerHeroes_Player_SpawnPointConfigs",
+ "points": [
+  {
+   "id": "HeroTower_Enter",
+   "position": {
+    "x": 168.7100067138672,
+    "y": 136.6999969482422,
+    "z": -190.32000732421875
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  }
+ ]
+}

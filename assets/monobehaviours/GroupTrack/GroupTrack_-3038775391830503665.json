@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Camera",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -3038720738733926067
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038684537215421759
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038585317341938756
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038719896158066742
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038667529858443824
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038634335578336522
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038628106795743651
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038554748719644615
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038700442138586926
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

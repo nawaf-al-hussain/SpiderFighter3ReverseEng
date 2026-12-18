@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -8559021187948042458
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -993125752012537856
+ },
+ "m_Name": "",
+ "enterActions": {
+  "m_FileID": 3,
+  "m_PathID": 2773106369239570620
+ },
+ "exitActions": {
+  "m_FileID": 3,
+  "m_PathID": 788401525957124579
+ }
+}

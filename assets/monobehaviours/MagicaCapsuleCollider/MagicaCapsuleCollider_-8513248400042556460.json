@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -8513285506827219810
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -8522425302192750592
+ },
+ "m_Name": "",
+ "center": {
+  "x": 0.0,
+  "y": 0.20999999344348907,
+  "z": 0.0
+ },
+ "size": {
+  "x": 0.10300000011920929,
+  "y": 0.09099999815225601,
+  "z": 0.5130000114440918
+ },
+ "direction": 1,
+ "radiusSeparation": 1,
+ "alignedOnCenter": 1
+}

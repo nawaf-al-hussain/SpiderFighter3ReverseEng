@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4809
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 70296535040
+ },
+ "m_Name": "",
+ "encounterNewTimer": {
+  "m_FileID": 0,
+  "m_PathID": 24426
+ },
+ "encounterSkipTimer": {
+  "m_FileID": 0,
+  "m_PathID": 21165
+ }
+}

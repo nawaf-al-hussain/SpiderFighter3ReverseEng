@@ -1,0 +1,124 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36876320768
+ },
+ "m_Name": "SpawnCompanionByDamage",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "spawn_companions_by_damage",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "_companionModel": {
+  "lifetime": 15.0,
+  "attractivenessAsTarget": 1.0,
+  "preset": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "useCharacterSkin": 0
+ },
+ "_damageCompanionBoosters": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17937
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17941
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17948
+  }
+ ],
+ "_hpCompanionBoosters": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17943
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17945
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17934
+  }
+ ],
+ "_companionSkillEnergy": {
+  "m_FileID": 0,
+  "m_PathID": 17950
+ },
+ "_spawnOffset": 1.5,
+ "_spawnAngles": [
+  0,
+  60,
+  -60
+ ],
+ "_companionPreset": {
+  "defaultUnitPreset": {
+   "m_FileID": 0,
+   "m_PathID": 18319
+  },
+  "unitPresetsBySkin": [
+   {
+    "CharacterSkinId": {
+     "value": "sandman_air"
+    },
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18320
+    }
+   },
+   {
+    "CharacterSkinId": {
+     "value": "sandman_lava"
+    },
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18322
+    }
+   },
+   {
+    "CharacterSkinId": {
+     "value": "sandman_water"
+    },
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18323
+    }
+   },
+   {
+    "CharacterSkinId": {
+     "value": "sandman_gold"
+    },
+    "UnitPreset": {
+     "m_FileID": 0,
+     "m_PathID": 18321
+    }
+   }
+  ]
+ },
+ "_spawnEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 17615
+ },
+ "_damageThreshold": 4.0
+}

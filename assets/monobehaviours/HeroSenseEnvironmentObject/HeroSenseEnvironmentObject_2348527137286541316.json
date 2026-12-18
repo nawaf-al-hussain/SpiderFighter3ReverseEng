@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2348363999408507661
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -3014906286518042624
+ },
+ "m_Name": "",
+ "_highlightEffect": {
+  "m_FileID": 0,
+  "m_PathID": 2348452386037625117
+ },
+ "indicatorTypeId": {
+  "value": "Medkit"
+ }
+}

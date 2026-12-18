@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 88634032128
+ },
+ "m_Name": "Skin_Player_Sandman_Lava",
+ "skin": {
+  "m_AssetGUID": "7ace6a80fe6d5a748ae68e951dbaba77",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "defaultScale": {
+  "x": 0.550000011920929,
+  "y": 0.550000011920929,
+  "z": 0.550000011920929
+ }
+}

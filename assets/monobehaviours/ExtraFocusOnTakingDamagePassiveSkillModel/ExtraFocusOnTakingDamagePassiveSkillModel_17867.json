@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 167503724544
+ },
+ "m_Name": "ExtraFocusOnTakingDamage",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "extraFocusOnTakeDamage",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "hpToFocusConvertFactor": 1,
+ "SkinnedEffect": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

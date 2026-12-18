@@ -1,0 +1,79 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 112726114304
+ },
+ "m_Name": "SandArena_DestroyableObjects_SpawnPointConfigs",
+ "points": [
+  {
+   "id": "Hydrant_0",
+   "position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -4.0
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "Hydrant_1",
+   "position": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "Hydrant_2",
+   "position": {
+    "x": -20.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "Hydrant_3",
+   "position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -20.0
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "Hydrant_4",
+   "position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 20.0
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  }
+ ]
+}

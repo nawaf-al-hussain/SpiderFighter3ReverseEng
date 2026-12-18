@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 88634032128
+ },
+ "m_Name": "Civil_2",
+ "skin": {
+  "m_AssetGUID": "3f926dd9f629538419c030514043c681",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "defaultScale": {
+  "x": 0.8500000238418579,
+  "y": 0.8500000238418579,
+  "z": 0.8500000238418579
+ }
+}

@@ -1,0 +1,1116 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 101099503616
+ },
+ "m_Name": "EquipmentSetConfig",
+ "items": [
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "Spider"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.0,
+    "y": -0.25,
+    "z": -0.2939999997615814
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 0.7643043994903564,
+    "y": 0.6380810141563416,
+    "z": 0.699999988079071
+   }
+  },
+  {
+   "_id": "BrassKnuckleLeft",
+   "_unitId": {
+    "value": ""
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "BrassKnuckle"
+   },
+   "_bone": 17,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "_id": "BrassKnuckleRight",
+   "_unitId": {
+    "value": ""
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "BrassKnuckle"
+   },
+   "_bone": 18,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "_id": "BrassKnuckleLeft",
+   "_unitId": {
+    "value": "Hulk"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "BrassKnuckle"
+   },
+   "_bone": 17,
+   "_position": {
+    "x": 0.0,
+    "y": 0.20000000298023224,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 2.0,
+    "y": 2.0,
+    "z": 2.0
+   }
+  },
+  {
+   "_id": "BrassKnuckleRight",
+   "_unitId": {
+    "value": "Hulk"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "BrassKnuckle"
+   },
+   "_bone": 18,
+   "_position": {
+    "x": 0.0,
+    "y": 0.20000000298023224,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 2.0,
+    "y": 2.0,
+    "z": 2.0
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "IronMan"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.0,
+    "y": -0.2840000092983246,
+    "z": -0.2720000147819519
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 0.699999988079071,
+    "y": 0.699999988079071,
+    "z": 0.699999988079071
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "Hulk"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.0,
+    "y": -0.47200000286102295,
+    "z": -0.48399999737739563
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.2000000476837158,
+    "y": 1.2000000476837158,
+    "z": 1.2000000476837158
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "Venom"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.0,
+    "y": -0.6499999761581421,
+    "z": -0.6499999761581421
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.5,
+    "y": 1.5,
+    "z": 1.5
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "John"
+   },
+   "_skinId": {
+    "value": "deadpool_john"
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.2840000092983246,
+    "y": -0.26499998569488525,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": -90.0,
+    "y": 90.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 0.699999988079071,
+    "y": 0.699999988079071,
+    "z": 0.699999988079071
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "Captain"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.0,
+    "y": -0.3199999928474426,
+    "z": -0.2800000011920929
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 0.699999988079071,
+    "y": 0.699999988079071,
+    "z": 0.699999988079071
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "Wolverine"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.0,
+    "y": -0.30000001192092896,
+    "z": -0.30000001192092896
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 0.699999988079071,
+    "y": 0.699999988079071,
+    "z": 0.699999988079071
+   }
+  },
+  {
+   "_id": "Wolverine_Claws_FX_Left",
+   "_unitId": {
+    "value": "Wolverine"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Wolverine_Claws_FX"
+   },
+   "_bone": 17,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": -90.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 2.5,
+    "y": 2.5,
+    "z": 2.5
+   }
+  },
+  {
+   "_id": "Wolverine_Claws_FX_Left",
+   "_unitId": {
+    "value": "WolverineCompanion"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Wolverine_Claws_FX"
+   },
+   "_bone": 17,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": -90.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 2.5,
+    "y": 2.5,
+    "z": 2.5
+   }
+  },
+  {
+   "_id": "Wolverine_Claws_FX_Right",
+   "_unitId": {
+    "value": "Wolverine"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Wolverine_Claws_FX"
+   },
+   "_bone": 18,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": -90.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 2.5,
+    "y": 2.5,
+    "z": 2.5
+   }
+  },
+  {
+   "_id": "Wolverine_Claws_FX_Right",
+   "_unitId": {
+    "value": "WolverineCompanion"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Wolverine_Claws_FX"
+   },
+   "_bone": 18,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": -90.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 2.5,
+    "y": 2.5,
+    "z": 2.5
+   }
+  },
+  {
+   "_id": "Wolverine_BloodSphere_FX",
+   "_unitId": {
+    "value": "Wolverine"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Wolverine_BloodSphere"
+   },
+   "_bone": 0,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "_id": "Wolverine_BloodSphere_FX",
+   "_unitId": {
+    "value": "WolverineCompanion"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Wolverine_BloodSphere"
+   },
+   "_bone": 0,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "Deadpool"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.0,
+    "y": -0.3149999976158142,
+    "z": -0.2750000059604645
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 0.699999988079071,
+    "y": 0.699999988079071,
+    "z": 0.699999988079071
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "Deadpool"
+   },
+   "_skinId": {
+    "value": "deadpool_john"
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.2840000092983246,
+    "y": -0.26499998569488525,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": -90.0,
+    "y": 90.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 0.699999988079071,
+    "y": 0.699999988079071,
+    "z": 0.699999988079071
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "HackerGirl"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.0,
+    "y": -0.1860000044107437,
+    "z": -0.38999998569488525
+   },
+   "_rotation": {
+    "x": 11.670000076293945,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 0.800000011920929,
+    "y": 0.6000000238418579,
+    "z": 0.6600000262260437
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "Sandman"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.0,
+    "y": -0.6399999856948853,
+    "z": -0.7799999713897705
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.75,
+    "y": 1.5499999523162842,
+    "z": 1.649999976158142
+   }
+  },
+  {
+   "_id": "OnePunchLeft",
+   "_unitId": {
+    "value": ""
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "OnePunch"
+   },
+   "_bone": 17,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "_id": "OnePunchRight",
+   "_unitId": {
+    "value": ""
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "OnePunch"
+   },
+   "_bone": 18,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "_id": "SpeedsterLeft",
+   "_unitId": {
+    "value": ""
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "OnePunch"
+   },
+   "_bone": 5,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "_id": "SpeedsterRight",
+   "_unitId": {
+    "value": ""
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "OnePunch"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "Spider"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.2199999988079071,
+    "y": 0.009999999776482582,
+    "z": 0.6299999952316284
+   },
+   "_rotation": {
+    "x": -197.1999969482422,
+    "y": -94.0,
+    "z": 102.5
+   },
+   "_scale": {
+    "x": 0.800000011920929,
+    "y": 0.800000011920929,
+    "z": 0.800000011920929
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "IronMan"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.6700000166893005,
+    "y": 0.01600000075995922,
+    "z": -0.1899999976158142
+   },
+   "_rotation": {
+    "x": -204.25999450683594,
+    "y": 179.22999572753906,
+    "z": 101.69000244140625
+   },
+   "_scale": {
+    "x": 0.800000011920929,
+    "y": 0.800000011920929,
+    "z": 0.800000011920929
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "Hulk"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.6299999952316284,
+    "y": 0.12999999523162842,
+    "z": -0.28999999165534973
+   },
+   "_rotation": {
+    "x": 26.040000915527344,
+    "y": -3.8399999141693115,
+    "z": 278.5
+   },
+   "_scale": {
+    "x": 0.8999999761581421,
+    "y": 0.8999999761581421,
+    "z": 0.8999999761581421
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "Deadpool"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.6700000166893005,
+    "y": 0.01600000075995922,
+    "z": -0.1899999976158142
+   },
+   "_rotation": {
+    "x": -204.25999450683594,
+    "y": 179.22999572753906,
+    "z": 101.69000244140625
+   },
+   "_scale": {
+    "x": 0.800000011920929,
+    "y": 0.800000011920929,
+    "z": 0.800000011920929
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "Deadpool"
+   },
+   "_skinId": {
+    "value": "deadpool_john"
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.1899999976158142,
+    "y": -0.10999999940395355,
+    "z": 0.7599999904632568
+   },
+   "_rotation": {
+    "x": 2.509999990463257,
+    "y": 91.41999816894531,
+    "z": 284.260009765625
+   },
+   "_scale": {
+    "x": 0.800000011920929,
+    "y": 0.800000011920929,
+    "z": 0.800000011920929
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "Captain"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.6700000166893005,
+    "y": 0.01600000075995922,
+    "z": -0.1899999976158142
+   },
+   "_rotation": {
+    "x": -204.25999450683594,
+    "y": 179.22999572753906,
+    "z": 101.69000244140625
+   },
+   "_scale": {
+    "x": 0.800000011920929,
+    "y": 0.800000011920929,
+    "z": 0.800000011920929
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "Wolverine"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.6700000166893005,
+    "y": 0.01600000075995922,
+    "z": -0.1899999976158142
+   },
+   "_rotation": {
+    "x": -204.25999450683594,
+    "y": 179.22999572753906,
+    "z": 101.69000244140625
+   },
+   "_scale": {
+    "x": 0.800000011920929,
+    "y": 0.800000011920929,
+    "z": 0.800000011920929
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "Wolverine"
+   },
+   "_skinId": {
+    "value": "wolverine_beast"
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.24799999594688416,
+    "y": 0.5040000081062317,
+    "z": -0.6669999957084656
+   },
+   "_rotation": {
+    "x": 79.39800262451172,
+    "y": -54.016998291015625,
+    "z": 285.52099609375
+   },
+   "_scale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "Sandman"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.8500000238418579,
+    "y": 0.20999999344348907,
+    "z": -0.3400000035762787
+   },
+   "_rotation": {
+    "x": 26.489999771118164,
+    "y": -1.159999966621399,
+    "z": 278.8999938964844
+   },
+   "_scale": {
+    "x": 1.100000023841858,
+    "y": 1.100000023841858,
+    "z": 1.100000023841858
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "Venom"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.6800000071525574,
+    "y": 0.1899999976158142,
+    "z": -0.25
+   },
+   "_rotation": {
+    "x": 28.579999923706055,
+    "y": -2.0,
+    "z": 276.7799987792969
+   },
+   "_scale": {
+    "x": 0.8999999761581421,
+    "y": 0.8999999761581421,
+    "z": 0.8999999761581421
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_unitId": {
+    "value": "Spider_BND"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "PizzaBag"
+   },
+   "_bone": 8,
+   "_position": {
+    "x": 0.0,
+    "y": -0.25,
+    "z": -0.2939999997615814
+   },
+   "_rotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "_scale": {
+    "x": 0.7643043994903564,
+    "y": 0.6380810141563416,
+    "z": 0.699999988079071
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_unitId": {
+    "value": "Spider_BND"
+   },
+   "_skinId": {
+    "value": ""
+   },
+   "_equipmentAssetId": {
+    "value": "Surfboard"
+   },
+   "_bone": 6,
+   "_position": {
+    "x": -0.2199999988079071,
+    "y": 0.009999999776482582,
+    "z": 0.6299999952316284
+   },
+   "_rotation": {
+    "x": -197.1999969482422,
+    "y": -94.0,
+    "z": 102.5
+   },
+   "_scale": {
+    "x": 0.800000011920929,
+    "y": 0.800000011920929,
+    "z": 0.800000011920929
+   }
+  }
+ ],
+ "equipmentAssets": [
+  {
+   "_id": "BrassKnuckle",
+   "_assetReference": {
+    "m_AssetGUID": "f3d48148dd6170f4396c540af2cc9237",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "OnePunch",
+   "_assetReference": {
+    "m_AssetGUID": "7056b0fa7f3634ed79b898b7429560e1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "PizzaBag",
+   "_assetReference": {
+    "m_AssetGUID": "17d2ff57842824622a5f4f32a1cea481",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_assetReference": {
+    "m_AssetGUID": "e0b7ed854da2e3949984c6b9d5234c26",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "Wolverine_BloodSphere",
+   "_assetReference": {
+    "m_AssetGUID": "895fd34a5ac23ec4b8bf17f9dbe1ab17",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "Wolverine_Claws_FX",
+   "_assetReference": {
+    "m_AssetGUID": "427663af13bfc894d8d249ac9e6c211e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "Wolverine_Claws_FX",
+   "_assetReference": {
+    "m_AssetGUID": "427663af13bfc894d8d249ac9e6c211e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "_id": "Surfboard",
+   "_assetReference": {
+    "m_AssetGUID": "e0b7ed854da2e3949984c6b9d5234c26",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Hologram",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -3038720738733926067
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038670179564793924
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038800935324525472
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038542030089871624
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038623570295509975
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038634952686207567
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038533099757112191
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038550751673678799
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038541606865756461
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3038607730294551734
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

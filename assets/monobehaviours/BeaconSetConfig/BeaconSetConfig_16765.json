@@ -1,0 +1,1137 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 169064005632
+ },
+ "m_Name": "BeaconSetConfig",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "_beaconConfigs": [
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": -0.0006013959646224976,
+      "value": -7.031485438346863e-06,
+      "inSlope": 4.727731227874756,
+      "outSlope": 4.727731227874756,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.08156412094831467
+     },
+     {
+      "time": 0.2951624095439911,
+      "value": 0.7821964621543884,
+      "inSlope": 0.828823983669281,
+      "outSlope": 0.828823983669281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.039433520287275314
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "Fight"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": -0.0006013959646224976,
+      "value": -7.031485438346863e-06,
+      "inSlope": 4.727731227874756,
+      "outSlope": 4.727731227874756,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.08156412094831467
+     },
+     {
+      "time": 0.2951624095439911,
+      "value": 0.7821964621543884,
+      "inSlope": 0.828823983669281,
+      "outSlope": 0.828823983669281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.039433520287275314
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "Encounter"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": -0.0006013959646224976,
+      "value": -7.031485438346863e-06,
+      "inSlope": 4.727731227874756,
+      "outSlope": 4.727731227874756,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.08156412094831467
+     },
+     {
+      "time": 0.2951624095439911,
+      "value": 0.7821964621543884,
+      "inSlope": 0.828823983669281,
+      "outSlope": 0.828823983669281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.039433520287275314
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "FiskCamp"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "Portal"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "SandManCrystalCamp"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "SkomorohBase"
+   }
+  },
+  {
+   "_minDistance": 150.0,
+   "_maxDistance": 300.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "SandManCrystalGlobalGoal"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "VenomBaseCampaign"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "VenomBase"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "SnowBaseCampaign"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "SnowBase"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "ValentineDay"
+   }
+  },
+  {
+   "_minDistance": 0.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 1.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "ChaseEnemyReachPoint"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "SandmanCrystalCampaign"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "PortalCampaign"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "NoirIndicator"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "BrandNewDayIndicator"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "HackerGirlMission"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "SandBase"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "LoveTriangle"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": -0.0006013959646224976,
+      "value": -7.031485438346863e-06,
+      "inSlope": 4.727731227874756,
+      "outSlope": 4.727731227874756,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.08156412094831467
+     },
+     {
+      "time": 0.2951624095439911,
+      "value": 0.7821964621543884,
+      "inSlope": 0.828823983669281,
+      "outSlope": 0.828823983669281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.039433520287275314
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "MicroActivity"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "FansFeelings"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": -0.0006013959646224976,
+      "value": -7.031485438346863e-06,
+      "inSlope": 4.727731227874756,
+      "outSlope": 4.727731227874756,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.08156412094831467
+     },
+     {
+      "time": 0.2951624095439911,
+      "value": 0.7821964621543884,
+      "inSlope": 0.828823983669281,
+      "outSlope": 0.828823983669281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.039433520287275314
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "BossGangBoss"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": -0.0006013959646224976,
+      "value": -7.031485438346863e-06,
+      "inSlope": 4.727731227874756,
+      "outSlope": 4.727731227874756,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.08156412094831467
+     },
+     {
+      "time": 0.2951624095439911,
+      "value": 0.7821964621543884,
+      "inSlope": 0.828823983669281,
+      "outSlope": 0.828823983669281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.039433520287275314
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "BossKingpin"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": -0.0006013959646224976,
+      "value": -7.031485438346863e-06,
+      "inSlope": 4.727731227874756,
+      "outSlope": 4.727731227874756,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.08156412094831467
+     },
+     {
+      "time": 0.2951624095439911,
+      "value": 0.7821964621543884,
+      "inSlope": 0.828823983669281,
+      "outSlope": 0.828823983669281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.039433520287275314
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "BossCatWoman"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": -0.0006013959646224976,
+      "value": -7.031485438346863e-06,
+      "inSlope": 4.727731227874756,
+      "outSlope": 4.727731227874756,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.08156412094831467
+     },
+     {
+      "time": 0.2951624095439911,
+      "value": 0.7821964621543884,
+      "inSlope": 0.828823983669281,
+      "outSlope": 0.828823983669281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.039433520287275314
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "BossRhino"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": -0.0006013959646224976,
+      "value": -7.031485438346863e-06,
+      "inSlope": 4.727731227874756,
+      "outSlope": 4.727731227874756,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.08156412094831467
+     },
+     {
+      "time": 0.2951624095439911,
+      "value": 0.7821964621543884,
+      "inSlope": 0.828823983669281,
+      "outSlope": 0.828823983669281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.039433520287275314
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "BossSandman"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": -0.0006013959646224976,
+      "value": -7.031485438346863e-06,
+      "inSlope": 4.727731227874756,
+      "outSlope": 4.727731227874756,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.08156412094831467
+     },
+     {
+      "time": 0.2951624095439911,
+      "value": 0.7821964621543884,
+      "inSlope": 0.828823983669281,
+      "outSlope": 0.828823983669281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.039433520287275314
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "BossVandal"
+   }
+  },
+  {
+   "_minDistance": 30.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "BrandNewDayPortal"
+   }
+  },
+  {
+   "_minDistance": 15.0,
+   "_maxDistance": 200.0,
+   "_minHeight": 0.0,
+   "_maxHeight": 200.0,
+   "_altitudeCurve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 2.0,
+      "outSlope": 2.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.0,
+      "outWeight": 0.0
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "indicatorTypeId": {
+    "value": "WolverineBeastIndicator"
+   }
+  }
+ ]
+}

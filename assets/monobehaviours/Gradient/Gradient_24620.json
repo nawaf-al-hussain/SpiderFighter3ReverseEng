@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2568
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5486149632
+ },
+ "m_Name": "",
+ "_gradientMode": 0,
+ "_gradientDir": 1,
+ "_overwriteAllColor": 0,
+ "_vertex1": {
+  "r": 1.0,
+  "g": 0.48235294222831726,
+  "b": 0.14901961386203766,
+  "a": 1.0
+ },
+ "_vertex2": {
+  "r": 1.0,
+  "g": 0.5529412031173706,
+  "b": 0.2666666805744171,
+  "a": 1.0
+ }
+}

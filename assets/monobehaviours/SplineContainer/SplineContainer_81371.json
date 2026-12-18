@@ -1,0 +1,142 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 9748
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 149283667968
+ },
+ "m_Name": "",
+ "m_Spline": {
+  "m_EditModeType": 1,
+  "m_Knots": [],
+  "m_MetaData": [],
+  "m_Closed": 0,
+  "m_IntData": {
+   "m_Data": []
+  },
+  "m_FloatData": {
+   "m_Data": []
+  },
+  "m_Float4Data": {
+   "m_Data": []
+  },
+  "m_ObjectData": {
+   "m_Data": []
+  }
+ },
+ "m_Splines": [
+  {
+   "m_EditModeType": 1,
+   "m_Knots": [
+    {
+     "Position": {
+      "x": -0.029998779296875,
+      "y": 0.0,
+      "z": 0.0200042724609375
+     },
+     "TangentIn": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -1.7926967144012451
+     },
+     "TangentOut": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 1.7926967144012451
+     },
+     "Rotation": {
+      "value": {
+       "x": 0.0,
+       "y": 0.6626200675964355,
+       "z": 0.0,
+       "w": 0.7489557266235352
+      }
+     }
+    },
+    {
+     "Position": {
+      "x": 8.8800048828125,
+      "y": 0.0,
+      "z": 2.029998779296875
+     },
+     "TangentIn": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -3.013777256011963
+     },
+     "TangentOut": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 3.013777256011963
+     },
+     "Rotation": {
+      "value": {
+       "x": 0.0,
+       "y": 0.5808724164962769,
+       "z": 0.0,
+       "w": 0.8139946460723877
+      }
+     }
+    },
+    {
+     "Position": {
+      "x": 17.55999755859375,
+      "y": 0.0,
+      "z": 6.599998474121094
+     },
+     "TangentIn": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.836000919342041
+     },
+     "TangentOut": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.836000919342041
+     },
+     "Rotation": {
+      "value": {
+       "x": 0.0,
+       "y": 0.4482826292514801,
+       "z": 0.0,
+       "w": 0.8938918709754944
+      }
+     }
+    }
+   ],
+   "m_MetaData": [
+    {
+     "Mode": 3,
+     "Tension": 0.5
+    },
+    {
+     "Mode": 2,
+     "Tension": 0.5
+    },
+    {
+     "Mode": 2,
+     "Tension": 0.5
+    }
+   ],
+   "m_Closed": 0,
+   "m_IntData": {
+    "m_Data": []
+   },
+   "m_FloatData": {
+    "m_Data": []
+   },
+   "m_Float4Data": {
+    "m_Data": []
+   },
+   "m_ObjectData": {
+    "m_Data": []
+   }
+  }
+ ],
+ "m_Knots": {
+  "m_KnotsLink": []
+ }
+}

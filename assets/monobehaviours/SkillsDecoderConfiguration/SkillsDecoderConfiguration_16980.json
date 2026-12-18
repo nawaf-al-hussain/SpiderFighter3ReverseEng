@@ -1,0 +1,163 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "Wolverine Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "WolverineEvasion"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17802
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "WolverineThroughShields"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 18015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "WolverineLifesteal"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 18008
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "WolverineHealthBoost"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 18014
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "WolverineFuryWhirlwind"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17805
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "WolverinePowerStrike"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17814
+      }
+     ],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17838
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "WolverineElectricClaws"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 18013
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "WolverinePiercingClaws"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 18012
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "WolverineFatality"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17820
+      }
+     ],
+     "passiveSkills": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "Cutscene_choise_two_girlTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -1243407944628750974
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1243424541903761710
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1243458462777120337
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1243529658124506590
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1243534358827135376
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1243320233261343630
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1243415260107143141
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1243286420165850560
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

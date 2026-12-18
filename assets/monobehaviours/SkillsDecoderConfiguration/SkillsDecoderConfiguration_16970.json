@@ -1,0 +1,110 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "FireflyDrone Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "Iron_Gadget_FireflyDrone"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17678
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Iron_Gadget_FireflyDrone_MoreDrones"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17893
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Iron_Gadget_FireflyDrone_MoreDamage"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17892
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Iron_Gadget_FireflyDrone_EvenMoreDrones"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17891
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Iron_Gadget_FireflyDrone_EvenMoreDamage"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17890
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Iron_Gadget_FireflyDrone_RocketShot"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17894
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

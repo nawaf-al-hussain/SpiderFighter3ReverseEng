@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 103045660672
+ },
+ "m_Name": "TryHeroSetConfig",
+ "items": [
+  {
+   "tryHeroId": "IronMALaser",
+   "temporaryCharacterContent": {
+    "characterId": {
+     "value": "IronMan"
+    },
+    "level": 0,
+    "duration": 90.0
+   },
+   "temporarySkillsContent": [
+    {
+     "skillId": {
+      "value": "IronLaser"
+     },
+     "level": 1
+    }
+   ]
+  },
+  {
+   "tryHeroId": "HulkMADust",
+   "temporaryCharacterContent": {
+    "characterId": {
+     "value": "Hulk"
+    },
+    "level": 0,
+    "duration": 90.0
+   },
+   "temporarySkillsContent": [
+    {
+     "skillId": {
+      "value": "Hulk_ThrowGroundDust"
+     },
+     "level": 1
+    }
+   ]
+  }
+ ]
+}

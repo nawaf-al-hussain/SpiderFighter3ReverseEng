@@ -1,0 +1,172 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6484
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 124252061696
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16526
+ },
+ "rootForVisual": {
+  "m_FileID": 0,
+  "m_PathID": 13172
+ },
+ "backgroundFrameImage": {
+  "m_FileID": 0,
+  "m_PathID": 23878
+ },
+ "titleImage": {
+  "m_FileID": 0,
+  "m_PathID": 24361
+ },
+ "titleLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 22927
+ },
+ "titleText": {
+  "m_FileID": 0,
+  "m_PathID": 24127
+ },
+ "rootForDescription": {
+  "m_FileID": 0,
+  "m_PathID": 16234
+ },
+ "promoPremiumDescriptionItemPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 21757
+ },
+ "closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 23009
+ },
+ "buyButton": {
+  "m_FileID": 0,
+  "m_PathID": 20611
+ },
+ "priceView": {
+  "m_FileID": 0,
+  "m_PathID": 23356
+ },
+ "decors": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 6519
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3777
+  }
+ ],
+ "rootForOverlayVisual": {
+  "m_FileID": 0,
+  "m_PathID": 13761
+ },
+ "sparkleTransform": {
+  "m_FileID": 0,
+  "m_PathID": 15428
+ },
+ "sparkleConfig": {
+  "startOffset": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "startDelay": 0.0,
+  "durationToEndPosition": 1.0,
+  "durationToStartPosition": 0.0,
+  "endPosition": {
+   "x": 700.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "endDelay": 1.600000023841858,
+  "ease": 1,
+  "loop": -1
+ },
+ "videoPlayer": {
+  "m_FileID": 0,
+  "m_PathID": 20732
+ },
+ "videoBlockDecor": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 23218
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24306
+  }
+ ],
+ "countdownRoot": {
+  "m_FileID": 0,
+  "m_PathID": 6381
+ },
+ "countdownText": {
+  "m_FileID": 0,
+  "m_PathID": 25000
+ },
+ "timeLeftTerm": {
+  "mTerm": "cash_shop_screen/BlackFridayTimeLeft",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "daysTerm": {
+  "mTerm": "cash_shop_screen/BlackFridayTimeDays",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "hoursTerm": {
+  "mTerm": "cash_shop_screen/BlackFridayTimeHours",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "minutesTerm": {
+  "mTerm": "cash_shop_screen/BlackFridayTimeMinutes",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "sideFrame": {
+  "m_FileID": 0,
+  "m_PathID": 24204
+ },
+ "sideBackground": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "sideOverlay": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "sideDescriptionImages": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 25078
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22733
+  }
+ ],
+ "sideDescriptionLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 24950
+ },
+ "sideDescriptionText": {
+  "m_FileID": 0,
+  "m_PathID": 23202
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Golem_All",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 3767090450379425048
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3766986552967647733
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767113454856871971
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767213555566893557
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767229243891911104
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767111225146753687
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767142794663058291
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767017041630899558
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767089692318882332
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767202913322383485
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767187523593255587
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767235116662227323
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767008991974073680
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767137755874936274
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767021620774112185
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767169706997249701
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767055827295097552
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767194899793459838
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767105022806029569
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767097393734245108
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767124693345894718
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767008697730276085
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767025023013178940
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767126064205880827
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767226027101618134
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767179069107567798
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767030198123503084
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767105024427225764
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767036937893030237
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3767150275138237605
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

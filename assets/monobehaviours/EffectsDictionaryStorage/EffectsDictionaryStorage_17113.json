@@ -1,0 +1,2942 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 93583310848
+ },
+ "m_Name": "EffectsDictionary",
+ "list": [
+  {
+   "tag": "SpiderHitEffect",
+   "prefabReference": {
+    "m_AssetGUID": "efd3011863918584d94591e177fa8d29",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Enemy_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "bab8b89d687b17d43baec9ca0e8809d4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "TrailFire",
+   "prefabReference": {
+    "m_AssetGUID": "594b94ed20314ee4abdb1202f58e839d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "TrailSword",
+   "prefabReference": {
+    "m_AssetGUID": "901b4e040deb0864d8dbbcfae9290fbe",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "TrailSword_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "3e7f5dcbf561b48dfac1ec1b1a4da039",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Dead_SwordDirect",
+   "prefabReference": {
+    "m_AssetGUID": "e6b65552370ae4f43a5dad3bce816c75",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Dead_SwordDirectAttack_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "e3907f1515f9b694abb261acc074a58c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "bulletHitEffect",
+   "prefabReference": {
+    "m_AssetGUID": "7bef351ddc33ae044b671a7664396a20",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "bulletStunHitEffect",
+   "prefabReference": {
+    "m_AssetGUID": "18fe3f765305b445799567876b28bd3a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "hitWebEffect",
+   "prefabReference": {
+    "m_AssetGUID": "cc00d3561984d134e88e23a6725949d2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "bazookaHitEffect",
+   "prefabReference": {
+    "m_AssetGUID": "a5fbd5d66d3f4174b9cfd062b027f41d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "rocketOnCarHitEffect",
+   "prefabReference": {
+    "m_AssetGUID": "79e2659daab6faf469ebb42a5479e20c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "ElectricShock",
+   "prefabReference": {
+    "m_AssetGUID": "3ede0268ccae87843b2e11660db16353",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "GroundCrack_Dust_01",
+   "prefabReference": {
+    "m_AssetGUID": "318b19836f6108d419650738b1dfacdc",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "DustEffectLand_02",
+   "prefabReference": {
+    "m_AssetGUID": "5fdd38b7557ef9a48918c2435150e1d0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "AirLaunchSplashBonus",
+   "prefabReference": {
+    "m_AssetGUID": "1764ee281eb8a411aa8df5ec728c6832",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "CollectHeroToken",
+   "prefabReference": {
+    "m_AssetGUID": "3c30373d3596f447885f8848b772dc6e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_ChestLaser",
+   "prefabReference": {
+    "m_AssetGUID": "38452cbe80076c342bb8a5008439257e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_DirtySmokeWall",
+   "prefabReference": {
+    "m_AssetGUID": "ae767881cee9eca4db77aa5e1e9a7626",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_ElectricShokEnemy",
+   "prefabReference": {
+    "m_AssetGUID": "eeb0871c0adc5574ba0bffbb937b3ee6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_Fatality01_WallDown_Enemy",
+   "prefabReference": {
+    "m_AssetGUID": "6acc16905de9ce644bebee77ca2f1f9b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_Fatality02_03_WallDown_Enemy 1",
+   "prefabReference": {
+    "m_AssetGUID": "f9d9b5a29b7c4b143aa1485ea874c272",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_HandsLaser",
+   "prefabReference": {
+    "m_AssetGUID": "1a2d51f1cea9ef141a1f7d3fa58f8913",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_HitEnemy",
+   "prefabReference": {
+    "m_AssetGUID": "b7884c8dee5a9e14a8b9bc78827ceb0e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_JumpStartWall",
+   "prefabReference": {
+    "m_AssetGUID": "c247269e070dd584eb7036ee5af35010",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_SpeedStart",
+   "prefabReference": {
+    "m_AssetGUID": "140e67341e2ed1b43a616ba03adf10c7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_Leg_Repulser",
+   "prefabReference": {
+    "m_AssetGUID": "38a50b10332eca141893e8ba6cd541ed",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_Wave_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "f290aa4cbec78a74e8838b1df9be1b3f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_IronMan_WaveAndChest_Power",
+   "prefabReference": {
+    "m_AssetGUID": "094110fbb508cbb4886d9bab08eb04a5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Iron_bazooka_hit_big",
+   "prefabReference": {
+    "m_AssetGUID": "d019b27934a2bbe4f983c10e22a701df",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Spider_PowerHand",
+   "prefabReference": {
+    "m_AssetGUID": "9e939a11744ef8c4cb9d13efb4cc290c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Spider_WebHandAdd",
+   "prefabReference": {
+    "m_AssetGUID": "b02aad1e30168ae4a9d1640255dd13ff",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Spider_HitEnemy_Weapon",
+   "prefabReference": {
+    "m_AssetGUID": "59662c60b0dbe0b42b8b168047a4feea",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Spider_WebBodyAdd",
+   "prefabReference": {
+    "m_AssetGUID": "76f2d571702ebb142973cd20f4dc3b72",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Hulk_CrackFloar",
+   "prefabReference": {
+    "m_AssetGUID": "65b4697162d0642498ad172701c33cd1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Hulk_BigStoneHit",
+   "prefabReference": {
+    "m_AssetGUID": "316b2e99f4790b641bb7d3dce2ca61d0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_HitHard",
+   "prefabReference": {
+    "m_AssetGUID": "7a8cb3b4d81012b4c8b0c125c0706095",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "BlackCat_Smoke",
+   "prefabReference": {
+    "m_AssetGUID": "822ee88d50ca3d8498b7847d036e849e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cat_TrailSword_Green",
+   "prefabReference": {
+    "m_AssetGUID": "f93413aea5cada547bcce6c279631af6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cat_TrailSword_Red",
+   "prefabReference": {
+    "m_AssetGUID": "e373f46677da5834b82aac267f6e7a15",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cat_HitEnemy",
+   "prefabReference": {
+    "m_AssetGUID": "eeb1ab1ef7d66bf4fa8358670695f396",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cat_TrailHand",
+   "prefabReference": {
+    "m_AssetGUID": "dd65407f2081e664b9afb7ab86081e80",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cat_TrailHand_red",
+   "prefabReference": {
+    "m_AssetGUID": "57715372fd1e6104c9deb6975b6fbb5e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_SpiderCarLeg",
+   "prefabReference": {
+    "m_AssetGUID": "bf2074b6048a6b947987f7f31461bbe1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "MassiveExplosion",
+   "prefabReference": {
+    "m_AssetGUID": "12adc963b16cc45e898281867bf5d607",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "ChestLootBox_Exp",
+   "prefabReference": {
+    "m_AssetGUID": "7ab20cd8fd145af43bb0596e34529ea8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "ChestLootBox_ExpMoney",
+   "prefabReference": {
+    "m_AssetGUID": "af14e45ea112b7b49a3ce4b06e7e70d3",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "IronMan_FootRepulser",
+   "prefabReference": {
+    "m_AssetGUID": "9acea9b07f9ac744f9ad1c1c58bce78f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Iron_ExplosionCarMission",
+   "prefabReference": {
+    "m_AssetGUID": "e94115a9af703524a968a2c691bf6289",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SwapHero",
+   "prefabReference": {
+    "m_AssetGUID": "dd197b54bdff82c46b1a79bd89e5abf0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HulkStoneWave",
+   "prefabReference": {
+    "m_AssetGUID": "a141e0cbbebcb344b8a8bba706d757c5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HulkClap",
+   "prefabReference": {
+    "m_AssetGUID": "602e1c3e7439c9e4c92ff04dcddc378c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HulkEmittStone",
+   "prefabReference": {
+    "m_AssetGUID": "bdc71c26113de49fb8d73558186e0d7c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HulkImpactStone",
+   "prefabReference": {
+    "m_AssetGUID": "f55fd01cfc027448fb095a218d4509f1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HulkGroundPunchWave",
+   "prefabReference": {
+    "m_AssetGUID": "258d05242ca1c5e4b8529307c3f096e2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HulkPower",
+   "prefabReference": {
+    "m_AssetGUID": "db99921e7bc554b40aba2533e866c3ec",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HulkPower_v2",
+   "prefabReference": {
+    "m_AssetGUID": "b5b1da339145b954ebfc8ac7e0179cb1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HulkGroundBlast",
+   "prefabReference": {
+    "m_AssetGUID": "43d36e8584db37040a46047da352ba73",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HulkTrail",
+   "prefabReference": {
+    "m_AssetGUID": "de41fd1c1f24d904bb76db22a80871c4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Dead_X_TrailSword",
+   "prefabReference": {
+    "m_AssetGUID": "39e011adc80870f42b2017993f8879f0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Dead_X_TrailSword_v03",
+   "prefabReference": {
+    "m_AssetGUID": "610383fc4b4be924c9c4add4bf2314bb",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Dead_X_ShadowBlood_Start",
+   "prefabReference": {
+    "m_AssetGUID": "b35eeab86a616b140babf68e3d57f789",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Dead_X_ShadowBlood_End",
+   "prefabReference": {
+    "m_AssetGUID": "bf6342b4ed66cd64db05e6ea3ed7bf56",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Dead_X_MotoExp",
+   "prefabReference": {
+    "m_AssetGUID": "7be98545e9243f048b219f402737664a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Hulk_Step",
+   "prefabReference": {
+    "m_AssetGUID": "4974570f8c758274ab9c72051cef5c5c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Hulk_ClimpHand",
+   "prefabReference": {
+    "m_AssetGUID": "2a07e8d1fde451f4b9fdd0b82f6fb3c2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Hulk_BigJumpDown",
+   "prefabReference": {
+    "m_AssetGUID": "005efacff8f7d274ca1ffc1b3659e715",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Hulk_JumpDownAttack",
+   "prefabReference": {
+    "m_AssetGUID": "c9da1c38b0eb522469740eaf90b4ed43",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Hulk_SpeedTrail",
+   "prefabReference": {
+    "m_AssetGUID": "fa3880acf3d5ce349b7fee9c662c15f9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Hulk_SpeedTrail_02",
+   "prefabReference": {
+    "m_AssetGUID": "fcc5c49a355fe3f48a2e53e968fdcb3b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "StunTurret_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "90d83eb8ae5494711b89bd18f830aa17",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cap_PowerBody",
+   "prefabReference": {
+    "m_AssetGUID": "802a569e11687c34daae2497f5de7cff",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cap_LightningHammer",
+   "prefabReference": {
+    "m_AssetGUID": "352f845b58b5a834194f3d6cfe1554ac",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cap_StormHammer",
+   "prefabReference": {
+    "m_AssetGUID": "2d8fe91becea0ef458c884c41b785b0f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cap_StormHammer_V2",
+   "prefabReference": {
+    "m_AssetGUID": "d5b0a568ab5e7fe4ea86eaacb7025264",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cap_StormHammer_V3_Storm",
+   "prefabReference": {
+    "m_AssetGUID": "5071b0775ca97f64c8ae16a95986fbe8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cap_HammerEffect",
+   "prefabReference": {
+    "m_AssetGUID": "50dde0dcac45abe45a6ca7959e58e3fd",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Cap_StormHammer_Radius",
+   "prefabReference": {
+    "m_AssetGUID": "7ed11faeb5c8bf64991de779ad4cf6ab",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_EnemyHit",
+   "prefabReference": {
+    "m_AssetGUID": "2e1b957292d136a498dc43537826d569",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_TrailHand",
+   "prefabReference": {
+    "m_AssetGUID": "b799afc0da6d5cd4c829d6b34fb3980d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_ShieldEffect",
+   "prefabReference": {
+    "m_AssetGUID": "0de1455a980f5e04ba845750400311f4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_PunchAirhard",
+   "prefabReference": {
+    "m_AssetGUID": "444f64a2f36466a488b7ea97689b6d95",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_TrailShield",
+   "prefabReference": {
+    "m_AssetGUID": "b6bd804f6a3eaff40babe6f44897b38a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_GroundAirPunch_v2",
+   "prefabReference": {
+    "m_AssetGUID": "ddd64673279d78f41aedf804d737e064",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_TrailShieldThrow",
+   "prefabReference": {
+    "m_AssetGUID": "0b5591cb60ab02c4a9b1918fce493d1c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "JumpThrowShield",
+   "prefabReference": {
+    "m_AssetGUID": "573c33b9b0db55f4ba1d2500f18170d7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "cap_EnemyHitShield",
+   "prefabReference": {
+    "m_AssetGUID": "e3c2b20f8512d1447bd07b8ecc8ef48c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_PunchAirHard_Strong",
+   "prefabReference": {
+    "m_AssetGUID": "444f64a2f36466a488b7ea97689b6d95",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Cap_PunchAirHard_v2_Strong",
+   "prefabReference": {
+    "m_AssetGUID": "ddd64673279d78f41aedf804d737e064",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_Brass_Knuckles_HitEnemy",
+   "prefabReference": {
+    "m_AssetGUID": "1504c59cb12b1b04a8c6c0a214ea0eb4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Iron_Energetic_Shield_Reflection",
+   "prefabReference": {
+    "m_AssetGUID": "4d13812a08c467143a15b3bf63a01c40",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Kingpin_RageRun_ZoneDistance",
+   "prefabReference": {
+    "m_AssetGUID": "938120e5dd5258f48856a579f6c20ba9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Kingpin_RageRun_Wave",
+   "prefabReference": {
+    "m_AssetGUID": "bb7c7e972b1a317438ba66e861f83e66",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Generator_Energy",
+   "prefabReference": {
+    "m_AssetGUID": "cfcedcfcee691f347a4534f129f351b8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Generator_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "fb4009db23b45a34b98b80e3083958d5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_PhoneSwing",
+   "prefabReference": {
+    "m_AssetGUID": "8d8f705332c99504caceb1bbf7c74d4d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_DirtySmokeWall",
+   "prefabReference": {
+    "m_AssetGUID": "797bf16ca5466744fb1225bb49c01f3b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Fatality",
+   "prefabReference": {
+    "m_AssetGUID": "0e7e61326e6a1c746b282d982befed89",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Combo1_End",
+   "prefabReference": {
+    "m_AssetGUID": "270c794b699c381439b3e59dad55c999",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Combo1_DoubleTentacle",
+   "prefabReference": {
+    "m_AssetGUID": "15ed61207b090164c803b49b158ac0e1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Combo1_EndTentacle",
+   "prefabReference": {
+    "m_AssetGUID": "6cd68b7350eaaef4e81e1ecc8fd6654e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_SlamJump",
+   "prefabReference": {
+    "m_AssetGUID": "7476bedec4f338045a039e0e25365618",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_SlamJump_Tentacles",
+   "prefabReference": {
+    "m_AssetGUID": "a0d60a8457c660a42872f51406ace767",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Shot_Head",
+   "prefabReference": {
+    "m_AssetGUID": "225de6281c214a24381d48cfe3110e07",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Shot_Hand",
+   "prefabReference": {
+    "m_AssetGUID": "bcb58f338ef5ebe4d90ad3ab77f06292",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Hit Venom",
+   "prefabReference": {
+    "m_AssetGUID": "7013ff9858089ca4b8475e2c79c1422e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Hit Venom Shot",
+   "prefabReference": {
+    "m_AssetGUID": "f7ed6749e4bef5a4ca999ce1d5081df6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Explosion Venom Shot",
+   "prefabReference": {
+    "m_AssetGUID": "3adda67fb401aaf4c8e73b344259d1ad",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Venom ComeToMe",
+   "prefabReference": {
+    "m_AssetGUID": "56a1db3e4b015e54e8fd3ed32a8109df",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Venom Jump",
+   "prefabReference": {
+    "m_AssetGUID": "90ede0ec61ac5a24689d9197a9bfd345",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Venom Jump Local",
+   "prefabReference": {
+    "m_AssetGUID": "38d411a3fbeb34147b48e1b3a35365e2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Clown_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "1cd02f1de67172841b647fd8892418ae",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Venom Frozen Jump Local",
+   "prefabReference": {
+    "m_AssetGUID": "69c9a4dd1aa68ab4581c54f6271fcb8b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Venom Premium Jump Local",
+   "prefabReference": {
+    "m_AssetGUID": "0419a12bfd9d2fd499f84617e1efb7c2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Frozen_Fatality",
+   "prefabReference": {
+    "m_AssetGUID": "59edd1f6985be2b40aca632ec8e1d4af",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Premium_Fatality",
+   "prefabReference": {
+    "m_AssetGUID": "064cd4c00dc338647ae3bd76e264bcf0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Frozen_SlamJump_Tentacles",
+   "prefabReference": {
+    "m_AssetGUID": "5b7ce3e7d6040cb4e996f5dfdc568eb3",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Premium_SlamJump_Tentacles",
+   "prefabReference": {
+    "m_AssetGUID": "4ceaebcf4424f974ea380d9f1854f941",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Frozen_SlamJump",
+   "prefabReference": {
+    "m_AssetGUID": "6c5ad60927201a643a332e75d72670b8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Premium_SlamJump",
+   "prefabReference": {
+    "m_AssetGUID": "141dfb9bcf1f0a9468ecccc8382426bf",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Premium_Combo1_EndTentacle",
+   "prefabReference": {
+    "m_AssetGUID": "3327725912383ea41bffdcd1c9d5d4a1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Frozen_Combo1_EndTentacle",
+   "prefabReference": {
+    "m_AssetGUID": "268aee167caae3d41818acff611b0a12",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Frozen_Combo1_End",
+   "prefabReference": {
+    "m_AssetGUID": "40161d86268bbcc4fa5fd9964728dff9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Premium_Combo1_End",
+   "prefabReference": {
+    "m_AssetGUID": "2bd5565dc08bfa141be85e1f0dc2b04e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Premium_Combo1_DoubleTentacle",
+   "prefabReference": {
+    "m_AssetGUID": "f6542ba0e942eac4387230a601adfe46",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Frozen_Combo1_DoubleTentacle",
+   "prefabReference": {
+    "m_AssetGUID": "d49d7bc7a3cfcdc46ab4567efb37b9a7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Venom Frozen Jump",
+   "prefabReference": {
+    "m_AssetGUID": "38d42a3473e8453469192be2a59665b6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Venom Premium Jump",
+   "prefabReference": {
+    "m_AssetGUID": "373dfaa3a3be4f54cb4947d3cabc0b9d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Frozen_Shot_Head",
+   "prefabReference": {
+    "m_AssetGUID": "200a678bc2dc49a46bdfa10992a9fb6f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Premium_Shot_Head",
+   "prefabReference": {
+    "m_AssetGUID": "087c4944ddcfd5a4490c1e2e3b4f01bf",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Premium_Shot_Hand",
+   "prefabReference": {
+    "m_AssetGUID": "864529a3a196a774482a6764d60dbd9d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Frozen_Shot_Hand",
+   "prefabReference": {
+    "m_AssetGUID": "d22ceb83f38182641b75cefffde65152",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Premium_ComeToMe",
+   "prefabReference": {
+    "m_AssetGUID": "ad738586362181f46911cf92f07bbd2f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Frozen_ComeToMe",
+   "prefabReference": {
+    "m_AssetGUID": "635537f41e6f9de4eb9584fa6630a1f3",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Barrel_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "e09d43e93a8d66c428d30624c99f9c56",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Portal",
+   "prefabReference": {
+    "m_AssetGUID": "703ed3b8be492c44da821030bb6f09fd",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Fire",
+   "prefabReference": {
+    "m_AssetGUID": "7606fed914f1f394d8eb4decc0314562",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Golem_End_Start",
+   "prefabReference": {
+    "m_AssetGUID": "1355c7a3aea7f51469fa7579da2a1fd1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Golem_End_Start_Air",
+   "prefabReference": {
+    "m_AssetGUID": "f78cc64976afa5045bd90c4c30191c1b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Golem_End_Start_Lava",
+   "prefabReference": {
+    "m_AssetGUID": "056c878f0db517d4a9ee3bc79e578950",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Golem_End_Start_Water",
+   "prefabReference": {
+    "m_AssetGUID": "809ac2d0b9bac1e4894e8761b968078d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Golem_End_Start_Gold",
+   "prefabReference": {
+    "m_AssetGUID": "1355c7a3aea7f51469fa7579da2a1fd1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Hydrant_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "91ac51d8b1b99764192215e0212f35ad",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Hydrant_Flow",
+   "prefabReference": {
+    "m_AssetGUID": "04b409e85983e49449bb37aaf821c239",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Crystal_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "a2bef56f2e64ae04ab574efc9e942f13",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Golem Dug Loop",
+   "prefabReference": {
+    "m_AssetGUID": "54442207f17b6254b9735795fa501626",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Sandman_AirClap",
+   "prefabReference": {
+    "m_AssetGUID": "4548901d02ed1354483dd09e2ff1bfa8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Hydrant_Flow_Sandman",
+   "prefabReference": {
+    "m_AssetGUID": "d50b9f49b071cea4dbb896017c79a524",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_FligthRing_Current",
+   "prefabReference": {
+    "m_AssetGUID": "107428ba62e69f84fb6ba05c70c395f8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Fireworks",
+   "prefabReference": {
+    "m_AssetGUID": "13a1177b1da3ff5459e4655c84706543",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Combo3 Slash Default",
+   "prefabReference": {
+    "m_AssetGUID": "4bbe484ed65af9d4f964efc16722c3ce",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Hit Default",
+   "prefabReference": {
+    "m_AssetGUID": "da11c9374863aea4e992ee6c06c720ca",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Blackhole Default",
+   "prefabReference": {
+    "m_AssetGUID": "93b012667ec566b4798c77f388420377",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Barrage Hit",
+   "prefabReference": {
+    "m_AssetGUID": "e53d8b5b348b2934a87e25b21bb341c9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Barrage Spawn",
+   "prefabReference": {
+    "m_AssetGUID": "ee1a1700849a7be4a8704a9dc14eaec7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Blackhole AOE Defalut",
+   "prefabReference": {
+    "m_AssetGUID": "5ceeeb9868bac2c4f812fb87497034fd",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Hologuard Appear Default",
+   "prefabReference": {
+    "m_AssetGUID": "4ab477b80c3b34148b950f7d27436a9c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Hologuard Hit Default",
+   "prefabReference": {
+    "m_AssetGUID": "13dbbf6bcf525aa4589fcbb1d7dfa43b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Hologuard Explosion Default",
+   "prefabReference": {
+    "m_AssetGUID": "ba3d8bd2df64060469f45c5a61e167bc",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Graffitist Smoke",
+   "prefabReference": {
+    "m_AssetGUID": "840bd53abee3687439575cb7a1cc7e2b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Evasion",
+   "prefabReference": {
+    "m_AssetGUID": "fa36c054150c29148b9fbad642587fa3",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Evasion Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "8a3a777ff9efb9748887998589d827f5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl BaseAttack Hoverboard Trail Default",
+   "prefabReference": {
+    "m_AssetGUID": "a19283494d1bcf24cb9fd8748168d0bc",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl BaseAttack Hoverboard Attack Default",
+   "prefabReference": {
+    "m_AssetGUID": "c735139b568ef524894d8d18d4f8bfe4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Barrage Spawn Upgraded",
+   "prefabReference": {
+    "m_AssetGUID": "0176269f5cb13514db8e91090de858f6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Hulk_GroundPunch_Money",
+   "prefabReference": {
+    "m_AssetGUID": "70970971f2b741d46a9ad8a8c57c8e27",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Kingpin_Sheld_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "624b4fc9d77c28f409c6f87418c7e920",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Kingpin_Shield_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "9d16ac61e0453344a806f54a86f25f85",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Fatality Sphere",
+   "prefabReference": {
+    "m_AssetGUID": "8d9f3d9c4476b104a97945d04d306457",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Fatality Wings",
+   "prefabReference": {
+    "m_AssetGUID": "46307319e6924094bb271dcf548fed34",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "HackerGirl Fatality ProjectilesAdd",
+   "prefabReference": {
+    "m_AssetGUID": "51063f407ccdc9249ae92e9c72b633da",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "BlockEffect",
+   "prefabReference": {
+    "m_AssetGUID": "3364fb8875aace2418af5ad03337ebb6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Splash_F",
+   "prefabReference": {
+    "m_AssetGUID": "049c799f5f4fcaf40b3541b31603ce8e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Enemy_SplashExplosion",
+   "prefabReference": {
+    "m_AssetGUID": "16809220b178f2d4ab6caf11e6f59cd5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Enemy_Air_SplashExplosion",
+   "prefabReference": {
+    "m_AssetGUID": "b5b6ea328147acc4f9cc4c505ce46d4c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Enemy_Water_SplashExplosion",
+   "prefabReference": {
+    "m_AssetGUID": "34f0b98e34e329b438fc27951cb49ce6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Enemy_Lava_SplashExplosion",
+   "prefabReference": {
+    "m_AssetGUID": "c2eec351f5550004bac1356623f2e402",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Sand_Wave",
+   "prefabReference": {
+    "m_AssetGUID": "beeef520425312e4595e933facbe87b8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Shot_Air_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "39cfef88ce5feee48ba11b9c115463d7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Shot_Lava_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "b47f234128c197149a58c0943f534b43",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Shot_Water_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "1b163a53b4268cd4ebf3945b2a94e872",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_BellyStrongAttack",
+   "prefabReference": {
+    "m_AssetGUID": "6e1bf5b7178338f4a8b3734a24fc9ed4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Air_BellyStrongAttack",
+   "prefabReference": {
+    "m_AssetGUID": "dae533a114007494a8fb9b233bba312f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Water_BellyStrongAttack",
+   "prefabReference": {
+    "m_AssetGUID": "78a063725a2852e44b3ece4c061b5680",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Lava_BellyStrongAttack",
+   "prefabReference": {
+    "m_AssetGUID": "9fcfda12812afd14f9ef2ebc5f52abc8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_ElbovStrong_Air",
+   "prefabReference": {
+    "m_AssetGUID": "b67609d49a39be54eb707aa04e94d903",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_ElbovStrong_Lava",
+   "prefabReference": {
+    "m_AssetGUID": "234c765579a55eb4bae289d45b67e00a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_ElbovStrong_Water",
+   "prefabReference": {
+    "m_AssetGUID": "eb468c35f4007e04d8c829dcc448af01",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Jump_FlyTrail",
+   "prefabReference": {
+    "m_AssetGUID": "7c4ad60458e9d8c4094b93363974d8de",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Jump_FlyTrail_Air",
+   "prefabReference": {
+    "m_AssetGUID": "cbee2c7cc0aad7a4daa72aa6520504e0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Jump_FlyTrail_Lava",
+   "prefabReference": {
+    "m_AssetGUID": "eaa36317c37f9bf459aad87f6f006e37",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SM_Jump_FlyTrail_Water",
+   "prefabReference": {
+    "m_AssetGUID": "94c98a4cd79c47449b15812f1027a9be",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Land_Effect",
+   "prefabReference": {
+    "m_AssetGUID": "06c36848d8400494c81f6bfa56487e71",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman Stomp Default",
+   "prefabReference": {
+    "m_AssetGUID": "66ece4bb77186ff4cb90ef305b678a49",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman Stomp Water",
+   "prefabReference": {
+    "m_AssetGUID": "d4da6add4c546e34db554b7d00522654",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman Stomp Air",
+   "prefabReference": {
+    "m_AssetGUID": "a44b261ac4d7c0143b9dafe89672bff9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman Stomp Lava",
+   "prefabReference": {
+    "m_AssetGUID": "c6abbd364fbf4d747a4bb9389b0b99d1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_LevelUp_01",
+   "prefabReference": {
+    "m_AssetGUID": "c9eb15264aa6c4348b00d5b9b3daab2a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Golem Spawn Default",
+   "prefabReference": {
+    "m_AssetGUID": "3b488127ba21f494496ed52c5ad753e1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Golem Spawn Water",
+   "prefabReference": {
+    "m_AssetGUID": "c78aafd3f1a6c9446925ce2e96a34533",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Golem Spawn Lava",
+   "prefabReference": {
+    "m_AssetGUID": "e1efcf96333c3d846a1972099fef6d57",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Golem Spawn Air",
+   "prefabReference": {
+    "m_AssetGUID": "d5abe37966dc68f4b8a9521ebcd41baa",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman Absorb Default",
+   "prefabReference": {
+    "m_AssetGUID": "65a73dad7ff10ce4593ce18cbcdf18ff",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman Absorb Water",
+   "prefabReference": {
+    "m_AssetGUID": "885910fa4c86d704c85059f56bc74f46",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman Absorb Lava",
+   "prefabReference": {
+    "m_AssetGUID": "a5b32873357efee4a9a26a08d647cc85",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Sandman Absorb Air",
+   "prefabReference": {
+    "m_AssetGUID": "9462e5cf90caab34cbd42ababc43d23d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "Christmas Snowman Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "dd6f3ac722ff00649a9e6ae07d4a7c73",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_Combo1_DoubleTentacle",
+   "prefabReference": {
+    "m_AssetGUID": "fded7332c0dc14d97a2a963f4d775166",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_Combo1_End",
+   "prefabReference": {
+    "m_AssetGUID": "b00cf65c1c6cf4950aa75161ce24328f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_Combo1_EndTentacle",
+   "prefabReference": {
+    "m_AssetGUID": "0aad62c9033774705938542bb347d0d1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_ComeToMe",
+   "prefabReference": {
+    "m_AssetGUID": "6f3b3c4c4044a4cb59b4c1bb364e0f54",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_Fatality",
+   "prefabReference": {
+    "m_AssetGUID": "412986f903a7540c6b4d152736c9d043",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_Jump",
+   "prefabReference": {
+    "m_AssetGUID": "40b6384c47ba940719b76772c8457174",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_Jump_Local",
+   "prefabReference": {
+    "m_AssetGUID": "1ad4f102428ed45f9a6702115474589a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_Shot_Arm",
+   "prefabReference": {
+    "m_AssetGUID": "c0c542e69e61947e5b50f97aef4094a9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_Shot_Head",
+   "prefabReference": {
+    "m_AssetGUID": "8e2e7d295303a4ad283af89a9a5759b8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_SlamJump",
+   "prefabReference": {
+    "m_AssetGUID": "99c2069f50bc44ab29daa48702e64dfa",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Venom_Snowman_SlamJump_Tentacles",
+   "prefabReference": {
+    "m_AssetGUID": "d9f3b3f7fab3f4497be72d9da22060ac",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_WoodenBox_Cracked",
+   "prefabReference": {
+    "m_AssetGUID": "7352e49c627f66f40a1cfe192e559a45",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Queasy",
+   "prefabReference": {
+    "m_AssetGUID": "bfd8b45b9bf378b408fdc5e3acd4992f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Sandman_Air_Speed",
+   "prefabReference": {
+    "m_AssetGUID": "722e34618c4957a43b627823ceb0e7f2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_SM_Sand_Wave_Air",
+   "prefabReference": {
+    "m_AssetGUID": "3ac596e9eecb775478fc9c2966fb6f59",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_SM_Sand_Wave_Gold",
+   "prefabReference": {
+    "m_AssetGUID": "f65b9f199bb3dad40a2c1d4624c3660e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_SM_Sand_Wave_Lava",
+   "prefabReference": {
+    "m_AssetGUID": "d603f8e7c998e7c48afa763565ac5313",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_SM_Sand_Wave_Water",
+   "prefabReference": {
+    "m_AssetGUID": "a892436ca5c3d974383c06702d24b420",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "MA_Enemy_Fire_Effect",
+   "prefabReference": {
+    "m_AssetGUID": "2b26670d56250a748a7a617a3c000a1a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Drool",
+   "prefabReference": {
+    "m_AssetGUID": "9e3b6489a85bfa04e844964c8c1e12ed",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Starstruck",
+   "prefabReference": {
+    "m_AssetGUID": "a6452c2c635c3a34faefab3b3ae24102",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Cool",
+   "prefabReference": {
+    "m_AssetGUID": "69359de5f8759454bbfe449e619129bc",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Cry",
+   "prefabReference": {
+    "m_AssetGUID": "93a7485b7f1564c4aae6a739c3edc50e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_DeadTired",
+   "prefabReference": {
+    "m_AssetGUID": "780f9efde9439f345a63baff480c0755",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Dissapointed",
+   "prefabReference": {
+    "m_AssetGUID": "f3a078e53333c434e93d5282b3c524c6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_EvilLaugh",
+   "prefabReference": {
+    "m_AssetGUID": "5cc0cca5fc93dfc439639c1333bd23d2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Expressionless",
+   "prefabReference": {
+    "m_AssetGUID": "550285d122a711842ac1c6a0934ca63a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Happy",
+   "prefabReference": {
+    "m_AssetGUID": "4a9bb31a555add44ba9d0dbc0c220e70",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Heart",
+   "prefabReference": {
+    "m_AssetGUID": "361bbb0ccc7564a488f726fb0599b78e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_LaughCry",
+   "prefabReference": {
+    "m_AssetGUID": "92cf35f623d72fc448f4d0661c9284f5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Mad",
+   "prefabReference": {
+    "m_AssetGUID": "de89eb4d167e00b4fab157953b8d3894",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_LaughSweatdrop",
+   "prefabReference": {
+    "m_AssetGUID": "1ff355f4b9d78ce4eb64b57ffef36acc",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Nervous",
+   "prefabReference": {
+    "m_AssetGUID": "f180f3c8cbd530f41b7b641c00aeb793",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Pleading",
+   "prefabReference": {
+    "m_AssetGUID": "fffcfd7cc538fad44bd21dc78006a579",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Poop",
+   "prefabReference": {
+    "m_AssetGUID": "f9e6992e06bbb0442a152d0115027bf3",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Sad",
+   "prefabReference": {
+    "m_AssetGUID": "22639b6f8f7b8c943bca8000475a5f8d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Scared",
+   "prefabReference": {
+    "m_AssetGUID": "dca8dc67ab8f9a64d8aba9884c36c2ff",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Smile",
+   "prefabReference": {
+    "m_AssetGUID": "ab519ef83513b594cad24b0df6fc5d72",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_TearyEyes",
+   "prefabReference": {
+    "m_AssetGUID": "1e0c6a0eb09a18a4a969ae40ab7f8d63",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_ThumbsDown",
+   "prefabReference": {
+    "m_AssetGUID": "2e56fd1643229fd459ca004221b6c96f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_ThumbsUp",
+   "prefabReference": {
+    "m_AssetGUID": "84f99f9a0f1238e418427366cb763c22",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_XD",
+   "prefabReference": {
+    "m_AssetGUID": "eb6fa6e828fc3ae42ad25c1b4cf00414",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Angry",
+   "prefabReference": {
+    "m_AssetGUID": "940a2673449e0d7498cff55b345068d8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_SuperAngry",
+   "prefabReference": {
+    "m_AssetGUID": "f276f55eadaf0e34ba03d5b43bfbfae0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Butthurt",
+   "prefabReference": {
+    "m_AssetGUID": "ab9041fcf0d2ca5429b835df2786ef1e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Emoji_Think",
+   "prefabReference": {
+    "m_AssetGUID": "48b411e2884ee7242bc621aa3141cea9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_MA_Smoke_Confetti",
+   "prefabReference": {
+    "m_AssetGUID": "573ba8663d16bd149b6470072ee41b41",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_MA_Confetti",
+   "prefabReference": {
+    "m_AssetGUID": "b24d1419159292148a4b637fa246f5cc",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_Noir_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "9eac6d80be8322647b275c4677f12583",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_Noir_Muzzle_1.3_Speed",
+   "prefabReference": {
+    "m_AssetGUID": "6c9605c3944d3504d9815431a7bb510b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_Noir_Muzzle_1.5_Speed",
+   "prefabReference": {
+    "m_AssetGUID": "6c9605c3944d3504d9815431a7bb510b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_Noir_Muzzle_Final",
+   "prefabReference": {
+    "m_AssetGUID": "ecb042615ad5e5545accb3e3d1a77534",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_Noir_BackFlip",
+   "prefabReference": {
+    "m_AssetGUID": "fd7784bc1d5954f4189f082e4329f859",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_Noir_Slash",
+   "prefabReference": {
+    "m_AssetGUID": "a901d20481e136945ba36297f024c1c0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_Noir_Spiral",
+   "prefabReference": {
+    "m_AssetGUID": "079ef8d2874772141832384e1fe05621",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_Noir_Muzzle_Final_Prepared",
+   "prefabReference": {
+    "m_AssetGUID": "563a5c876e6d92c4396a059bc1f70fc7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_Spider_HitEnemy_Knock",
+   "prefabReference": {
+    "m_AssetGUID": "7a8cb3b4d81012b4c8b0c125c0706095",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Swimming_Landing",
+   "prefabReference": {
+    "m_AssetGUID": "4149f5be7e12bca4092b517ec2ad0711",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Swimming_Loop",
+   "prefabReference": {
+    "m_AssetGUID": "c16c0cb2324ec5c43b5125c0dd298ba2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Impact_Water_Ripple_01",
+   "prefabReference": {
+    "m_AssetGUID": "55c7caedf64d935419e00dac831d338a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Surfing_Loop",
+   "prefabReference": {
+    "m_AssetGUID": "1cd23c20179adb242bcbceb76022be46",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_SixSeven_Cast",
+   "prefabReference": {
+    "m_AssetGUID": "62257e50f6a061e45ac6dd43bc377bf1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_SixSeven_Flying",
+   "prefabReference": {
+    "m_AssetGUID": "9a82ad16ba1dbae408ffeb56a49c71b4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "PFX_SixSeven_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "9117e956d94dba1498225f10327cabd4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Combo1_01",
+   "prefabReference": {
+    "m_AssetGUID": "f8578ddbef4234b47a5e3960db4765d4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Combo1_02",
+   "prefabReference": {
+    "m_AssetGUID": "b411010e06f0f254190af8b0b2fa4ff0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Combo1_03",
+   "prefabReference": {
+    "m_AssetGUID": "b539def45676871408ec04963e285425",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Combo2_01",
+   "prefabReference": {
+    "m_AssetGUID": "f9df994e9e1b3ea42be7aa26a6062fbc",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Combo2_02",
+   "prefabReference": {
+    "m_AssetGUID": "f253821d78868d846bdf665608779c9d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Combo2_04",
+   "prefabReference": {
+    "m_AssetGUID": "042207d87412ac745813e3da8e186a50",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Dash",
+   "prefabReference": {
+    "m_AssetGUID": "b91cf9a96ffe18844b19abb8fd916223",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_EvasionUpgraded",
+   "prefabReference": {
+    "m_AssetGUID": "dea3b6694a5bbba4bbc672c44264fa39",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Laser",
+   "prefabReference": {
+    "m_AssetGUID": "46d63919a215ad24b925ef7974187296",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_LaserHit",
+   "prefabReference": {
+    "m_AssetGUID": "48772ed5033bf0749a3e482c788454d4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Combo2_03",
+   "prefabReference": {
+    "m_AssetGUID": "d8213561ed2388246823e7bc2a13bc7e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "1c18c253524b98b4d90f868a5178d4af",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_FatalityCombo_1",
+   "prefabReference": {
+    "m_AssetGUID": "8d46072cdc2a48d4dbc2471038458a0e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_FatalityCombo_2",
+   "prefabReference": {
+    "m_AssetGUID": "3d563653f65a1b84798a33350ba836a1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_FatalityCombo_3",
+   "prefabReference": {
+    "m_AssetGUID": "ec10ab080dc9fc34b8b15d06f5f9ae4f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_FatalityCombo_4",
+   "prefabReference": {
+    "m_AssetGUID": "6ace03577d6f87546a03b1d0fb5d2489",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SpiderBND_Fatality_Jump",
+   "prefabReference": {
+    "m_AssetGUID": "7f4c867d36e084249b39c3c16621269a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SpiderBND_Fatality_Wave",
+   "prefabReference": {
+    "m_AssetGUID": "415a1f11b2c62614aa5bd85537be94a1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SpiderBND_Web",
+   "prefabReference": {
+    "m_AssetGUID": "acad967336ac1b14490cc0af636e2de6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_HitElectric",
+   "prefabReference": {
+    "m_AssetGUID": "730dc261f84d2a84ab86406398d182ce",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Baneling_Death_Explosion",
+   "prefabReference": {
+    "m_AssetGUID": "53dc4fab9fd6fa640b363fa84c6fbe2f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Fatality_Combo_4_Upgraded",
+   "prefabReference": {
+    "m_AssetGUID": "244062454d34c9049a491557972d4d7a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Combo1_01",
+   "prefabReference": {
+    "m_AssetGUID": "f0e261451b2301b4dbb0ae579fe3cdc5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Combo1_02",
+   "prefabReference": {
+    "m_AssetGUID": "9ba8ae97626228f40bc3ed313dbb5cf2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Combo1_03",
+   "prefabReference": {
+    "m_AssetGUID": "1b6cb04f5beaa1f429adc5fead5f1a75",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Combo2_01",
+   "prefabReference": {
+    "m_AssetGUID": "326c257bd0bf7a640b39c03e8658dcea",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Combo2_02",
+   "prefabReference": {
+    "m_AssetGUID": "386dedbc71a65c94e97f5ea860f65da1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Combo2_03",
+   "prefabReference": {
+    "m_AssetGUID": "a7609aa488c8c524989ac24a49839362",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Combo2_04",
+   "prefabReference": {
+    "m_AssetGUID": "8cf3f8ac2ef271845aa3d2a6d8fc6efe",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Dash",
+   "prefabReference": {
+    "m_AssetGUID": "2cbb6b0628f4b9542a82fd57b8ee7180",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_EvasionUpgraded",
+   "prefabReference": {
+    "m_AssetGUID": "65d0d64111a66e84b839fba211418127",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_FatalityCombo_1",
+   "prefabReference": {
+    "m_AssetGUID": "27f195eee3d6d0f4e9f31dde2dae7608",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_FatalityCombo_2",
+   "prefabReference": {
+    "m_AssetGUID": "0ca2dd2993838794f99f93b74979bc70",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_FatalityCombo_3",
+   "prefabReference": {
+    "m_AssetGUID": "1e3fd8d094aaae74f9c6f5bdc1f004d7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_FatalityCombo_4",
+   "prefabReference": {
+    "m_AssetGUID": "57ea10f56ef18da498cd3d44005b9fac",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_FatalityCombo_4_Upgraded",
+   "prefabReference": {
+    "m_AssetGUID": "e62869224e9e95d49bdeb4a0946473fa",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "6d643b583d383134d9ba5295cd2301b0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_HitElectric",
+   "prefabReference": {
+    "m_AssetGUID": "f9c695a3b33475844bca3cacc43cea3c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Laser",
+   "prefabReference": {
+    "m_AssetGUID": "0c3caaca1c5e0a049bcc4445f7bea958",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_LaserHit",
+   "prefabReference": {
+    "m_AssetGUID": "80a756a85fd0b6b4c86aaea69545ea29",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_WhitegoldBND_Fatality_Jump",
+   "prefabReference": {
+    "m_AssetGUID": "25d6ff5ba2383a140bc594f7615d8327",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_WhitegoldBND_Fatality_Wave",
+   "prefabReference": {
+    "m_AssetGUID": "c5ed06df0c305074584b259cb93b5626",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Baneling_Spawn_Smoke",
+   "prefabReference": {
+    "m_AssetGUID": "ca1a2b25f7942324599088b06879c03d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Baneling_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "93869316ab8728b4eaf4558ec341d614",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_StoneGround_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "43a4efc3203339c4b998be0d992643e9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Combo2_01",
+   "prefabReference": {
+    "m_AssetGUID": "f3377b8a28fa4cb46b48510f1f479a44",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Combo2_02",
+   "prefabReference": {
+    "m_AssetGUID": "21dbee0c59f0dea4599c62adf8ac6832",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Combo2_03",
+   "prefabReference": {
+    "m_AssetGUID": "8b4881cb00dbdce418cf0c1fbc624c82",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Combo2_04",
+   "prefabReference": {
+    "m_AssetGUID": "e27c70a2a48a3a94098658ebd5f3a32b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Combo1_01",
+   "prefabReference": {
+    "m_AssetGUID": "88a396ec6b1eafe48beb6e994ff7de07",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Combo1_02",
+   "prefabReference": {
+    "m_AssetGUID": "8ca3b4d7453e7a44f90051184a983e69",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Combo1_03",
+   "prefabReference": {
+    "m_AssetGUID": "ccbb2374081c40940a9c03c3bf730003",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Dash",
+   "prefabReference": {
+    "m_AssetGUID": "c36bc7f5d3ad71d409bb6afbfe090c0f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_EvasionUpgraded",
+   "prefabReference": {
+    "m_AssetGUID": "d20f40f286f5622468aa29b7e1811226",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_FatalityCombo_1",
+   "prefabReference": {
+    "m_AssetGUID": "fdb8b34b8e4772b47b1c4f1bed5da5dc",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_FatalityCombo_2",
+   "prefabReference": {
+    "m_AssetGUID": "3b9b04c3987678340a299e5727733284",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_FatalityCombo_3",
+   "prefabReference": {
+    "m_AssetGUID": "1fd615579b751f94290bfa7067720627",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_FatalityCombo_4",
+   "prefabReference": {
+    "m_AssetGUID": "9155a932aa61847468b0353a7ef1b84b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_FatalityCombo_4_Upgraded",
+   "prefabReference": {
+    "m_AssetGUID": "b0485b4d1dc9d414b8101f12ec38be5d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "a3f3d2ce75cd33541a3066adcb6de51c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_HitElectric",
+   "prefabReference": {
+    "m_AssetGUID": "8677213a5b8b1814ab74b409b492a8f4",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Laser",
+   "prefabReference": {
+    "m_AssetGUID": "4d8146d6e97582d4ea22054a9e29be88",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_LaserHit",
+   "prefabReference": {
+    "m_AssetGUID": "8e7114570a4653445909dfdad3cac99b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKillerBND_Fatality_Jump",
+   "prefabReference": {
+    "m_AssetGUID": "12d8270eb49abc143ae758e0b02120f5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKillerBND_Fatality_Wave",
+   "prefabReference": {
+    "m_AssetGUID": "5d75ccafd1479f84b841d83068f87090",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_SpiderBND_Pull",
+   "prefabReference": {
+    "m_AssetGUID": "bb0a692ac67fcac4f8bc563651180544",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_BND_Fatality_BlackHole",
+   "prefabReference": {
+    "m_AssetGUID": "9462c29c46b24544c8c3b1dd204b4b93",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_Whitegold_BND_Fatality_BlackHole",
+   "prefabReference": {
+    "m_AssetGUID": "7366abeed5a5f09459042f27948aa26b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Spider_ZergKiller_BND_Fatality_BlackHole",
+   "prefabReference": {
+    "m_AssetGUID": "0eca084a9613bfc4fa271a269c6ba51f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "dustLandEffect",
+   "prefabReference": {
+    "m_AssetGUID": "6c925d90c8ae6b148b428e7fe79c3f71",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "AirLauncherBonus",
+   "prefabReference": {
+    "m_AssetGUID": "06c36848d8400494c81f6bfa56487e71",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Combo1_1",
+   "prefabReference": {
+    "m_AssetGUID": "724fa4f830c25884f85df2c8799fc502",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Combo1_2",
+   "prefabReference": {
+    "m_AssetGUID": "25b766a900a737e42ada43b091afa733",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Combo1_3",
+   "prefabReference": {
+    "m_AssetGUID": "e9d20fb6e7728e642a3c32a30b49a266",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Combo1_4",
+   "prefabReference": {
+    "m_AssetGUID": "c9e7684d20554c941875c01a78ede2b1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Combo1_5",
+   "prefabReference": {
+    "m_AssetGUID": "3a259c61bc9a6384e8e809194dfaaac6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Combo1_5_Prepare",
+   "prefabReference": {
+    "m_AssetGUID": "65bc90da13ff2294c82aa50945b445d7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Tranformation",
+   "prefabReference": {
+    "m_AssetGUID": "576eec14ea2581d4a85ba28edf360237",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_TranformationBack",
+   "prefabReference": {
+    "m_AssetGUID": "ed3bfa4ba84e35c47bd60d119fc60b41",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineEyeEffect",
+   "prefabReference": {
+    "m_AssetGUID": "19ce963172e5c0f48a3fd7b527ed738c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Hit",
+   "prefabReference": {
+    "m_AssetGUID": "799ed563e24142b4e8f0194c1815658f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Wolverine_ClawSparks",
+   "prefabReference": {
+    "m_AssetGUID": "df6c4d3d27e92524fa05d33eb3a04461",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Dash_Wind",
+   "prefabReference": {
+    "m_AssetGUID": "d21442d7541acb54aafb427a6be2957d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Dash_Wind_UP",
+   "prefabReference": {
+    "m_AssetGUID": "556e18d3129226f4db5805320f1b7263",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_DashImpact",
+   "prefabReference": {
+    "m_AssetGUID": "aaebb81543e173748bc5fbb4659102cc",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Evade",
+   "prefabReference": {
+    "m_AssetGUID": "128e3e7fe47b6fe4d93e88ea8e0697b0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WovlerineBeast_Hit_Bite",
+   "prefabReference": {
+    "m_AssetGUID": "5a9e9338e15a5d14ab0c1970491c329d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Combo2_1",
+   "prefabReference": {
+    "m_AssetGUID": "b5accffb62764d9489bb1a7ac7a63314",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Combo2_2",
+   "prefabReference": {
+    "m_AssetGUID": "f864a575a3c3d3b4e82d590b712248c2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Combo2_3",
+   "prefabReference": {
+    "m_AssetGUID": "0d83e01af9bc7074982c792f137c2c5e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_Fist",
+   "prefabReference": {
+    "m_AssetGUID": "6b4cfe138ee064f4c9eaa5c3470841c9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_EvadeDecal",
+   "prefabReference": {
+    "m_AssetGUID": "1d5f1a44957a79e47a46f9f5f0c7809e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_WolverineBeast_HitImpale",
+   "prefabReference": {
+    "m_AssetGUID": "36c55a25f6608154593a14a38c74b493",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Rain_Collision_02",
+   "prefabReference": {
+    "m_AssetGUID": "181b0bb10d0ae37408238311618d46e3",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  },
+  {
+   "tag": "FX_Beast_Lifesteal",
+   "prefabReference": {
+    "m_AssetGUID": "00e188f80570ef64baeedf14652f8073",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+   }
+  }
+ ]
+}

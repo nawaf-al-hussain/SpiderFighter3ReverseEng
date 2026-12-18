@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4474
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39074136064
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16316
+ },
+ "_webIndicatorView": {
+  "m_FileID": 0,
+  "m_PathID": 22980
+ },
+ "_destroyIndicatorView": {
+  "m_FileID": 0,
+  "m_PathID": 13187
+ },
+ "_uiLineRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 25277
+ },
+ "_webChaseIndicatorOffset": {
+  "x": 25.0,
+  "y": -16.0
+ }
+}

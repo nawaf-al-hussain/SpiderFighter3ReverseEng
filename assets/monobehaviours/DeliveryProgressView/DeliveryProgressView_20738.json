@@ -1,0 +1,55 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5091
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 153125650432
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16518
+ },
+ "_deliveryProgressLabel": {
+  "m_FileID": 0,
+  "m_PathID": 23504
+ },
+ "_deliveryProgressScaleDelay": 0.15000000596046448,
+ "_deliveryProgressScaleTime": 0.20000000298023224,
+ "_deliveryProgressScaleMultiplier": 1.5,
+ "_canvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16482
+ },
+ "_items": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5921
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4200
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3039
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5819
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5131
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2472
+  }
+ ],
+ "_showItemAnimationName": "HitDamage_Show",
+ "_hideItemAnimationName": "HitDamage_Hide"
+}

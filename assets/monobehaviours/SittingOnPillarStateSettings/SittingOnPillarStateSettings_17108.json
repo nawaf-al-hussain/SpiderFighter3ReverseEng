@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23135780864
+ },
+ "m_Name": "SittingOnPillarSettings",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "idleAnimation": {
+  "parameterName": "IdleStyle",
+  "parameterValue": 12
+ },
+ "blockMovement": 1,
+ "rotateSpeed": 200.0,
+ "rotationAnimationAngle": 90.0,
+ "rotationAnimationDuration": 0.6669999957084656,
+ "webHandleLayerMask": {
+  "m_Bits": 8388608
+ },
+ "zipEdgeJumpOffDistance": 1.5,
+ "zipEdgeJumpOffMinAngle": 30.0,
+ "sphereCastRadius": 0.30000001192092896
+}

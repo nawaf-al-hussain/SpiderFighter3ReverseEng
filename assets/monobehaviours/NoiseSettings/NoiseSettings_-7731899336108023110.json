@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -2173864325578489856
+ },
+ "m_Name": "Handheld_normal_strong",
+ "PositionNoise": [],
+ "OrientationNoise": [
+  {
+   "X": {
+    "Frequency": 0.4000000059604645,
+    "Amplitude": 10.0,
+    "Constant": 0
+   },
+   "Y": {
+    "Frequency": 0.05999999865889549,
+    "Amplitude": 10.0,
+    "Constant": 0
+   },
+   "Z": {
+    "Frequency": 0.0,
+    "Amplitude": 0.0,
+    "Constant": 0
+   }
+  },
+  {
+   "X": {
+    "Frequency": 1.440000057220459,
+    "Amplitude": 5.0,
+    "Constant": 0
+   },
+   "Y": {
+    "Frequency": 0.7300000190734863,
+    "Amplitude": 3.0,
+    "Constant": 0
+   },
+   "Z": {
+    "Frequency": 0.0,
+    "Amplitude": 0.0,
+    "Constant": 0
+   }
+  },
+  {
+   "X": {
+    "Frequency": 2.490000009536743,
+    "Amplitude": 3.0,
+    "Constant": 0
+   },
+   "Y": {
+    "Frequency": 2.0,
+    "Amplitude": 1.0,
+    "Constant": 0
+   },
+   "Z": {
+    "Frequency": 0.0,
+    "Amplitude": 0.0,
+    "Constant": 0
+   }
+  }
+ ]
+}

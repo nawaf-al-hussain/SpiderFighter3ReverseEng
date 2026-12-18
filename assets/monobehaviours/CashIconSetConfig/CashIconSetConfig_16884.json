@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 66370666496
+ },
+ "m_Name": "CashIconSetConfig",
+ "items": [
+  {
+   "iconId": {
+    "value": "Cash"
+   },
+   "minAmount": 0
+  },
+  {
+   "iconId": {
+    "value": "Shop_Cash_Big"
+   },
+   "minAmount": 1000
+  },
+  {
+   "iconId": {
+    "value": "Shop_Cash_Bigger"
+   },
+   "minAmount": 3000
+  },
+  {
+   "iconId": {
+    "value": "Shop_Cash_Biggest"
+   },
+   "minAmount": 7500
+  },
+  {
+   "iconId": {
+    "value": "Shop_Cash_Grand"
+   },
+   "minAmount": 25000
+  }
+ ]
+}

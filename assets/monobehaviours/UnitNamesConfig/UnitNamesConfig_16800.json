@@ -1,0 +1,242 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 105813901312
+ },
+ "m_Name": "UnitNamesConfig",
+ "UnitNames": [
+  {
+   "UnitId": {
+    "value": "NPC_Bully"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Bully",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "NPC_Grandma"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Grandma",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "NPC_Thug"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Thug",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "NPC_Young_Businessman"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Young businessman",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "HackerGirl"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/HackerGirl",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "City_Baton_Jock"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Human-like battle robot 1",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "City_Bazooka_Bandit"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Human-like battle robot 2",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "City_Melee_PunkRunning"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Human-like battle robot 3",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "City_Melee_Sporty"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Human-like battle robot 4",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "City_Pistol_Bandit"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Human-like battle robot 5",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "City_Rifle_Bandit"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Human-like battle robot 6",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "BossKingpin"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Boss",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "NPC_Police_Pistol"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Policeman",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "NPC_Police_Pistol"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Henry",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "NPCPasserby_ValentineDay"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Passerby",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "NPCFlower_ValentineDay"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/FlowerSeller",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "NPCGirl_ValentineDay"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Girl",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "BossBlackCat"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/BlackCat",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  },
+  {
+   "UnitId": {
+    "value": "NPC_Maskot"
+   },
+   "UnitNameString": {
+    "mTerm": "conversations/npc_names/Maskot",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4110
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 59575894016
+ },
+ "m_Name": "",
+ "_zoomRadiusPercentage": 0.6000000238418579,
+ "_zoomHeightPercentage": 0.699999988079071,
+ "_wallRunningTargetRadius": 1.5,
+ "_wallRunningTargetHeight": -2.0
+}

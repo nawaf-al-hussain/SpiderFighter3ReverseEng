@@ -1,0 +1,78 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5755
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12314476544
+ },
+ "m_Name": "",
+ "Card": {
+  "m_FileID": 0,
+  "m_PathID": 24186
+ },
+ "Progress": {
+  "m_FileID": 0,
+  "m_PathID": 24268
+ },
+ "RenderType": 2,
+ "MeshCard": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "SpriteCard": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "ImageCard": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "meshRendererCard": {
+  "m_FileID": 0,
+  "m_PathID": 7186
+ },
+ "spriteRendererCard": {
+  "m_FileID": 0,
+  "m_PathID": 7542
+ },
+ "canvasRendererCard": {
+  "m_FileID": 0,
+  "m_PathID": 25404
+ },
+ "scratchSurfaceSpriteHasAlpha": 1,
+ "mode": 1,
+ "mainCamera": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "scratchSurfaceSprite": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "progressAccuracy": 0,
+ "brushTexture": {
+  "m_FileID": 0,
+  "m_PathID": 307
+ },
+ "brushSize": 2.0,
+ "brushOpacity": 1.0,
+ "inputEnabled": 1,
+ "usePressure": 0,
+ "checkCanvasRaycasts": 1,
+ "canvasesForRaycastsBlocking": [],
+ "maskShader": {
+  "m_FileID": 0,
+  "m_PathID": 525
+ },
+ "brushShader": {
+  "m_FileID": 0,
+  "m_PathID": 603
+ },
+ "maskProgressShader": {
+  "m_FileID": 0,
+  "m_PathID": 539
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Banda",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 4172962057560222246
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173102514246955280
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173075364880090027
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173092230290679509
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173081292134972207
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173007701054461914
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4172942745824299719
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4172927755024924075
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173083576519292503
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173031157874510522
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173000429246756858
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4172898048624818106
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4172964546458004777
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173142836058603273
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4173129147326124350
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

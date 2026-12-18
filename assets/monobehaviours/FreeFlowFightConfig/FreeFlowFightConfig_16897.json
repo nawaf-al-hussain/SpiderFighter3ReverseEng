@@ -1,0 +1,77 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 110125645824
+ },
+ "m_Name": "FreeFlowFightConfig",
+ "characters": [],
+ "presets": [
+  {
+   "Name": "Fast",
+   "MinNextAttackDelay": 0.10000000149011612,
+   "Characters": [
+    {
+     "value": "Spider"
+    },
+    {
+     "value": "Spider_BND"
+    },
+    {
+     "value": "Deadpool"
+    },
+    {
+     "value": "Wolverine"
+    }
+   ],
+   "Skins": []
+  },
+  {
+   "Name": "Medium",
+   "MinNextAttackDelay": 0.20000000298023224,
+   "Characters": [
+    {
+     "value": "IronMan"
+    },
+    {
+     "value": "Captain"
+    },
+    {
+     "value": "HackerGirl"
+    }
+   ],
+   "Skins": [
+    {
+     "value": "spider_noir"
+    }
+   ]
+  },
+  {
+   "Name": "Low",
+   "MinNextAttackDelay": 0.5,
+   "Characters": [
+    {
+     "value": "Hulk"
+    },
+    {
+     "value": "Venom"
+    },
+    {
+     "value": "Sandman"
+    }
+   ],
+   "Skins": [
+    {
+     "value": "wolverine_beast"
+    },
+    {
+     "value": "deadpool_summer"
+    }
+   ]
+  }
+ ]
+}

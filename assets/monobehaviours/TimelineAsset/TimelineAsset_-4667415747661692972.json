@@ -1,0 +1,57 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "CharacterAsset_Timeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4667210423319899629
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4667138842746491480
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4667315143425643779
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4667137064014451650
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4667180052941377082
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4667378237890920939
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4667410144528087796
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4667258982091046049
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

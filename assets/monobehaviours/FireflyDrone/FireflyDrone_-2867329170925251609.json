@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -2867302789457566332
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -2180028668313600000
+ },
+ "m_Name": "",
+ "_head": {
+  "m_FileID": 0,
+  "m_PathID": -2867134415856095601
+ },
+ "_navMeshAgent": {
+  "m_FileID": 0,
+  "m_PathID": -2867342513776316361
+ },
+ "_attackSphere": {
+  "m_FileID": 0,
+  "m_PathID": -2867342240568656036
+ },
+ "_gun": {
+  "m_FileID": 0,
+  "m_PathID": -2867174425115671050
+ },
+ "_laser": {
+  "m_FileID": 0,
+  "m_PathID": -2867134903262784134
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4802
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 153729630208
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_moneyButton": {
+  "m_FileID": 0,
+  "m_PathID": 25085
+ },
+ "_freeButton": {
+  "m_FileID": 0,
+  "m_PathID": 25407
+ },
+ "_premiumButton": {
+  "m_FileID": 0,
+  "m_PathID": 22714
+ },
+ "_premiumPriceView": {
+  "m_FileID": 0,
+  "m_PathID": 22226
+ }
+}

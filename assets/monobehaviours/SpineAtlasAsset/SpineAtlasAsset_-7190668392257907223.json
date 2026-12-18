@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6336752099107274752
+ },
+ "m_Name": "Strider_noir_Spine_1920px_Atlas",
+ "atlasFile": {
+  "m_FileID": 0,
+  "m_PathID": -1414220759941958464
+ },
+ "materials": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 4343240176009728577
+  }
+ ]
+}

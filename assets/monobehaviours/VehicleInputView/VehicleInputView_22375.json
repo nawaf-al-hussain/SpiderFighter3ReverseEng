@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5544
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 145945001984
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16434
+ },
+ "forwardPanel": {
+  "m_FileID": 0,
+  "m_PathID": 25669
+ },
+ "reversePanel": {
+  "m_FileID": 0,
+  "m_PathID": 21018
+ },
+ "breakPanel": {
+  "m_FileID": 0,
+  "m_PathID": 23063
+ },
+ "leftPanel": {
+  "m_FileID": 0,
+  "m_PathID": 22063
+ },
+ "rightPanel": {
+  "m_FileID": 0,
+  "m_PathID": 21473
+ },
+ "speed": {
+  "m_FileID": 0,
+  "m_PathID": 23481
+ },
+ "speedometerGreen": {
+  "m_FileID": 0,
+  "m_PathID": 21216
+ },
+ "speedometerWhite": {
+  "m_FileID": 0,
+  "m_PathID": 23435
+ },
+ "leftButton": {
+  "m_FileID": 0,
+  "m_PathID": 22657
+ }
+}

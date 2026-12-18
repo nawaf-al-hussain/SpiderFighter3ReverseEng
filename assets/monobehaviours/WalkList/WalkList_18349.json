@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 124621160448
+ },
+ "m_Name": "readyForAttackMelee",
+ "arrCount": 2,
+ "arr": [
+  0.6921296119689941
+ ],
+ "values": [
+  3,
+  1
+ ]
+}

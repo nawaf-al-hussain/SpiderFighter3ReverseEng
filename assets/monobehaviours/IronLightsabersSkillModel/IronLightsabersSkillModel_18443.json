@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29410459648
+ },
+ "m_Name": "IronLightsabersSkillModel",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "iron_lightsabers",
+ "skillFamily": 5,
+ "maxCharges": 1,
+ "chargeCooldown": 8.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 5,
+ "useButtonTrigger": 4,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 18444
+ },
+ "extraSearchConfigs": [],
+ "combo": {
+  "m_FileID": 0,
+  "m_PathID": 18445
+ },
+ "lasersLength": 6.0,
+ "lasersAttackDelay": 0.009999999776482582,
+ "splashDistance": 5.0,
+ "splashDelay": 0.20000000298023224,
+ "attackLayer": {
+  "m_Bits": 256
+ },
+ "leftHandExtraRotation": {
+  "x": 90.0,
+  "y": -100.0,
+  "z": 0.0
+ },
+ "rightHandExtraRotation": {
+  "x": -90.0,
+  "y": 100.0,
+  "z": 0.0
+ }
+}

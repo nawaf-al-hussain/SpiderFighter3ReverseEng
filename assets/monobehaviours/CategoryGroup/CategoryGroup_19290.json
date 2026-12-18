@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1974
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16995319808
+ },
+ "m_Name": "SR_",
+ "Container": {
+  "m_FileID": 0,
+  "m_PathID": 11443
+ },
+ "Header": {
+  "m_FileID": 0,
+  "m_PathID": 19321
+ },
+ "Background": {
+  "m_FileID": 0,
+  "m_PathID": 1857
+ },
+ "SelectionToggle": {
+  "m_FileID": 0,
+  "m_PathID": 19498
+ },
+ "HeaderButton": {
+  "m_FileID": 0,
+  "m_PathID": 23693
+ },
+ "FlowLayoutGroup": {
+  "m_FileID": 0,
+  "m_PathID": 19320
+ },
+ "EnabledDuringSelectionMode": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2099
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1857
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1762
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 165423349760
+ },
+ "m_Name": "CrossPromoSetConfig",
+ "items": [
+  {
+   "id": {
+    "value": "CarsRoyale"
+   },
+   "enabled": 1,
+   "minIntervalSeconds": 5.0,
+   "trackingLinks": [
+    {
+     "reason": 12,
+     "url": "https://app.adjust.com/24z5o4ju"
+    },
+    {
+     "reason": 11,
+     "url": "https://app.adjust.com/2454mjd8"
+    },
+    {
+     "reason": 6,
+     "url": "https://app.adjust.com/24tric3q"
+    }
+   ],
+   "backgroundPrefabId": {
+    "value": "CarsRoyale_Background"
+   },
+   "overlayPrefabId": {
+    "value": "CarsRoyale_Overlay"
+   },
+   "videoClipId": {
+    "value": "PromoOfferCarsRoyaleVideo"
+   },
+   "buttonLabelKey": {
+    "mTerm": "common_button/Download",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "sideDescriptionKey": {
+    "mTerm": "offer_screen/RaceHard",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "enableDecor": 0,
+   "backgroundFrameColor": {
+    "r": 0.6431372761726379,
+    "g": 1.0,
+    "b": 0.9647059440612793,
+    "a": 1.0
+   },
+   "videoDecorColor": {
+    "r": 0.8862745761871338,
+    "g": 0.26274511218070984,
+    "b": 0.6980392336845398,
+    "a": 1.0
+   },
+   "sideFrameColor": {
+    "r": 0.8862745761871338,
+    "g": 0.26274511218070984,
+    "b": 0.6980392336845398,
+    "a": 1.0
+   },
+   "sideDescriptionImageColor": {
+    "r": 0.3607843220233917,
+    "g": 1.0,
+    "b": 0.9764706492424011,
+    "a": 1.0
+   },
+   "sideDescriptionTextColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   }
+  }
+ ]
+}

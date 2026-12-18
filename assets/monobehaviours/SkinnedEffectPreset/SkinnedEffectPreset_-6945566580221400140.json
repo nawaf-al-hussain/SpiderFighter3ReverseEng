@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5533716534926508032
+ },
+ "m_Name": "Skinned_PFX_Venom_Combo1_DoubleTentacle",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 3826306546395261062
+ },
+ "effectPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "venom_frozen"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 3252073461058361501
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "venom_premium"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -5796789015178299533
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "venom_snowman"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 7164934127092560616
+   }
+  }
+ ]
+}

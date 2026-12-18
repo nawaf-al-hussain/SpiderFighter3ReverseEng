@@ -1,0 +1,108 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6821
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 165104582656
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "respawnButton": {
+  "m_FileID": 0,
+  "m_PathID": 20174
+ },
+ "watchAdProcessingButton": {
+  "m_FileID": 0,
+  "m_PathID": 25510
+ },
+ "retryButtons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 24604
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24445
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24071
+  }
+ ],
+ "options": [
+  {
+   "Option": 0,
+   "ActiveElements": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 4774
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 3532
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5513
+    }
+   ]
+  },
+  {
+   "Option": 1,
+   "ActiveElements": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 5619
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6189
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5513
+    }
+   ]
+  },
+  {
+   "Option": 2,
+   "ActiveElements": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 5619
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 6189
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5513
+    }
+   ]
+  },
+  {
+   "Option": 3,
+   "ActiveElements": [
+    {
+     "m_FileID": 0,
+     "m_PathID": 4774
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 4206
+    },
+    {
+     "m_FileID": 0,
+     "m_PathID": 5513
+    }
+   ]
+  }
+ ]
+}

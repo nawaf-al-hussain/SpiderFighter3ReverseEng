@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4471
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30333206528
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16539
+ },
+ "buttonLabel": {
+  "m_FileID": 0,
+  "m_PathID": 24632
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 21696
+ },
+ "root": {
+  "m_FileID": 0,
+  "m_PathID": 2833
+ },
+ "imageGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4994
+ },
+ "carInImageGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4747
+ },
+ "addSuperfanImage": {
+  "m_FileID": 0,
+  "m_PathID": 4150
+ },
+ "buttonRectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 12727
+ },
+ "yOffset": -150.0
+}

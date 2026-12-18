@@ -1,0 +1,244 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4051
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 160339853312
+ },
+ "m_Name": "",
+ "frame": {
+  "m_FileID": 0,
+  "m_PathID": 25221
+ },
+ "priceRect": {
+  "m_FileID": 0,
+  "m_PathID": 20414
+ },
+ "discountWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 3320
+ },
+ "resourcePriceIcon": {
+  "m_FileID": 0,
+  "m_PathID": 23409
+ },
+ "discountText": {
+  "m_FileID": 0,
+  "m_PathID": 21691
+ },
+ "oldPriceText": {
+  "m_FileID": 0,
+  "m_PathID": 23462
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 23545
+ },
+ "processingSpinnerGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3107
+ },
+ "priceCanvasGroups": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 16546
+  }
+ ],
+ "labelText": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "labelLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 25700
+ },
+ "descriptionRoot": {
+  "m_FileID": 0,
+  "m_PathID": 5116
+ },
+ "priceLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 21749
+ },
+ "priceParams": {
+  "m_FileID": 0,
+  "m_PathID": 25787
+ },
+ "priceInfoLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "priceInfoParams": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "promoText": {
+  "m_FileID": 0,
+  "m_PathID": 25535
+ },
+ "promo": {
+  "m_FileID": 0,
+  "m_PathID": 6946
+ },
+ "background": {
+  "m_FileID": 0,
+  "m_PathID": 24613
+ },
+ "preview": {
+  "m_FileID": 0,
+  "m_PathID": 21031
+ },
+ "rectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 14083
+ },
+ "descriptionLocalize": {
+  "m_FileID": 0,
+  "m_PathID": 23944
+ },
+ "descriptionParams": {
+  "m_FileID": 0,
+  "m_PathID": 21337
+ },
+ "adsRoot": {
+  "m_FileID": 0,
+  "m_PathID": 4442
+ },
+ "adsButton": {
+  "m_FileID": 0,
+  "m_PathID": 20256
+ },
+ "adsNotCollected": {
+  "m_FileID": 0,
+  "m_PathID": 6906
+ },
+ "adsCollected": {
+  "m_FileID": 0,
+  "m_PathID": 6320
+ },
+ "adsTimer": {
+  "m_FileID": 0,
+  "m_PathID": 21142
+ },
+ "collectedFrameColor": {
+  "r": 0.41960784792900085,
+  "g": 0.5686274766921997,
+  "b": 0.6745098233222961,
+  "a": 1.0
+ },
+ "adsTimerCollectedSprite": {
+  "m_FileID": 0,
+  "m_PathID": 738
+ },
+ "watchAdProcessingButton": {
+  "m_FileID": 0,
+  "m_PathID": 22269
+ },
+ "extraValueView": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "adRewardsRoot": {
+  "m_FileID": 0,
+  "m_PathID": 5244
+ },
+ "adRewardSteps": [
+  {
+   "root": {
+    "m_FileID": 0,
+    "m_PathID": 5266
+   },
+   "icon": {
+    "m_FileID": 0,
+    "m_PathID": 21083
+   },
+   "amount": {
+    "m_FileID": 0,
+    "m_PathID": 25420
+   },
+   "claimedMark": {
+    "m_FileID": 0,
+    "m_PathID": 2805
+   },
+   "currentGlow": {
+    "m_FileID": 0,
+    "m_PathID": 5861
+   },
+   "connector": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  },
+  {
+   "root": {
+    "m_FileID": 0,
+    "m_PathID": 2672
+   },
+   "icon": {
+    "m_FileID": 0,
+    "m_PathID": 22464
+   },
+   "amount": {
+    "m_FileID": 0,
+    "m_PathID": 20755
+   },
+   "claimedMark": {
+    "m_FileID": 0,
+    "m_PathID": 6722
+   },
+   "currentGlow": {
+    "m_FileID": 0,
+    "m_PathID": 6287
+   },
+   "connector": {
+    "m_FileID": 0,
+    "m_PathID": 3693
+   }
+  },
+  {
+   "root": {
+    "m_FileID": 0,
+    "m_PathID": 4409
+   },
+   "icon": {
+    "m_FileID": 0,
+    "m_PathID": 20901
+   },
+   "amount": {
+    "m_FileID": 0,
+    "m_PathID": 20923
+   },
+   "claimedMark": {
+    "m_FileID": 0,
+    "m_PathID": 4365
+   },
+   "currentGlow": {
+    "m_FileID": 0,
+    "m_PathID": 4520
+   },
+   "connector": {
+    "m_FileID": 0,
+    "m_PathID": 5356
+   }
+  }
+ ],
+ "adRewardClaimedIconColor": {
+  "r": 0.3499999940395355,
+  "g": 0.3499999940395355,
+  "b": 0.3499999940395355,
+  "a": 1.0
+ },
+ "adsButtonLabels": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 24232
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24834
+  }
+ ]
+}

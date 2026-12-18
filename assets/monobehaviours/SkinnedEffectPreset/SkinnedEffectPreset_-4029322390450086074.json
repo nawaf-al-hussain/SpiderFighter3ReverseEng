@@ -1,0 +1,99 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5533716534926508032
+ },
+ "m_Name": "Skinned_PFX_Venom_Jump_Local",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 4356338848340508170
+ },
+ "effectPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "venom_frozen"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -5835334531805491997
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "venom_premium"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -9010438093524177675
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_default"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 819035821513552343
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_air"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -6536469669256796251
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_lava"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -4678311655245038803
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_water"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": -8079445531051183733
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_gold"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 819035821513552343
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_christmas"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 819035821513552343
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "venom_snowman"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 1595692082700946377
+   }
+  }
+ ]
+}

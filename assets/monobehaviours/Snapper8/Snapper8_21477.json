@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6078
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 87056973824
+ },
+ "m_Name": "",
+ "snapWhenSpeedFallsBelow": 200.0,
+ "viewportSnapPivot01": 0.5,
+ "itemSnapPivot01": 0.5,
+ "snapDuration": 0.4000000059604645,
+ "snapAllowedError": 1.0,
+ "scrollbar": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "minSpeedToAllowSnapToNext": -1.0,
+ "skipIfReachedExtremity": 0
+}

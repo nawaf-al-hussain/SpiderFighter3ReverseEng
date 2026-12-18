@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Audi",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -7886635179976747332
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886642769522122992
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886463735554577063
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886406068922861423
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886535265745842352
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886622003397394420
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886440607605236323
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886608035215814493
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886644090604560827
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886405236123658004
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

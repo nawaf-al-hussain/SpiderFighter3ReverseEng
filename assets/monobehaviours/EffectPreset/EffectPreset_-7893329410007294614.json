@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6562897025057161216
+ },
+ "m_Name": "PFX_Dead_X_TrailSword_Root_-45",
+ "EffectId": {
+  "value": "PFX_Dead_X_TrailSword"
+ },
+ "Lifetime": 1.0,
+ "useRealtime": 0,
+ "UseUnitMesh": 0,
+ "UseCustomMesh": 0,
+ "CustomMeshName": "",
+ "AttachToBoneRotation": 0,
+ "AttachToBoneTranslation": 0,
+ "Bone": 18,
+ "NonHumanoidBone": "Root",
+ "Offset": {
+  "x": 0.0,
+  "y": 1.0,
+  "z": 0.0
+ },
+ "isRelativeOffset": 0,
+ "boneRotation": 1,
+ "Rotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": -45.0
+ },
+ "setScale": 0,
+ "Scale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2107
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 168527134720
+ },
+ "m_Name": "SR_",
+ "m_Navigation": {
+  "m_Mode": 3,
+  "m_WrapAround": 0,
+  "m_SelectOnUp": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectOnDown": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectOnLeft": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectOnRight": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "m_Transition": 1,
+ "m_Colors": {
+  "m_NormalColor": {
+   "r": 0.25882354378700256,
+   "g": 0.25882354378700256,
+   "b": 0.25882354378700256,
+   "a": 1.0
+  },
+  "m_HighlightedColor": {
+   "r": 0.3235294222831726,
+   "g": 0.3235294222831726,
+   "b": 0.3235294222831726,
+   "a": 1.0
+  },
+  "m_PressedColor": {
+   "r": 0.15441179275512695,
+   "g": 0.15441179275512695,
+   "b": 0.15441179275512695,
+   "a": 1.0
+  },
+  "m_SelectedColor": {
+   "r": 0.3235294222831726,
+   "g": 0.3235294222831726,
+   "b": 0.3235294222831726,
+   "a": 1.0
+  },
+  "m_DisabledColor": {
+   "r": 0.25882354378700256,
+   "g": 0.25882354378700256,
+   "b": 0.25882354378700256,
+   "a": 1.0
+  },
+  "m_ColorMultiplier": 1.0,
+  "m_FadeDuration": 0.0
+ },
+ "m_SpriteState": {
+  "m_HighlightedSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_PressedSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectedSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_DisabledSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "m_AnimationTriggers": {
+  "m_NormalTrigger": "Normal",
+  "m_HighlightedTrigger": "Highlighted",
+  "m_PressedTrigger": "Pressed",
+  "m_SelectedTrigger": "Highlighted",
+  "m_DisabledTrigger": "Disabled"
+ },
+ "m_Interactable": 1,
+ "m_TargetGraphic": {
+  "m_FileID": 0,
+  "m_PathID": 19563
+ },
+ "m_TextComponent": {
+  "m_FileID": 0,
+  "m_PathID": 19552
+ },
+ "m_Placeholder": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_ContentType": 3,
+ "m_InputType": 0,
+ "m_AsteriskChar": 42,
+ "m_KeyboardType": 2,
+ "m_LineType": 0,
+ "m_HideMobileInput": 0,
+ "m_CharacterValidation": 2,
+ "m_CharacterLimit": 15,
+ "m_OnSubmit": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "m_OnDidEndEdit": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "m_OnValueChanged": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "m_CaretColor": {
+  "r": 0.19607843458652496,
+  "g": 0.19607843458652496,
+  "b": 0.19607843458652496,
+  "a": 1.0
+ },
+ "m_CustomCaretColor": 0,
+ "m_SelectionColor": {
+  "r": 0.658823549747467,
+  "g": 0.8078431487083435,
+  "b": 1.0,
+  "a": 0.7529411911964417
+ },
+ "m_Text": "76597",
+ "m_CaretBlinkRate": 1.7000000476837158,
+ "m_CaretWidth": 1,
+ "m_ReadOnly": 0,
+ "m_ShouldActivateOnSelect": 1,
+ "DragSensitivity": 0.009999999776482582,
+ "MaxValue": 1.7976931348623157e+308,
+ "MinValue": -1.7976931348623157e+308
+}

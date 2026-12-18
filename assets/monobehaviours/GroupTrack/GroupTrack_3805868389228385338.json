@@ -1,0 +1,62 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "CarsChange",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 3805856764965523551
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806038153818985305
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806007348392728616
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805971655596143154
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806089522719069732
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805974556467337622
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805946247055643184
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805935767952790335
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

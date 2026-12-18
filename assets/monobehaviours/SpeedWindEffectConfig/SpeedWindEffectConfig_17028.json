@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31054626816
+ },
+ "m_Name": "SpeedWindEffectConfig",
+ "speedRange": {
+  "x": 35.0,
+  "y": 55.0
+ },
+ "effectSpeed": 20.0,
+ "maskSizePower": 0.0,
+ "alphaPower": 0.4000000059604645,
+ "smoothTime": 0.4000000059604645,
+ "attributesForEnableEffect": [
+  {
+   "name": "InAir"
+  }
+ ]
+}

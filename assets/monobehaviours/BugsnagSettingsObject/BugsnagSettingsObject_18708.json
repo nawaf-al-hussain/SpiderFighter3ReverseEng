@@ -1,0 +1,71 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42211475456
+ },
+ "m_Name": "BugsnagSettingsObject",
+ "AutoUploadSymbols": 0,
+ "BugsnagCLIExecutablePath": "",
+ "UploadEndpoint": "",
+ "StartAutomaticallyAtLaunch": 1,
+ "AutoDetectErrors": 1,
+ "AutoTrackSessions": 1,
+ "ApiKey": "bef2575aa95eb5d3a8e862b335772870",
+ "AppType": "",
+ "AppHangThresholdMillis": 0,
+ "AppVersion": "",
+ "BundleVersion": "",
+ "BreadcrumbLogLevel": 3,
+ "Context": "",
+ "DiscardClasses": [],
+ "EnabledReleaseStages": [],
+ "EnabledErrorTypes": {
+  "ANRs": 1,
+  "AppHangs": 1,
+  "OOMs": 1,
+  "Crashes": 1,
+  "ThermalKills": 1,
+  "UnityLog": 1
+ },
+ "EnabledBreadcrumbTypes": {
+  "Error": 1,
+  "Log": 1,
+  "Navigation": 1,
+  "Process": 1,
+  "Request": 1,
+  "State": 1,
+  "User": 1
+ },
+ "LaunchDurationMillis": 0,
+ "MaximumBreadcrumbs": 50,
+ "MaxPersistedEvents": 32,
+ "MaxPersistedSessions": 128,
+ "MaxReportedThreads": 50,
+ "MaxStringValueLength": 10000,
+ "NotifyEndpoint": "https://notify.bugsnag.com",
+ "NotifyLogLevel": 0,
+ "PersistUser": 1,
+ "SessionEndpoint": "https://sessions.bugsnag.com",
+ "SendThreads": 1,
+ "RedactedKeys": [
+  "password"
+ ],
+ "ReleaseStage": "",
+ "ReportExceptionLogsAsHandled": 1,
+ "SendLaunchCrashesSynchronously": 1,
+ "SecondsPerUniqueLog": 5.0,
+ "Telemetry": [
+  0
+ ],
+ "VersionCode": 0,
+ "GenerateAnonymousId": 1,
+ "SwitchCacheType": 1,
+ "SwitchCacheMountName": "BugsnagCache",
+ "SwitchCacheIndex": 0,
+ "SwitchCacheMaxSize": 10485760
+}

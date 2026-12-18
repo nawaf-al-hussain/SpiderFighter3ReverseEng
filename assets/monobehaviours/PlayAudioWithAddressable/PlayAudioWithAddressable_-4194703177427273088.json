@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -4194621513630833603
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -3537596929426849792
+ },
+ "m_Name": "",
+ "assetId": {
+  "value": "WheelOfFortune_Music"
+ },
+ "audioSource": {
+  "m_FileID": 0,
+  "m_PathID": -4194553790616765948
+ },
+ "playOnAwake": 1
+}

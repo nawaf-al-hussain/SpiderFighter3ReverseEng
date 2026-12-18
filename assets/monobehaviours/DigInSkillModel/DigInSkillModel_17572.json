@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 152639111168
+ },
+ "m_Name": "SandmanDigIn",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "sandman_digin",
+ "skillFamily": 2,
+ "maxCharges": 1,
+ "chargeCooldown": 2.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 10,
+ "useButtonTrigger": 0,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17573
+ },
+ "extraSearchConfigs": [],
+ "_digInEnter": {
+  "parameterName": "Sandman",
+  "parameterValue": 15
+ },
+ "_digInLoop": {
+  "parameterName": "Sandman",
+  "parameterValue": 16
+ },
+ "_digInExit": {
+  "parameterName": "Sandman",
+  "parameterValue": 17
+ },
+ "_distanceFromPlayer": 20.0,
+ "_speed": 9.0,
+ "_maxSpeed": 20.0,
+ "_maxHeightDifference": 0.75,
+ "_movementTimeout": 3.0,
+ "_movementEffect": {
+  "m_FileID": 0,
+  "m_PathID": 16733
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Characters",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -2343522379664952698
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343475683454858851
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343430166036694712
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343536927012731585
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343445446682516483
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343404650629243644
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343457205166873396
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343541661781722360
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2343487636028700469
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

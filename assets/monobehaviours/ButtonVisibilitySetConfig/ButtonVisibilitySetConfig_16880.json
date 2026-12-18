@@ -1,0 +1,43 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 166044106752
+ },
+ "m_Name": "ButtonVisibilityConfigSet",
+ "visibilityConfigs": [
+  {
+   "campaignLevelRequired": 1,
+   "skillFamily": 1
+  },
+  {
+   "campaignLevelRequired": 4,
+   "skillFamily": 2
+  },
+  {
+   "campaignLevelRequired": 5,
+   "skillFamily": 5
+  },
+  {
+   "campaignLevelRequired": 11,
+   "skillFamily": 6
+  },
+  {
+   "campaignLevelRequired": 10,
+   "skillFamily": 0
+  },
+  {
+   "campaignLevelRequired": 4,
+   "skillFamily": 3
+  }
+ ],
+ "includedCharacters": [
+  {
+   "value": "Spider"
+  }
+ ]
+}

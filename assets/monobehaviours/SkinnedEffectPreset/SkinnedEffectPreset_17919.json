@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 121668370432
+ },
+ "m_Name": "SandmanLeftFootFatalityImprovedSkinnedEffectPreset",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 17917
+ },
+ "effectPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "sandman_air"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 17916
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_lava"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 17918
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_water"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 17920
+   }
+  }
+ ]
+}

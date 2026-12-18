@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2722
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 133429198848
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16507
+ },
+ "blinkPanelRoot": {
+  "m_FileID": 0,
+  "m_PathID": 5046
+ },
+ "blinkPanel": {
+  "m_FileID": 0,
+  "m_PathID": 24229
+ },
+ "materialPanelRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3602
+ },
+ "materialImage": {
+  "m_FileID": 0,
+  "m_PathID": 20768
+ },
+ "particlePanelRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3623
+ }
+}

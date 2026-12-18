@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "Core_ExplosionTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -7128942508278594230
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7129163562582154944
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7129134340938736192
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7129103667161924932
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7129141724487108172
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

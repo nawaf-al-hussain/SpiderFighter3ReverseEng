@@ -1,0 +1,187 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 133311758336
+ },
+ "m_Name": "EmojiConfig",
+ "emojis": [
+  {
+   "id": "Queasy",
+   "effectId": {
+    "value": "PFX_Emoji_Queasy"
+   }
+  },
+  {
+   "id": "Drool",
+   "effectId": {
+    "value": "PFX_Emoji_Drool"
+   }
+  },
+  {
+   "id": "Starstruck",
+   "effectId": {
+    "value": "PFX_Emoji_Starstruck"
+   }
+  },
+  {
+   "id": "Cool",
+   "effectId": {
+    "value": "PFX_Emoji_Cool"
+   }
+  },
+  {
+   "id": "Cry",
+   "effectId": {
+    "value": "PFX_Emoji_Cry"
+   }
+  },
+  {
+   "id": "DeadTired",
+   "effectId": {
+    "value": "PFX_Emoji_DeadTired"
+   }
+  },
+  {
+   "id": "Dissapointed",
+   "effectId": {
+    "value": "PFX_Emoji_Dissapointed"
+   }
+  },
+  {
+   "id": "EvilLaugh",
+   "effectId": {
+    "value": "PFX_Emoji_EvilLaugh"
+   }
+  },
+  {
+   "id": "Expressionless",
+   "effectId": {
+    "value": "PFX_Emoji_Expressionless"
+   }
+  },
+  {
+   "id": "Happy",
+   "effectId": {
+    "value": "PFX_Emoji_Happy"
+   }
+  },
+  {
+   "id": "Heart",
+   "effectId": {
+    "value": "PFX_Emoji_Heart"
+   }
+  },
+  {
+   "id": "LaughCry",
+   "effectId": {
+    "value": "PFX_Emoji_LaughCry"
+   }
+  },
+  {
+   "id": "Mad",
+   "effectId": {
+    "value": "PFX_Emoji_Mad"
+   }
+  },
+  {
+   "id": "LaughSweatdrop",
+   "effectId": {
+    "value": "PFX_Emoji_LaughSweatdrop"
+   }
+  },
+  {
+   "id": "Nervous",
+   "effectId": {
+    "value": "PFX_Emoji_Nervous"
+   }
+  },
+  {
+   "id": "Pleading",
+   "effectId": {
+    "value": "PFX_Emoji_Pleading"
+   }
+  },
+  {
+   "id": "Poop",
+   "effectId": {
+    "value": "PFX_Emoji_Poop"
+   }
+  },
+  {
+   "id": "Sad",
+   "effectId": {
+    "value": "PFX_Emoji_Sad"
+   }
+  },
+  {
+   "id": "Scared",
+   "effectId": {
+    "value": "PFX_Emoji_Scared"
+   }
+  },
+  {
+   "id": "Smile",
+   "effectId": {
+    "value": "PFX_Emoji_Smile"
+   }
+  },
+  {
+   "id": "TearyEyes",
+   "effectId": {
+    "value": "PFX_Emoji_TearyEyes"
+   }
+  },
+  {
+   "id": "ThumbsDown",
+   "effectId": {
+    "value": "PFX_Emoji_ThumbsDown"
+   }
+  },
+  {
+   "id": "ThumbsUp",
+   "effectId": {
+    "value": "PFX_Emoji_ThumbsUp"
+   }
+  },
+  {
+   "id": "XD",
+   "effectId": {
+    "value": "PFX_Emoji_XD"
+   }
+  },
+  {
+   "id": "Angry",
+   "effectId": {
+    "value": "PFX_Emoji_Angry"
+   }
+  },
+  {
+   "id": "SuperAngry",
+   "effectId": {
+    "value": "PFX_Emoji_SuperAngry"
+   }
+  },
+  {
+   "id": "Butthurt",
+   "effectId": {
+    "value": "PFX_Emoji_Butthurt"
+   }
+  },
+  {
+   "id": "Think",
+   "effectId": {
+    "value": "PFX_Emoji_Think"
+   }
+  }
+ ],
+ "offset": {
+  "x": 0.0,
+  "y": 2.5,
+  "z": 0.0
+ }
+}

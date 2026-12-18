@@ -1,0 +1,1048 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 169533767680
+ },
+ "m_Name": "AllUnitsDatabase",
+ "Units": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18202
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18203
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18206
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18207
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18209
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18205
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18211
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18212
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18208
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18210
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18617
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18618
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18619
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18625
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18626
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18627
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18628
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18629
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18630
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18631
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18632
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18633
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18634
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18636
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18637
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18639
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18640
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18642
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18558
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18560
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18567
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18570
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18576
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18577
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18581
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18583
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18586
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18587
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18609
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18624
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18623
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18607
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18310
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18311
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18307
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18620
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18621
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18622
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18541
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18542
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18543
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18539
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18540
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18544
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18545
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18546
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18547
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18548
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18549
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18550
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18551
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18552
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18553
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18554
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18555
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18556
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18557
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18357
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18356
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18355
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18354
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18353
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18363
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18361
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18360
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18359
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18358
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18368
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18367
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18366
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18365
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18364
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18362
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18369
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18275
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18272
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18273
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18274
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18270
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18269
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18271
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18266
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18267
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18268
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18256
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18257
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18258
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18259
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18260
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18261
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18262
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18263
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18264
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18265
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18615
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18616
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18276
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18277
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18278
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18279
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18280
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18281
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18282
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18283
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18284
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18285
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18641
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18644
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18647
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18649
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18654
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18665
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18602
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18651
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18663
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18591
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18592
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18593
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18594
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18595
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18596
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18597
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18661
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18662
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18655
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18255
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18254
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18253
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18252
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18657
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18645
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18648
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18650
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18666
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18668
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18669
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18653
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18313
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18312
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18309
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18308
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18306
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18568
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18580
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18579
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18516
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18517
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18518
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18519
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18326
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18327
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18328
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18329
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18330
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18333
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18335
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18336
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18238
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18241
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18239
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18319
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18240
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18218
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18235
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18248
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18227
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18660
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18331
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18238
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18241
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18239
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18319
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18240
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18218
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18235
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18248
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18227
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18660
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18598
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18658
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18559
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18659
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18604
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18603
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18324
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18325
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18599
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18332
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18664
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18582
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18315
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18297
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18334
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18298
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18302
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18300
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18303
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18305
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18299
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18301
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18304
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18606
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18646
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18605
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18608
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18610
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18611
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18613
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18216
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18224
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18219
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18228
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18214
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18221
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18638
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18670
+  }
+ ],
+ "Variants": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18600
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18215
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18217
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18220
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18225
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18229
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18231
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18232
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18233
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18234
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18236
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18237
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18242
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18243
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18245
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18246
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18247
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18249
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18250
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18251
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18317
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18318
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18569
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18578
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18601
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18612
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18635
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18652
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18656
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18667
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18316
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18643
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6443
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 165373018112
+ },
+ "m_Name": "",
+ "_skillsView": {
+  "m_FileID": 0,
+  "m_PathID": 22698
+ },
+ "_heroSense": {
+  "m_FileID": 0,
+  "m_PathID": 23471
+ },
+ "_cameraPersonView": {
+  "m_FileID": 0,
+  "m_PathID": 20940
+ },
+ "_heroesPartyView": {
+  "m_FileID": 0,
+  "m_PathID": 24265
+ }
+}

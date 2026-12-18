@@ -1,0 +1,62 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Iron",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -3862252213736745774
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -3862123076780809426
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3862253608131970848
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3862394331290996365
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3862124271912383288
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3862217145759529481
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3862350747554574534
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -3862245609021229042
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

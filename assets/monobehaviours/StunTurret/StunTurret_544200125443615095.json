@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 544314477892749388
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7018396900986454016
+ },
+ "m_Name": "",
+ "_turretHead": {
+  "m_FileID": 0,
+  "m_PathID": 544203390619594710
+ },
+ "_leftCannon": {
+  "m_FileID": 0,
+  "m_PathID": 544210217713501392
+ },
+ "_rightCannon": {
+  "m_FileID": 0,
+  "m_PathID": 544100264687989184
+ },
+ "_effectInvoker": {
+  "m_FileID": 0,
+  "m_PathID": 544136468188021386
+ },
+ "_turretCollider": {
+  "m_FileID": 0,
+  "m_PathID": 544112426434905503
+ }
+}

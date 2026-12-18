@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 17239
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 116886863872
+ },
+ "m_Name": "",
+ "restrictToBehaviours": [],
+ "renderers": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 49352
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 50500
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 51153
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 53223
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 50152
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 50502
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 47603
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 51612
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 48732
+  }
+ ],
+ "behaviours": []
+}

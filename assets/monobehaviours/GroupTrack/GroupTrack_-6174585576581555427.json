@@ -1,0 +1,134 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Banneling",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -6174566867583234695
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174620798745407096
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174705078716216605
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174659164647466284
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174700673789536873
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174476736224263656
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174520194609818833
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174591804458629809
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174461294356404679
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174469562313291702
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174472553467813609
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174497769738505681
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174517915830746552
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174595094319042359
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174554628706446926
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174493180200837404
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174615370736321191
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174665305095169850
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174712346603055776
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174524938592474574
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174539773841410761
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174716172242492488
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174507198819323894
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174502814933404344
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174642820916621591
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -6174594172631749597
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

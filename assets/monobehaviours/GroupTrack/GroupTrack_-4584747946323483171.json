@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Banda_off",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -4584734210580413402
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4584774203647508877
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4584789234952082561
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4584751869236966393
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4584696379393546513
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4584796101245536454
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4584904680152676154
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

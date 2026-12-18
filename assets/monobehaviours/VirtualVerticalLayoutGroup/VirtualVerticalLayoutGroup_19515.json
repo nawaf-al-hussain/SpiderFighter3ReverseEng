@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2078
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18454937600
+ },
+ "m_Name": "SR_",
+ "m_Padding": {
+  "m_Left": 0,
+  "m_Right": 0,
+  "m_Top": 0,
+  "m_Bottom": 0
+ },
+ "m_ChildAlignment": 0,
+ "_selectedItemChanged": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "AltRowStyleSheet": {
+  "m_FileID": 0,
+  "m_PathID": 18713
+ },
+ "EnableSelection": 1,
+ "ItemPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 11203
+ },
+ "RowPadding": 2,
+ "RowStyleSheet": {
+  "m_FileID": 0,
+  "m_PathID": 18712
+ },
+ "SelectedRowStyleSheet": {
+  "m_FileID": 0,
+  "m_PathID": 18714
+ },
+ "Spacing": 0.0,
+ "StickToBottom": 1
+}

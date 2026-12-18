@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5287
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 155021475840
+ },
+ "m_Name": "",
+ "volumeSize": {
+  "x": 236.15216064453125,
+  "y": 57.95716857910156,
+  "z": 233.69764709472656
+ },
+ "restrictToBehaviours": []
+}

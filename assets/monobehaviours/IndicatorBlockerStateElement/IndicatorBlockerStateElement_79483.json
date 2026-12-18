@@ -1,0 +1,147 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2709
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8858370048
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 82583
+ },
+ "DefaultState": {
+  "IsEnabled": 1,
+  "Bounds": {
+   "m_Center": {
+    "x": 150.0,
+    "y": 100.0,
+    "z": 205.0
+   },
+   "m_Extent": {
+    "x": 200.0,
+    "y": 150.0,
+    "z": 150.0
+   }
+  }
+ },
+ "States": [
+  {
+   "Name": "Without_Sand",
+   "IsDefault": 0,
+   "Data": {
+    "IsEnabled": 0,
+    "Bounds": {
+     "m_Center": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_Extent": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     }
+    }
+   }
+  },
+  {
+   "Name": "Sand_0",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "Bounds": {
+     "m_Center": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_Extent": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     }
+    }
+   }
+  },
+  {
+   "Name": "Sand_1",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "Bounds": {
+     "m_Center": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_Extent": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     }
+    }
+   }
+  },
+  {
+   "Name": "Sand_2",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "Bounds": {
+     "m_Center": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_Extent": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     }
+    }
+   }
+  },
+  {
+   "Name": "Sand_3",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "Bounds": {
+     "m_Center": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_Extent": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     }
+    }
+   }
+  },
+  {
+   "Name": "Sand_4",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "Bounds": {
+     "m_Center": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_Extent": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     }
+    }
+   }
+  }
+ ]
+}

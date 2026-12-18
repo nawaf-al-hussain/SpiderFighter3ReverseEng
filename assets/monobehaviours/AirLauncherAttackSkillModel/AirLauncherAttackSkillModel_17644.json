@@ -1,0 +1,220 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 34309406720
+ },
+ "m_Name": "AirLauncAttack",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "air_launch",
+ "skillFamily": 1,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 6,
+ "useButtonTrigger": 1,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17645
+ },
+ "extraSearchConfigs": [],
+ "jumpPrepareAnimation": {
+  "parameterName": "HandsSkill",
+  "parameterValue": 100
+ },
+ "jumpAnimation": {
+  "parameterName": "HandsSkill",
+  "parameterValue": 101
+ },
+ "jumpCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 10.044137001037598,
+    "outSlope": 10.044137001037598,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.16641521453857422
+   },
+   {
+    "time": 0.08042726665735245,
+    "value": 0.4474521577358246,
+    "inSlope": 2.8834877014160156,
+    "outSlope": 2.8834877014160156,
+    "weightedMode": 0,
+    "inWeight": 0.5720751881599426,
+    "outWeight": 0.3676164150238037
+   },
+   {
+    "time": 0.19452355802059174,
+    "value": 0.7016457915306091,
+    "inSlope": 1.422784686088562,
+    "outSlope": 1.422784686088562,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0038241147994995,
+    "value": 1.0023574829101562,
+    "inSlope": 0.04654691740870476,
+    "outSlope": 0.04654691740870476,
+    "weightedMode": 0,
+    "inWeight": 0.1013384461402893,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "distanceBetweenUnits": 1.350000023841858,
+ "boundsLimist": 0.27000001072883606,
+ "attackAnimations": [
+  {
+   "parameterName": "HandsSkill",
+   "parameterValue": 102
+  },
+  {
+   "parameterName": "HandsSkill",
+   "parameterValue": 103
+  },
+  {
+   "parameterName": "HandsSkill",
+   "parameterValue": 104
+  }
+ ],
+ "landAnimations": [
+  {
+   "parameterName": "HandsSkill",
+   "parameterValue": 1020
+  },
+  {
+   "parameterName": "HandsSkill",
+   "parameterValue": 1030
+  },
+  {
+   "parameterName": "HandsSkill",
+   "parameterValue": 1040
+  }
+ ],
+ "attackCombo": {
+  "m_FileID": 0,
+  "m_PathID": 17119
+ },
+ "availableForContinueAttackIndexes": [
+  0,
+  1,
+  2,
+  4
+ ],
+ "hitsForExit": [
+  {
+   "attackIndex": 3,
+   "hitIndex": 1041,
+   "knockDownIndex": 1041
+  },
+  {
+   "attackIndex": 5,
+   "hitIndex": 1061,
+   "knockDownIndex": 1061
+  },
+  {
+   "attackIndex": 6,
+   "hitIndex": 107,
+   "knockDownIndex": 1071
+  }
+ ],
+ "MinHoverHeight": 3.0,
+ "HoverTime": 1.0,
+ "HoverHeight": 0.20000000298023224,
+ "HoverCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.6421207785606384,
+    "value": 0.24089151620864868,
+    "inSlope": 1.1677181720733643,
+    "outSlope": 1.1677181720733643,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 2.0,
+    "outSlope": 2.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "HoverAnimationsSlowDownCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 2.0,
+    "outSlope": 2.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "FallingStateKey": "FallingState",
+ "BeginFallTrigger": "Fall",
+ "BeginFallId": 1,
+ "AnimationsSlowDownFactor": 0.5,
+ "DelayBeforeFalling": 0.20000000298023224
+}

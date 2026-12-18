@@ -1,0 +1,73 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3204
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 81168171008
+ },
+ "m_Name": "",
+ "_charactersListRectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 16304
+ },
+ "_tabsListRectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 12015
+ },
+ "_skillDetailsRectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 15969
+ },
+ "_skillTreeRectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 12810
+ },
+ "_collapsedHorizontalAnchors": {
+  "x": 0.30000001192092896,
+  "y": 0.699999988079071
+ },
+ "_expandedHorizontalAnchors": {
+  "x": 0.10000000149011612,
+  "y": 0.5
+ },
+ "_charactersListFadeDuration": 0.30000001192092896,
+ "_charactersListFadeDelay": 0.0,
+ "_charactersListMovementDuration": 0.30000001192092896,
+ "_charactersListMovementDelay": 0.0,
+ "_charactersListVisiblePosition": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "_charactersListHiddenPosition": {
+  "x": -600.0,
+  "y": 0.0
+ },
+ "_tabsListFadeDuration": 0.30000001192092896,
+ "_tabsListFadeDelay": 0.0,
+ "_tabsListMovementDuration": 0.30000001192092896,
+ "_tabsListMovementDelay": 0.0,
+ "_tabsListVisiblePosition": {
+  "x": 286.0,
+  "y": 0.0
+ },
+ "_tabsListHiddenPosition": {
+  "x": -314.0,
+  "y": 0.0
+ },
+ "_skillDetailsFadeDuration": 0.30000001192092896,
+ "_skillDetailsFadeDelay": 0.0,
+ "_skillDetailsMovementDuration": 0.30000001192092896,
+ "_skillDetailsMovementDelay": 0.0,
+ "_skillDetailsVisiblePosition": {
+  "x": -138.0,
+  "y": 42.0
+ },
+ "_skillDetailsHiddenPosition": {
+  "x": 600.0,
+  "y": 42.0
+ },
+ "_skillTreeMovementDuration": 0.30000001192092896
+}

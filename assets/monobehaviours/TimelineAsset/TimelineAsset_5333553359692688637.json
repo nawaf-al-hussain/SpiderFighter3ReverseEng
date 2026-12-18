@@ -1,0 +1,69 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "03_06_End_Third_Mission_NoirTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333578302514391660
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333437946552056873
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333448956598363188
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333618943259925042
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333514686466279631
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333389933575878744
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333416402006326957
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333483666397754258
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333639999381347402
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333424249017100551
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5333583771507959277
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

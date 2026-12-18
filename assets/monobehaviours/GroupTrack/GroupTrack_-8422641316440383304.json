@@ -1,0 +1,98 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Funs",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -8422765235887404128
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422841312773963293
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422781501771166067
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422711674572012644
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422667603971251809
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422810419291028778
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422787192164418694
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422640381425217409
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422842080634272056
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422836479660306179
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422787856257643604
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422679084328689744
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422578485545212104
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422796401079157954
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422833103379658158
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422784081916053868
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8422644252265333404
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

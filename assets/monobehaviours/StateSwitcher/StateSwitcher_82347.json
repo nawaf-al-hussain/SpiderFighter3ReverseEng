@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6563
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 135794786304
+ },
+ "m_Name": "",
+ "states": [
+  "Apocaliptic",
+  "Default"
+ ],
+ "elements": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 82835
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 81386
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 80870
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 78373
+  }
+ ]
+}

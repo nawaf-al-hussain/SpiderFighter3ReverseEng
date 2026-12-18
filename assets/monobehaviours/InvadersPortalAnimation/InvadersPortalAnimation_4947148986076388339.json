@@ -1,0 +1,137 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4947190994372120034
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7179241112828116992
+ },
+ "m_Name": "",
+ "_scaleContainer": {
+  "m_FileID": 0,
+  "m_PathID": 4946950867943197890
+ },
+ "_scale": {
+  "x": 2.0,
+  "y": 2.799999952316284,
+  "z": 1.5
+ },
+ "_portalCoreRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 4947128393604271576
+ },
+ "_spawnPortalEffect": {
+  "m_FileID": 0,
+  "m_PathID": 4946999197949466415
+ },
+ "_reactionWPOAnimationEase": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.062326326966285706,
+    "outSlope": 0.062326326966285706,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.6695083975791931
+   },
+   {
+    "time": 0.1349017471075058,
+    "value": -0.2559332549571991,
+    "inSlope": 0.2334079146385193,
+    "outSlope": 0.2334079146385193,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.1961849480867386
+   },
+   {
+    "time": 0.34479764103889465,
+    "value": 0.9947205185890198,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6125154495239258,
+    "value": -0.14924320578575134,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7909421920776367,
+    "value": 0.07060210406780243,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9071652293205261,
+    "value": -0.060480065643787384,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.99871826171875,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.2462311089038849,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_reactionEffectEase": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 2.0,
+    "outSlope": 2.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.3148654103279114,
+    "value": 0.6552127003669739,
+    "inSlope": 0.8314055800437927,
+    "outSlope": 0.8314055800437927,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.10056734085083008
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_reactionEffect": {
+  "m_FileID": 0,
+  "m_PathID": 4946936408840705046
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "Iron_Enemy_Spider_Timeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370785588291057221
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370761166014158592
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370699846545829630
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370685146870325595
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370764132420079330
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370641093503884054
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370710635624325341
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370629652262476264
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370799372732340094
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5370624332949769948
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

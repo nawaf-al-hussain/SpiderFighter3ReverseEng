@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "02_BattleInCityTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -7259324024154850616
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7259339056109671296
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7259254586242868698
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7259268712884007148
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7259279874979927047
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7259275815924931337
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

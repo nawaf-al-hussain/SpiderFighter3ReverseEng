@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2591
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 135794786304
+ },
+ "m_Name": "",
+ "states": [
+  "Enable",
+  "Disable"
+ ],
+ "elements": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 81730
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 78380
+  }
+ ]
+}

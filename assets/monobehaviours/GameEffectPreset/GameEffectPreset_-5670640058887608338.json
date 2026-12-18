@@ -1,0 +1,61 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6420292290459205632
+ },
+ "m_Name": "ZoomCamara",
+ "zoom": 0,
+ "zoomConfig": {
+  "zoomInDuration": 0.0,
+  "zoomInCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "zoomDuration": 0.0,
+  "zoomOutDuration": 0.0,
+  "zoomOutCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "zoom": 0.0
+ },
+ "slowMotion": 0,
+ "SlowMotionConfig": {
+  "duration": 0.0,
+  "scaleCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  }
+ },
+ "shake": 0,
+ "shakeIntence": 0.0,
+ "HapticEffectPreset": {
+  "AndroidPreset": {
+   "IsEnabled": 0,
+   "HapticClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "HapticPreset": 0
+  },
+  "IosPreset": {
+   "IsEnabled": 0,
+   "HapticClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "HapticPreset": 0
+  }
+ }
+}

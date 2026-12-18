@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1998
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 45701136384
+ },
+ "m_Name": "SR_",
+ "BottomHandle": {
+  "m_FileID": 0,
+  "m_PathID": 1997
+ },
+ "BottomLeftHandle": {
+  "m_FileID": 0,
+  "m_PathID": 1995
+ },
+ "BottomRightHandle": {
+  "m_FileID": 0,
+  "m_PathID": 1981
+ },
+ "DefaultAlignment": 2,
+ "LeftHandle": {
+  "m_FileID": 0,
+  "m_PathID": 1994
+ },
+ "RightHandle": {
+  "m_FileID": 0,
+  "m_PathID": 1969
+ },
+ "TopHandle": {
+  "m_FileID": 0,
+  "m_PathID": 2062
+ },
+ "TopLeftHandle": {
+  "m_FileID": 0,
+  "m_PathID": 1815
+ },
+ "TopRightHandle": {
+  "m_FileID": 0,
+  "m_PathID": 1869
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 126936416256
+ },
+ "m_Name": "PFX_Spider_HandRightWebHandAdd",
+ "EffectId": {
+  "value": "Spider_WebHandAdd"
+ },
+ "Lifetime": 1.0,
+ "useRealtime": 0,
+ "UseUnitMesh": 0,
+ "UseCustomMesh": 0,
+ "CustomMeshName": "",
+ "AttachToBoneRotation": 1,
+ "AttachToBoneTranslation": 1,
+ "Bone": 18,
+ "NonHumanoidBone": "",
+ "Offset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "isRelativeOffset": 0,
+ "boneRotation": 0,
+ "Rotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "setScale": 1,
+ "Scale": {
+  "x": 0.20000000298023224,
+  "y": 0.20000000298023224,
+  "z": 0.20000000298023224
+ }
+}

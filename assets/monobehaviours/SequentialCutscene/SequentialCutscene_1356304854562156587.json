@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1356319777489154726
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3218900372714160128
+ },
+ "m_Name": "",
+ "director": {
+  "m_FileID": 0,
+  "m_PathID": 1356228398388724329
+ },
+ "rebindBundles": [],
+ "references": {
+  "version": 2,
+  "RefIds": []
+ }
+}

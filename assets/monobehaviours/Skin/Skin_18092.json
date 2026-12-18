@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 88634032128
+ },
+ "m_Name": "MA_Hittable_Dummy",
+ "skin": {
+  "m_AssetGUID": "92f97edf460aedb4e8be54f9c36c2faa",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "defaultScale": {
+  "x": 1.75,
+  "y": 1.75,
+  "z": 1.75
+ }
+}

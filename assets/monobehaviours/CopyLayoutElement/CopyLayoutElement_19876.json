@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2069
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 56421777408
+ },
+ "m_Name": "SR_",
+ "CopyMinHeight": 0,
+ "CopyMinWidth": 1,
+ "CopyPreferredHeight": 0,
+ "CopyPreferredWidth": 0,
+ "CopySource": {
+  "m_FileID": 0,
+  "m_PathID": 11309
+ },
+ "PaddingMinHeight": 0.0,
+ "PaddingMinWidth": 0.0,
+ "PaddingPreferredHeight": 0.0,
+ "PaddingPreferredWidth": 0.0
+}

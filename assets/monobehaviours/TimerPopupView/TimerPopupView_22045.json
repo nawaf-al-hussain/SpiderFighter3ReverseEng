@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5600
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 147555614720
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16337
+ },
+ "timerRoot": {
+  "m_FileID": 0,
+  "m_PathID": 5689
+ },
+ "timerLabel": {
+  "m_FileID": 0,
+  "m_PathID": 25104
+ },
+ "timerAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 7368
+ },
+ "below10AnimationName": "TImerBelow10",
+ "below0AnimationName": "TImerBelow0",
+ "decimalsAfter": 30.0
+}

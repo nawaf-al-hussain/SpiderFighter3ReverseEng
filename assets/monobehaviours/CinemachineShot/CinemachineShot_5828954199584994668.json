@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3317287829565865984
+ },
+ "m_Name": "CinemachineShot",
+ "DisplayName": "",
+ "VirtualCamera": {
+  "exposedName": {
+   "id": "1702363540"
+  },
+  "defaultValue": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ }
+}

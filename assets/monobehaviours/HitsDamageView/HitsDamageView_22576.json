@@ -1,0 +1,59 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6581
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18186502144
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_damageMultiplierLabel": {
+  "m_FileID": 0,
+  "m_PathID": 20856
+ },
+ "_damageMultiplierScaleDelay": 0.15000000596046448,
+ "_damageMultiplierScaleTime": 0.20000000298023224,
+ "_damageMultiplierScaleMultiplier": 1.5,
+ "_canvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16510
+ },
+ "_autoHideTime": 1.5,
+ "_hideAnimationDuration": 0.4000000059604645,
+ "_itemHideDelay": 0.05000000074505806,
+ "_itemHideDuration": 0.20000000298023224,
+ "_items": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3422
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5029
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6120
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2755
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3068
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5717
+  }
+ ],
+ "_showItemAnimationName": "HitDamage_Show",
+ "_hideItemAnimationName": "HitDamage_Hide"
+}

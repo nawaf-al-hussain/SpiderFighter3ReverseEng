@@ -1,0 +1,291 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 148109262848
+ },
+ "m_Name": "GangsterJetpackJumpEvasion",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "gangster_jetpack_evasion",
+ "skillFamily": 2,
+ "maxCharges": 1,
+ "chargeCooldown": 2.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 10,
+ "useButtonTrigger": 0,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "extraSearchConfigs": [],
+ "_jetPackAdditionalEffectId": "jetpack",
+ "_jumpAnimation": {
+  "parameterName": "HandsSkill",
+  "parameterValue": 11
+ },
+ "_jumpCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_flyAnimation": {
+  "parameterName": "HandsSkill",
+  "parameterValue": 14
+ },
+ "_flyCurve": {
+  "m_Curve": [
+   {
+    "time": 0.018912773579359055,
+    "value": 2.0447940826416016,
+    "inSlope": -0.0722932368516922,
+    "outSlope": -0.0722932368516922,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.31152260303497314
+   },
+   {
+    "time": 0.10126523673534393,
+    "value": 2.0447940826416016,
+    "inSlope": -0.07859406620264053,
+    "outSlope": -0.07859406620264053,
+    "weightedMode": 0,
+    "inWeight": 0.7926209568977356,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.1388120800256729,
+    "value": -0.955206036567688,
+    "inSlope": -0.03915315866470337,
+    "outSlope": -0.03915315866470337,
+    "weightedMode": 0,
+    "inWeight": 0.6798145771026611,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.16522729396820068,
+    "value": 1.9997227191925049,
+    "inSlope": 17.199487686157227,
+    "outSlope": 17.199487686157227,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.39627936482429504
+   },
+   {
+    "time": 0.18539807200431824,
+    "value": -0.9920573234558105,
+    "inSlope": 66.79535675048828,
+    "outSlope": 66.79535675048828,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.215163916349411,
+    "value": 2.015169143676758,
+    "inSlope": 2.1382102966308594,
+    "outSlope": 2.1382102966308594,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.24634502828121185,
+    "value": -1.001697301864624,
+    "inSlope": 24.465007781982422,
+    "outSlope": 24.465007781982422,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.28116607666015625,
+    "value": 4.071138381958008,
+    "inSlope": 17.905956268310547,
+    "outSlope": 17.905956268310547,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.32717883586883545,
+    "value": -0.9843349456787109,
+    "inSlope": -11.4427490234375,
+    "outSlope": -11.4427490234375,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.36158519983291626,
+    "value": 2.008523941040039,
+    "inSlope": 9.077899932861328,
+    "outSlope": 9.077899932861328,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.4223622977733612,
+    "value": -2.174752712249756,
+    "inSlope": 12.70663070678711,
+    "outSlope": 12.70663070678711,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.4665250778198242,
+    "value": 1.987283706665039,
+    "inSlope": 28.811004638671875,
+    "outSlope": 28.811004638671875,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.5484172105789185,
+    "value": -1.0116939544677734,
+    "inSlope": 23.989959716796875,
+    "outSlope": 23.989959716796875,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.6078577041625977,
+    "value": 4.017030715942383,
+    "inSlope": 8.880928039550781,
+    "outSlope": 8.880928039550781,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7007676362991333,
+    "value": -2.192988872528076,
+    "inSlope": -4.7072906494140625,
+    "outSlope": -4.7072906494140625,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7745650410652161,
+    "value": 2.0447940826416016,
+    "inSlope": 9.200271606445312,
+    "outSlope": 9.200271606445312,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.8514407873153687,
+    "value": -0.955206036567688,
+    "inSlope": 4.041841506958008,
+    "outSlope": 4.041841506958008,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9151246547698975,
+    "value": 2.0447940826416016,
+    "inSlope": -0.06465693563222885,
+    "outSlope": -0.06465693563222885,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0172038078308105,
+    "value": 2.0447940826416016,
+    "inSlope": 0.20328611135482788,
+    "outSlope": 0.20328611135482788,
+    "weightedMode": 0,
+    "inWeight": 0.25432664155960083,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_landAnimation": {
+  "parameterName": "HandsSkill",
+  "parameterValue": 13
+ },
+ "_landingCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 1.9038461446762085,
+    "outSlope": 1.9038461446762085,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.025974025949835777
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.06206817179918289,
+    "outSlope": 0.06206817179918289,
+    "weightedMode": 1,
+    "inWeight": 0.4131106734275818,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_distanceFromPlayer": 15.0,
+ "_speed": 8.0,
+ "_maxSpeed": 30.0,
+ "_height": 2.0,
+ "_movementTimeout": 3.0
+}

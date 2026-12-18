@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 126936416256
+ },
+ "m_Name": "SpiderBNDLasers_ClawLaser_BL",
+ "EffectId": {
+  "value": "FX_Spider_BND_Laser"
+ },
+ "Lifetime": 5.0,
+ "useRealtime": 0,
+ "UseUnitMesh": 0,
+ "UseCustomMesh": 0,
+ "CustomMeshName": "",
+ "AttachToBoneRotation": 0,
+ "AttachToBoneTranslation": 1,
+ "Bone": 54,
+ "NonHumanoidBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/Claws_Main/DEF_Claws_Bot_01.l/DEF_Claws_Bot_02.l/DEF_Claws_Bot_03.l/DEF_Claws_Bot_04.l/DEF_Claws_Bot_05.l",
+ "Offset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "isRelativeOffset": 0,
+ "boneRotation": 0,
+ "Rotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "setScale": 1,
+ "Scale": {
+  "x": 0.699999988079071,
+  "y": 0.699999988079071,
+  "z": 2.0
+ }
+}

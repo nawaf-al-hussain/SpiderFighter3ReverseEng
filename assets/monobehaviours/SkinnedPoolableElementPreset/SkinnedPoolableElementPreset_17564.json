@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 172620775424
+ },
+ "m_Name": "SandmanDesertVortexPoolableElementPreset",
+ "defaultPoolableElementId": {
+  "value": "Sandman_Tornado_VFX"
+ },
+ "poolableElementPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "sandman_air"
+   },
+   "PoolableElementId": {
+    "value": "Sandman_Air_Tornado_VFX"
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_lava"
+   },
+   "PoolableElementId": {
+    "value": "Sandman_Lava_Tornado_VFX"
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_water"
+   },
+   "PoolableElementId": {
+    "value": "Sandman_Water_Tornado_VFX"
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_gold"
+   },
+   "PoolableElementId": {
+    "value": "Sandman_Gold_Tornado_VFX"
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 80178315264
+ },
+ "m_Name": "Wolverine_FuryWhirlwind",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "wolverine_fury_whirlwind",
+ "skillFamily": 5,
+ "maxCharges": 1,
+ "chargeCooldown": 5.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 5,
+ "useButtonTrigger": 2,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17808
+ },
+ "extraSearchConfigs": [],
+ "combos": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17806
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17807
+  }
+ ],
+ "comboMaxRepeatTimes": 3,
+ "minMaxDistance": {
+  "x": 10.0,
+  "y": 20.0
+ },
+ "splashDistance": 3.0,
+ "splashDelay": 0.09000000357627869,
+ "velocityMultiplier": 2.0
+}

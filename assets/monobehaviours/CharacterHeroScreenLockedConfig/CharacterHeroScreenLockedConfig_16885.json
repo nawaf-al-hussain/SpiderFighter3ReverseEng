@@ -1,0 +1,221 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 144703488000
+ },
+ "m_Name": "CharacterHeroScreenLockedConfig",
+ "items": [
+  {
+   "characterId": {
+    "value": "IronMan"
+   },
+   "spriteAssetId": {
+    "value": "AvailableForPercents_icon"
+   },
+   "stateString": {
+    "mTerm": "screen_heroes/CompleteMissionsToUnlock",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "buttonString": {
+    "mTerm": "",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "isPercentage": 1
+  },
+  {
+   "characterId": {
+    "value": "Hulk"
+   },
+   "spriteAssetId": {
+    "value": "AvailableForPercents_icon"
+   },
+   "stateString": {
+    "mTerm": "screen_heroes/CompleteMissionsToUnlock",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "buttonString": {
+    "mTerm": "",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "isPercentage": 1
+  },
+  {
+   "characterId": {
+    "value": "Deadpool"
+   },
+   "spriteAssetId": {
+    "value": "AvailableInProgress_icon"
+   },
+   "stateString": {
+    "mTerm": "",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "buttonString": {
+    "mTerm": "",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "isPercentage": 0
+  },
+  {
+   "characterId": {
+    "value": "Captain"
+   },
+   "spriteAssetId": {
+    "value": "AvailableInProgress_icon"
+   },
+   "stateString": {
+    "mTerm": "",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "buttonString": {
+    "mTerm": "",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "isPercentage": 0
+  },
+  {
+   "characterId": {
+    "value": "Wolverine"
+   },
+   "spriteAssetId": {
+    "value": "CompleteEventWolverine"
+   },
+   "stateString": {
+    "mTerm": "screen_heroes/CompleteEvent",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "buttonString": {
+    "mTerm": "common_button/ToEvent",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "isPercentage": 0
+  },
+  {
+   "characterId": {
+    "value": "Venom"
+   },
+   "spriteAssetId": {
+    "value": "CompleteEvent_icon"
+   },
+   "stateString": {
+    "mTerm": "screen_heroes/CompleteEvent",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "buttonString": {
+    "mTerm": "common_button/ToEvent",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "isPercentage": 0
+  },
+  {
+   "characterId": {
+    "value": "HackerGirl"
+   },
+   "spriteAssetId": {
+    "value": "CompleteQuest_icon"
+   },
+   "stateString": {
+    "mTerm": "screen_heroes/CompleteEvent",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "buttonString": {
+    "mTerm": "common_button/ToQuest",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "isPercentage": 0
+  },
+  {
+   "characterId": {
+    "value": "Sandman"
+   },
+   "spriteAssetId": {
+    "value": "AvailableInCampaign_icon"
+   },
+   "stateString": {
+    "mTerm": "screen_heroes/CompleteMissionsToUnlock",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "buttonString": {
+    "mTerm": "common_button/ToQuest",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "isPercentage": 0
+  },
+  {
+   "characterId": {
+    "value": "Spider_BND"
+   },
+   "spriteAssetId": {
+    "value": "CompleteEventBND"
+   },
+   "stateString": {
+    "mTerm": "screen_heroes/CompleteMissionsToUnlock",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "buttonString": {
+    "mTerm": "common_button/ToQuest",
+    "mRTL_IgnoreArabicFix": 0,
+    "mRTL_MaxLineLength": 0,
+    "mRTL_ConvertNumbers": 0,
+    "m_DontLocalizeParameters": 0
+   },
+   "isPercentage": 0
+  }
+ ]
+}

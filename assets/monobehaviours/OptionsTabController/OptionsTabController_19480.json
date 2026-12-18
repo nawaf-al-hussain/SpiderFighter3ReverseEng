@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2135
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 102055804928
+ },
+ "m_Name": "SR_",
+ "ActionControlPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 19867
+ },
+ "CategoryGroupPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 19290
+ },
+ "ContentContainer": {
+  "m_FileID": 0,
+  "m_PathID": 11589
+ },
+ "NoOptionsNotice": {
+  "m_FileID": 0,
+  "m_PathID": 1873
+ },
+ "PinButton": {
+  "m_FileID": 0,
+  "m_PathID": 19281
+ },
+ "PinPromptSpacer": {
+  "m_FileID": 0,
+  "m_PathID": 1908
+ },
+ "PinPromptText": {
+  "m_FileID": 0,
+  "m_PathID": 1821
+ }
+}

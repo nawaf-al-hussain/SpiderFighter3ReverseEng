@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 11480
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 160155303936
+ },
+ "m_Name": "",
+ "isStopOnStart": 0,
+ "stopObjects": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5719
+  }
+ ],
+ "signalSet": []
+}

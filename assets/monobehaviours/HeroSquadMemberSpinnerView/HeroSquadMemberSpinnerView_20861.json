@@ -1,0 +1,78 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5361
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6912212992
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16360
+ },
+ "backgroundIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "selectedBackGOs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2738
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6001
+  }
+ ],
+ "activeBack": {
+  "m_FileID": 0,
+  "m_PathID": 6607
+ },
+ "deadBack": {
+  "m_FileID": 0,
+  "m_PathID": 1095
+ },
+ "characterIcon": {
+  "m_FileID": 0,
+  "m_PathID": 23243
+ },
+ "nameHPPanel": {
+  "m_FileID": 0,
+  "m_PathID": 5040
+ },
+ "nameLabel": {
+  "m_FileID": 0,
+  "m_PathID": 25164
+ },
+ "health": {
+  "m_FileID": 0,
+  "m_PathID": 23200
+ },
+ "deadMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 80
+ },
+ "tutorialTargetObjectView": {
+  "m_FileID": 0,
+  "m_PathID": 2659
+ },
+ "memberTypeLabel": {
+  "m_FileID": 0,
+  "m_PathID": 24009
+ },
+ "timeLeftLabel": {
+  "m_FileID": 0,
+  "m_PathID": 24393
+ },
+ "memberTypeGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5966
+ },
+ "timeLeftGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6321
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2637
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41859153920
+ },
+ "m_Name": "",
+ "slowMotionTimeScale": 0.20000000298023224
+}

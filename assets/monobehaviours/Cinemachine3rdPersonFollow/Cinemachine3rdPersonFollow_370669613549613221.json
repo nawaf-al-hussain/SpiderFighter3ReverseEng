@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 370543470183874907
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8660891762635571200
+ },
+ "m_Name": "",
+ "Damping": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "ShoulderOffset": {
+  "x": -0.6000000238418579,
+  "y": 3.9800000190734863,
+  "z": -0.029999999329447746
+ },
+ "VerticalArmLength": 0.4000000059604645,
+ "CameraSide": 1.0,
+ "CameraDistance": 2.0,
+ "CameraCollisionFilter": {
+  "m_Bits": 0
+ },
+ "IgnoreTag": "",
+ "CameraRadius": 0.20000000298023224,
+ "DampingIntoCollision": 0.0,
+ "DampingFromCollision": 2.0
+}

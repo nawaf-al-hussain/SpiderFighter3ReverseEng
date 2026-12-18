@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8681653698778120087
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4504485897479127040
+ },
+ "m_Name": "",
+ "Health": 50.0,
+ "MaxDamage": Infinity,
+ "minHealth": 0.10000000149011612,
+ "steerPercent": 1.0,
+ "driveReceiver": 1,
+ "vehicle": {
+  "m_FileID": 0,
+  "m_PathID": 8681533156330198571
+ },
+ "view": {
+  "m_FileID": 0,
+  "m_PathID": 8681637907596227384
+ },
+ "MaxBrakeTorque": 3000.0,
+ "RollFrictionBrakeTorque": 200.0,
+ "HandBrakeWheel": 0,
+ "WheelHub": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "MaxVisualDamageAngle": 5.0,
+ "ABS": 1.0,
+ "AntiRollBar": 0.800000011920929,
+ "AntiRollWheel": {
+  "m_FileID": 0,
+  "m_PathID": 8681695733254475085
+ },
+ "MaxSuspensionWheelAngle": 5.0,
+ "DependentSuspension": 0
+}

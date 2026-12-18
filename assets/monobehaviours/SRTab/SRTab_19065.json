@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2175
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 100193533952
+ },
+ "m_Name": "SR_",
+ "HeaderExtraContent": {
+  "m_FileID": 0,
+  "m_PathID": 11263
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 1031
+ },
+ "IconExtraContent": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "IconStyleKey": "Icon_System",
+ "SortIndex": 5,
+ "TabButton": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_title": "Unit",
+ "_longTitle": "Unit State",
+ "_key": "UnitState"
+}

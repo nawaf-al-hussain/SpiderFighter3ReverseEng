@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 48972693504
+ },
+ "m_Name": "HighlightPlusRenderPassFeature",
+ "m_Active": 0,
+ "renderPassEvent": 500,
+ "clearStencil": 0,
+ "previewInEditMode": 1,
+ "showInPreviewCamera": 1
+}

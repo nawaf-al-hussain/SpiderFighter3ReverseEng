@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6336752099107274752
+ },
+ "m_Name": "Overpaint_HackerGirl_Atlas",
+ "atlasFile": {
+  "m_FileID": 0,
+  "m_PathID": 6277141699311161164
+ },
+ "materials": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -7015350420908314869
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2262773236758203241
+  }
+ ]
+}

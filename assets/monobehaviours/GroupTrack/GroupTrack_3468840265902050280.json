@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Cap",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 3468675989218714409
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3468884074232738549
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3468621455265716801
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3468801069043237675
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3468814663415457719
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3468732875339190469
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

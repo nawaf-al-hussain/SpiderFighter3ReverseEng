@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "VFX",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -2572514036106869144
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572667336995197807
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572464787025917670
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572667465384214349
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572410838710510876
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572587781506257274
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -2572500110706461231
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

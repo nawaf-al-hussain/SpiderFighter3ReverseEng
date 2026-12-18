@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -6641969161202019742
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -422038996151959552
+ },
+ "m_Name": "",
+ "indicatorId": {
+  "value": "PunchCrystal"
+ }
+}

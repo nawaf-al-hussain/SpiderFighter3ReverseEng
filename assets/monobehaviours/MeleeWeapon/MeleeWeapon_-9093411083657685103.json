@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -9093338166117876880
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -3915590921588047872
+ },
+ "m_Name": "",
+ "rigidBody": {
+  "m_FileID": 0,
+  "m_PathID": -9093389119113003597
+ },
+ "bodyCollider": {
+  "m_FileID": 0,
+  "m_PathID": -9093416543654314781
+ },
+ "detectTrigger": {
+  "m_FileID": 0,
+  "m_PathID": -9093602402746266551
+ },
+ "Laser": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "MuzzleFlashPosition": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_preset": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

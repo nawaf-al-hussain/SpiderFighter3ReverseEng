@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 76336332800
+ },
+ "m_Name": "SuperfansTeamSetConfig",
+ "maxMembersCount": 9999,
+ "superfans": [
+  {
+   "superfanId": {
+    "value": "Superfan_Woman_1"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18324
+    },
+    "useCharacterSkin": 0
+   }
+  },
+  {
+   "superfanId": {
+    "value": "Superfan_Woman_2"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18325
+    },
+    "useCharacterSkin": 0
+   }
+  },
+  {
+   "superfanId": {
+    "value": "Companion_SpiderVerse_001"
+   },
+   "companionModel": {
+    "lifetime": -1.0,
+    "attractivenessAsTarget": 3.0,
+    "preset": {
+     "m_FileID": 0,
+     "m_PathID": 18332
+    },
+    "useCharacterSkin": 0
+   }
+  }
+ ],
+ "spawnVariantType": 1
+}

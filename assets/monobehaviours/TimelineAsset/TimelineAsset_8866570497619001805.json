@@ -1,0 +1,81 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "22_Dialog_BanditTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866721583532151446
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866551497745909537
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866741960429326708
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866676680738067303
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866719188659989410
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866739760663779860
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866649184336798071
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866691986616027758
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866551100831439611
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866646636575870995
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866595515880058000
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866504383138060984
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866547537745978534
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8866651073434930569
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

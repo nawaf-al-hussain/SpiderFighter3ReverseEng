@@ -1,0 +1,47 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6345
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 105428025344
+ },
+ "m_Name": "",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "_unit": {
+  "m_FileID": 0,
+  "m_PathID": 24017
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "unitTarget": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "target": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "VolumeColor": {
+  "r": 0.0,
+  "g": 1.0,
+  "b": 0.008930683135986328,
+  "a": 1.0
+ }
+}

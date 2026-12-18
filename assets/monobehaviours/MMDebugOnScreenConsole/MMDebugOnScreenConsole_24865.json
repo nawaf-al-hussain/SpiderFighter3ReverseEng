@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6566
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32195477504
+ },
+ "m_Name": "",
+ "Container": {
+  "m_FileID": 0,
+  "m_PathID": 12948
+ },
+ "BackgroundImage": {
+  "m_FileID": 0,
+  "m_PathID": 25206
+ },
+ "ConsoleText": {
+  "m_FileID": 0,
+  "m_PathID": 25184
+ },
+ "LabelColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "ValueColor": "#FFC400",
+ "ValueSizeRatio": 1.350000023841858
+}

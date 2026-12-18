@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5533716534926508032
+ },
+ "m_Name": "PFX_Skinned_WolverineBeast_Combo2_3",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 6082341357388491623
+ },
+ "effectPresetsBySkin": []
+}

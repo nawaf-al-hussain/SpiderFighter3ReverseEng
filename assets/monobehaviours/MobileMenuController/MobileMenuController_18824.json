@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1777
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41188065280
+ },
+ "m_Name": "SR_",
+ "_maxMenuWidth": 185.0,
+ "_peekAmount": 45.0,
+ "Content": {
+  "m_FileID": 0,
+  "m_PathID": 11240
+ },
+ "Menu": {
+  "m_FileID": 0,
+  "m_PathID": 11248
+ },
+ "OpenButton": {
+  "m_FileID": 0,
+  "m_PathID": 18963
+ },
+ "TabController": {
+  "m_FileID": 0,
+  "m_PathID": 18870
+ }
+}

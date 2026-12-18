@@ -1,0 +1,82 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Enemy",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -8807088887362485591
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807190823394101107
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807114975609152378
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807129210231189403
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807136886798085347
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807128411839866191
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807251051035632202
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807324446034842995
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807146682999684325
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807300272586684155
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807146524107721808
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807239747520768838
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807187708030884472
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4860959424753833680
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -3738159199532613632
+ },
+ "m_Name": "",
+ "dummyLootBox": {
+  "m_FileID": 0,
+  "m_PathID": 4861069261774068909
+ },
+ "presetKey": {
+  "value": "77ae5e2fe8ecdec4e947a43e8ee2fb24"
+ },
+ "worldSpaceIndicatorId": {
+  "value": ""
+ }
+}

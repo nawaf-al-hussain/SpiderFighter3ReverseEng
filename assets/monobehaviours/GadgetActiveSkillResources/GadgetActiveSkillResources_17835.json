@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 163393306624
+ },
+ "m_Name": "GadgetActiveSkillResources StunTurret",
+ "resource": {
+  "skillFamily": 5,
+  "model": {
+   "m_FileID": 0,
+   "m_PathID": 17679
+  },
+  "icon": {
+   "m_FileID": 0,
+   "m_PathID": 1401
+  }
+ }
+}

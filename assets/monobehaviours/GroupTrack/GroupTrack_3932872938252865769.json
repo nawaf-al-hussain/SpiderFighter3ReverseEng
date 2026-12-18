@@ -1,0 +1,170 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "AntiFa",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 3933028059202882133
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932994022708661070
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3933026621503536926
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932852636405584071
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932855654328792056
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932995581907932129
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932791799334899682
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932994993883046309
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932969576364073043
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932770878569769054
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932958353371098112
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932956933899220358
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932927774013352067
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3933016863775654158
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932835387846550991
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932964747885234358
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932841170569677122
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932797130416410379
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932917926391000194
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932951602464628262
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932979730661231659
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3933019060046479167
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932999508082455321
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932904544698651677
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3933027157932762703
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932947842314850163
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932911219034673219
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932861820658849211
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932807560742533816
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3933017171186963911
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932922597224897435
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932903007887850638
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932781269187787006
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932897244861659988
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3932794026614710732
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Police",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -1918321229987812369
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918320584591883265
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918532668204584876
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918460260223370741
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918337449865677784
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918390352024490288
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918386891747586267
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918448932395776117
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -1918413249149471441
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 11873
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 85463138304
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 78672
+ },
+ "DefaultState": {
+  "IsEnabled": 0,
+  "AmbushId": {
+   "value": ""
+  }
+ },
+ "States": [
+  {
+   "Name": "Disabled",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "AmbushId": {
+     "value": ""
+    }
+   }
+  },
+  {
+   "Name": "MediumBanneling",
+   "IsDefault": 0,
+   "Data": {
+    "IsEnabled": 1,
+    "AmbushId": {
+     "value": "BNDEvent"
+    }
+   }
+  },
+  {
+   "Name": "HardBanneling",
+   "IsDefault": 0,
+   "Data": {
+    "IsEnabled": 1,
+    "AmbushId": {
+     "value": "AfterBNDApocaliptic"
+    }
+   }
+  }
+ ]
+}

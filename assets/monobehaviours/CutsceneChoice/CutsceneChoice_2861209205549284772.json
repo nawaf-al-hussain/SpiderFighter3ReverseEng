@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2861388386901018397
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 799150776931844096
+ },
+ "m_Name": "",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "choiceWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 2861334174805385676
+ },
+ "answerWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 2861200690586790464
+ },
+ "choiceId": "LoveTriangle",
+ "choiceList": [
+  {
+   "id": "BlackCat",
+   "button": {
+    "m_FileID": 0,
+    "m_PathID": 2861387608553052861
+   }
+  },
+  {
+   "id": "HackerGirl",
+   "button": {
+    "m_FileID": 0,
+    "m_PathID": 2861464280299079470
+   }
+  },
+  {
+   "id": "Both",
+   "button": {
+    "m_FileID": 0,
+    "m_PathID": 2861441424410241750
+   }
+  }
+ ],
+ "delay": 20.0
+}

@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5753
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7465861120
+ },
+ "m_Name": "",
+ "card": {
+  "m_FileID": 0,
+  "m_PathID": 24186
+ },
+ "sampleSourceTexture": 1,
+ "progressAccuracy": 0
+}

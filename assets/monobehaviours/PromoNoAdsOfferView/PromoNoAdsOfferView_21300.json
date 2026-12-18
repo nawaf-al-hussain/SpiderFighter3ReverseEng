@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6481
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 124470165504
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16523
+ },
+ "_closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 22793
+ },
+ "_rewardResourcesViews": [
+  {
+   "_key": 0,
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 5284
+   }
+  },
+  {
+   "_key": 3,
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 6351
+   }
+  }
+ ],
+ "_priceLabel": {
+  "m_FileID": 0,
+  "m_PathID": 24960
+ },
+ "_oldPriceLabel": {
+  "m_FileID": 0,
+  "m_PathID": 22761
+ },
+ "_buyButton": {
+  "m_FileID": 0,
+  "m_PathID": 20261
+ },
+ "_processingSpinnerGameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4909
+ }
+}

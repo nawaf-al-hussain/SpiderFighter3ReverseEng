@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6500
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 119453777920
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16447
+ },
+ "_button": {
+  "m_FileID": 0,
+  "m_PathID": 25633
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 24279
+ },
+ "_aspectRatioFitter": {
+  "m_FileID": 0,
+  "m_PathID": 22954
+ },
+ "_descriptionWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 4839
+ },
+ "_description": {
+  "m_FileID": 0,
+  "m_PathID": 24402
+ },
+ "_descriptionParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 22509
+ },
+ "_petIcon": {
+  "m_FileID": 0,
+  "m_PathID": 21111
+ },
+ "_petWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 4413
+ }
+}

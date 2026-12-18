@@ -1,0 +1,212 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2982
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 148428029952
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16398
+ },
+ "backButton": {
+  "m_FileID": 0,
+  "m_PathID": 23567
+ },
+ "characterView": {
+  "m_FileID": 0,
+  "m_PathID": 25527
+ },
+ "characterSetView": {
+  "m_FileID": 0,
+  "m_PathID": 24910
+ },
+ "_characterSkillTreeView": {
+  "m_FileID": 0,
+  "m_PathID": 21794
+ },
+ "_gadgetSelectView": {
+  "m_FileID": 0,
+  "m_PathID": 20930
+ },
+ "_skinSelectView": {
+  "m_FileID": 0,
+  "m_PathID": 19931
+ },
+ "_decalsEditorView": {
+  "m_FileID": 0,
+  "m_PathID": 25540
+ },
+ "_tabButtonViews": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 25057
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20761
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25600
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21256
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21607
+  }
+ ],
+ "_unlockItems": [
+  {
+   "characterId": {
+    "value": "Captain"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6535
+   },
+   "isBattlePassEnabled": 1
+  },
+  {
+   "characterId": {
+    "value": "Captain"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4712
+   },
+   "isBattlePassEnabled": 0
+  },
+  {
+   "characterId": {
+    "value": "Deadpool"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6535
+   },
+   "isBattlePassEnabled": 1
+  },
+  {
+   "characterId": {
+    "value": "Deadpool"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4662
+   },
+   "isBattlePassEnabled": 0
+  },
+  {
+   "characterId": {
+    "value": "Wolverine"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3544
+   },
+   "isBattlePassEnabled": 1
+  },
+  {
+   "characterId": {
+    "value": "Wolverine"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3544
+   },
+   "isBattlePassEnabled": 0
+  },
+  {
+   "characterId": {
+    "value": "Venom"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3544
+   },
+   "isBattlePassEnabled": 1
+  },
+  {
+   "characterId": {
+    "value": "Venom"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3544
+   },
+   "isBattlePassEnabled": 0
+  },
+  {
+   "characterId": {
+    "value": "HackerGirl"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3544
+   },
+   "isBattlePassEnabled": 1
+  },
+  {
+   "characterId": {
+    "value": "HackerGirl"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3544
+   },
+   "isBattlePassEnabled": 0
+  },
+  {
+   "characterId": {
+    "value": "Sandman"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3544
+   },
+   "isBattlePassEnabled": 0
+  },
+  {
+   "characterId": {
+    "value": "Sandman"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3544
+   },
+   "isBattlePassEnabled": 1
+  },
+  {
+   "characterId": {
+    "value": "Spider_BND"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3544
+   },
+   "isBattlePassEnabled": 0
+  },
+  {
+   "characterId": {
+    "value": "Spider_BND"
+   },
+   "unlockGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3544
+   },
+   "isBattlePassEnabled": 1
+  }
+ ],
+ "_unlockItemsRoot": {
+  "m_FileID": 0,
+  "m_PathID": 3618
+ }
+}

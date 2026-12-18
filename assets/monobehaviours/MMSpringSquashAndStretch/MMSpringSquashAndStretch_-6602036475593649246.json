@@ -1,0 +1,64 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -6602200778562843824
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8285014475497537536
+ },
+ "m_Name": "",
+ "OnEquilibriumReached": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "Target": {
+  "m_FileID": 0,
+  "m_PathID": -6602269168861672296
+ },
+ "TimeScaleMode": 1,
+ "ChannelMode": 0,
+ "Channel": 0,
+ "MMChannelDefinition": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "FloatSpring": {
+  "Damping": 0.25,
+  "Frequency": 4.0,
+  "ClampSettings": {
+   "ClampMin": 0,
+   "ClampMinValue": 0.0,
+   "ClampMinInitial": 0,
+   "ClampMinBounce": 0,
+   "ClampMax": 0,
+   "ClampMaxValue": 10.0,
+   "ClampMaxInitial": 0,
+   "ClampMaxBounce": 0
+  },
+  "SpringDebug": {
+   "CurrentValue": 0.0,
+   "TargetValue": 0.0
+  },
+  "UnifiedSpring": 0,
+  "CurrentValueDisplay": 0.0,
+  "TargetValueDisplay": 0.0,
+  "VelocityDisplay": 0.0
+ },
+ "MoveToRandomValue": {
+  "x": -2.0,
+  "y": 2.0
+ },
+ "BumpAmountRandomValue": {
+  "x": 20.0,
+  "y": 100.0
+ },
+ "TestMoveToValue": 2.0,
+ "MoveToToolbar": 0,
+ "TestBumpAmount": 75.0,
+ "BumpToToolbar": 0,
+ "OtherControlsToToolbar": 0,
+ "Axis": 0
+}

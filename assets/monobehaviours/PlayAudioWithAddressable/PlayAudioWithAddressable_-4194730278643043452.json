@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -4194688872285002490
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -3537596929426849792
+ },
+ "m_Name": "",
+ "assetId": {
+  "value": "Graffiti_Hiphop"
+ },
+ "audioSource": {
+  "m_FileID": 0,
+  "m_PathID": -4194709939388844233
+ },
+ "playOnAwake": 1
+}

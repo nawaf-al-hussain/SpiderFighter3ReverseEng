@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 112726114304
+ },
+ "m_Name": "Bank_Player_SpawnPointConfigs",
+ "points": [
+  {
+   "id": "Player1",
+   "position": {
+    "x": 16.604999542236328,
+    "y": 10.34000015258789,
+    "z": 150.5
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 180.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "Player3",
+   "position": {
+    "x": 19.860000610351562,
+    "y": 14.010000228881836,
+    "z": 56.68000030517578
+   },
+   "rotation": {
+    "x": -0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  }
+ ]
+}

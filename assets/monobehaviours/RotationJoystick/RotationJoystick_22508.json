@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6650
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 72762785792
+ },
+ "m_Name": "",
+ "sensitivityX": 100.0,
+ "sensitivityY": 30.0,
+ "inverseY": 1
+}

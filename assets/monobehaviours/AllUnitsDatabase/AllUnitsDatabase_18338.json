@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 169533767680
+ },
+ "m_Name": "BaseAvailableUnitsDatabase",
+ "Units": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18625
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18627
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18629
+  }
+ ],
+ "Variants": []
+}

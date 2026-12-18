@@ -1,0 +1,198 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -8807421354732158976
+ },
+ "m_Name": "CarSettingsPoliceChase 1",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "type": 3,
+ "isMissionHandleType": 0,
+ "debug": 1,
+ "_prefabReference": {
+  "m_AssetGUID": "c8ea2fcea26094908aa0ce5110d966a0",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ },
+ "clearance": 0.2199999988079071,
+ "_health": 3,
+ "explosionEffectId": {
+  "value": "bazookaHitEffect"
+ },
+ "minimalStopDuration": 0.8500000238418579,
+ "minimalDistanceToStop": 8.0,
+ "maxSpeed": 13.0,
+ "turnMaxSpeed": 15.0,
+ "moveAxeleration": 10.0,
+ "stopAxeleration": 100.0,
+ "wheelRadius": 0.800000011920929,
+ "turnSpeed": 1.5,
+ "maxDegreesWheelRotation": 30.0,
+ "stopForceProgression": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 3.219801425933838,
+    "outSlope": 3.219801425933838,
+    "weightedMode": 0,
+    "inWeight": 0.04561406373977661,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "rotationSpeed": {
+  "x": 300.0,
+  "y": 300.0
+ },
+ "rotationSpeedCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 1.0,
+    "inSlope": -0.2705180048942566,
+    "outSlope": -0.2705180048942566,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.07392995804548264
+   },
+   {
+    "time": 1.0,
+    "value": 0.00548553466796875,
+    "inSlope": -2.8381597995758057,
+    "outSlope": -0.5934855341911316,
+    "weightedMode": 0,
+    "inWeight": 0.026264607906341553,
+    "outWeight": 0.3333333432674408
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "extraRotationSpeed": {
+  "x": 0.0,
+  "y": 500.0
+ },
+ "extraRotationSpeedCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 3.219801425933838,
+    "outSlope": 3.219801425933838,
+    "weightedMode": 0,
+    "inWeight": 0.04561406373977661,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "extraRotationDuration": 5.0,
+ "minDistanceFromPlayer": 30.0,
+ "raycastDistance": {
+  "x": 4.0,
+  "y": 6.0
+ },
+ "groundLayers": {
+  "m_Bits": 2049
+ },
+ "carLayers": {
+  "m_Bits": 16777216
+ },
+ "obstaclesLayers": {
+  "m_Bits": 0
+ },
+ "minimalAngleForTurnSignal": 50.0,
+ "distanceToBreakSpeedOnTurn": 10.0,
+ "forceLeaveObstacleDelay": 3.0,
+ "durationObstacleLeave": 4.0,
+ "obstacleRayLength": 6.0,
+ "rayToObstacleAngle": 30.0,
+ "raySphereRadius": 1.0,
+ "enemyDetectorRadius": 6.0,
+ "enemyDetectorLayer": 29,
+ "changeLaneMinimalDelay": 5.0,
+ "changeLaneMinimalDistanceToCrossroad": 8.0,
+ "changeLaneFinalPointDistance": 0.0,
+ "laneDetectorsAmount": 5,
+ "laneDetectorsLength": 9.0,
+ "pursuedDistance": {
+  "x": 7.0,
+  "y": 10.0
+ },
+ "hornSound": {
+  "value": "carHorn"
+ },
+ "hornSoundProbability": 9.999999747378752e-05,
+ "engineSound": {
+  "m_FileID": 3,
+  "m_PathID": -881306256270350320
+ },
+ "pursuedExtraSpeed": 20.0,
+ "pursuedDistanceForExtraSpeed": 9.0,
+ "pursuedSpeedProgression": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 3.219801425933838,
+    "outSlope": 3.219801425933838,
+    "weightedMode": 0,
+    "inWeight": 0.04561406373977661,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ }
+}

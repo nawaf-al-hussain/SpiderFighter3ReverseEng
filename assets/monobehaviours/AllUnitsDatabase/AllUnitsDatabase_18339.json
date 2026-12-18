@@ -1,0 +1,107 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 169533767680
+ },
+ "m_Name": "CampaignRandomUnitsDatabase",
+ "Units": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18625
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18627
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18629
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18636
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18639
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18255
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18254
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18253
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18308
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18313
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18308
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18309
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18310
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18619
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18541
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18543
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18545
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18547
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18306
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18617
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18624
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18631
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18633
+  }
+ ],
+ "Variants": []
+}

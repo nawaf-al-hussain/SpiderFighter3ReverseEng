@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -3786009563406130271
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 521655757368721408
+ },
+ "m_Name": "",
+ "_highlightEffect": {
+  "m_FileID": 0,
+  "m_PathID": -3786114745329001416
+ },
+ "disableHighlightEffect": 0
+}

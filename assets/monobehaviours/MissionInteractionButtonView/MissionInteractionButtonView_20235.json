@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4475
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 113984405504
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16427
+ },
+ "buttonLabel": {
+  "m_FileID": 0,
+  "m_PathID": 23099
+ },
+ "buttonImage": {
+  "m_FileID": 0,
+  "m_PathID": 24125
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 23731
+ },
+ "root": {
+  "m_FileID": 0,
+  "m_PathID": 2835
+ },
+ "buttonRectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 14576
+ },
+ "yOffset": -150.0
+}

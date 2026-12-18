@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 145961779200
+ },
+ "m_Name": "Wolverine_Fatality_Passive_AttackBuff",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "wolverine_attack_buff",
+ "skillFamily": 0,
+ "duration": 7.0,
+ "damageMultiplier": 1.7000000476837158,
+ "highlightEnemiesSearchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17804
+ },
+ "highlightEnemiesDistance": 100.0,
+ "vignetteId": {
+  "value": "Wolverine/Fatality"
+ },
+ "fresnelColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "fresnelActivationDuration": 0.25,
+ "fresnelFadeOutDuration": 0.20000000298023224,
+ "overlayColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "overlayStrength": 0.3499999940395355,
+ "overlayBlending": 1.0,
+ "overlayActivationDuration": 0.30000001192092896,
+ "overlayFadeOutDuration": 0.20000000298023224,
+ "claws": [
+  {
+   "value": "Wolverine_Claws_FX_Left"
+  },
+  {
+   "value": "Wolverine_Claws_FX_Right"
+  },
+  {
+   "value": "Wolverine_BloodSphere_FX"
+  }
+ ]
+}

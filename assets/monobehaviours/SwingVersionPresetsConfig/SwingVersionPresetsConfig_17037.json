@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 115729235968
+ },
+ "m_Name": "SwingVersionPresetsConfig",
+ "presetsConfigs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17035
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17036
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17030
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17031
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17032
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17033
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17034
+  }
+ ],
+ "swingCharacters": [
+  {
+   "value": "Spider"
+  },
+  {
+   "value": "Spider_BND"
+  }
+ ]
+}

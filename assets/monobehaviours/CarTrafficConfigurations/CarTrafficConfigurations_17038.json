@@ -1,0 +1,116 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 137371844608
+ },
+ "m_Name": "CarTrafficConfigurations",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "cars": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17045
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17052
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17053
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17054
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17055
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17056
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17057
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17058
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17059
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17046
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17047
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17048
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17049
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17050
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17051
+  }
+ ],
+ "_requiredCars": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17044
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17043
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17041
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17039
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17040
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17042
+  }
+ ],
+ "_percentageRequiredCars": 0.25,
+ "stopSignalDuration": 10.0,
+ "prepareSignalDuration": 2.0
+}

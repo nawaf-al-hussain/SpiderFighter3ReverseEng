@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2900
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 35332816896
+ },
+ "m_Name": "",
+ "_states": [
+  {
+   "_key": "Active",
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 23774
+   }
+  },
+  {
+   "_key": "Locked",
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 24908
+   }
+  }
+ ]
+}

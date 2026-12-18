@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Razor",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 3805894402322333449
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805925451457128271
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805850178686241171
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805830410031767455
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805852913661574995
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806065264707729910
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

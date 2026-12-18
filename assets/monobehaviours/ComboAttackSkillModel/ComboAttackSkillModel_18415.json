@@ -1,0 +1,84 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 144233725952
+ },
+ "m_Name": "Hulk_BaseComboAttackSkill",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "hulk_base_combo",
+ "skillFamily": 1,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 2,
+ "useButtonTrigger": 2,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 18387
+ },
+ "extraSearchConfigs": [],
+ "AutoRunToTarget": 1,
+ "MeleeAttackDistance": 1.5,
+ "RunDistance": 0.20000000298023224,
+ "ComboConfigs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18411
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18413
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18412
+  }
+ ],
+ "DashConfigs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 18414
+  }
+ ],
+ "DashRunCondition": {
+  "m_FileID": 0,
+  "m_PathID": 18477
+ },
+ "FinisherSkillModels": [],
+ "ComboFinisherOverrides": [],
+ "FreeFlowFightSearchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "FreeFlowSkipAttackRepeatedByDash": 0,
+ "FreeFlowApplyHitPassivesDirectly": 0,
+ "FreeFlowNextAttackDelay": 0.10000000149011612,
+ "FreeFlowMaxApproachDistance": 2.5,
+ "FreeFlowStickTargetAngle": 60.0,
+ "FreeFlowApproachTimeShare": 0.800000011920929
+}

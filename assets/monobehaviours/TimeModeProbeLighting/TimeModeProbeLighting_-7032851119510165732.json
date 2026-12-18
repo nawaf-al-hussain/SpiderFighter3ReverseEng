@@ -1,0 +1,55 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -7032790673121164762
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 2934338409616900096
+ },
+ "m_Name": "",
+ "_timeModes": [
+  {
+   "TimeMode": 1,
+   "Ambient": {
+    "r": 0.1320754885673523,
+    "g": 0.1320754885673523,
+    "b": 0.1320754885673523,
+    "a": 1.0
+   },
+   "DirectionalColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "DirectionToLight": {
+    "x": 0.0,
+    "y": 1.0,
+    "z": 0.0
+   }
+  },
+  {
+   "TimeMode": 0,
+   "Ambient": {
+    "r": 0.5283018946647644,
+    "g": 0.5283018946647644,
+    "b": 0.5283018946647644,
+    "a": 1.0
+   },
+   "DirectionalColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "DirectionToLight": {
+    "x": 0.0,
+    "y": 1.0,
+    "z": 0.0
+   }
+  }
+ ],
+ "_previewTimeMode": 1
+}

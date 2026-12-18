@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Cars",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 3805858598318219056
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805853932841836824
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805857009298884008
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3806022173679133208
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805835206836604258
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3805948356584859491
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

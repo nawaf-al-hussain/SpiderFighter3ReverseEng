@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Bandits_Anim",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 4185323940744203573
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 4185360085009229130
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4185421668928697261
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4185382054684464599
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4185507822651109380
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4185448085416848542
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4185332900049731738
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4185388267610469877
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4185513550311247978
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 4185515249964575769
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

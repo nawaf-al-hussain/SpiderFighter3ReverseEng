@@ -1,0 +1,110 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 57629736960
+ },
+ "m_Name": "EnergeticShield Skills Decoder",
+ "DecodedSkills": [
+  {
+   "Id": {
+    "value": "Iron_Gadget_EnergeticShield_Shield"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17677
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Iron_Gadget_EnergeticShield_MoreProtection"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17888
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Iron_Gadget_EnergeticShield_LessCooldown"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17887
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Iron_Gadget_EnergeticShield_EvenMoreProtection"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17886
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Iron_Gadget_EnergeticShield_EvenLessCooldown"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17885
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "Id": {
+    "value": "Iron_Gadget_EnergeticShield_Reflection"
+   },
+   "SkillLevels": [
+    {
+     "activeSkills": [],
+     "passiveSkills": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 17889
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

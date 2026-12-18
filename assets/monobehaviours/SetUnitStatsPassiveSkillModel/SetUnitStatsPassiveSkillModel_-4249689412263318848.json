@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5953791797791555584
+ },
+ "m_Name": "StunDurationDecrease",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "decreaseStunDurtion",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "stats": [
+  {
+   "operation": 0,
+   "stat": {
+    "name": "STUN_RESISTANCE_FACTOR",
+    "value": 0.5
+   }
+  },
+  {
+   "operation": 0,
+   "stat": {
+    "name": "WEB_DISABLE_RESISTANCE_FACTOR",
+    "value": 0.5
+   }
+  }
+ ]
+}

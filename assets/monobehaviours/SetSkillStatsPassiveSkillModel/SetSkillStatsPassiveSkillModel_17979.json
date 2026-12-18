@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 68736253952
+ },
+ "m_Name": "StunTurretFastShot",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "spider_gadget_stun_turret_fast_shot",
+ "skillFamily": 0,
+ "duration": -1.0,
+ "modifiedSkill": {
+  "m_FileID": 0,
+  "m_PathID": 17679
+ },
+ "applyToAllSkills": 0,
+ "operations": [
+  {
+   "operation": 1,
+   "stat": {
+    "name": "GADGET_STUN_TURRET_SHOT_DELAY",
+    "value": 0.4000000059604645
+   }
+  }
+ ]
+}

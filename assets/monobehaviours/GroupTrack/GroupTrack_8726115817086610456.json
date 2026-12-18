@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Cat",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 8726025964418836979
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 8726171973268153884
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8726089835156653249
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8726192393000374522
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8726060186426617422
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8726105233502832165
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8726223852648424356
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8726044132012461372
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8726079436583924009
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8726066426853011252
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

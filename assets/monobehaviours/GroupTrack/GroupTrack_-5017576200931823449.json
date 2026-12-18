@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Antifans",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 1,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -5017671259981618404
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017753572592811838
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017609189885403013
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017849750808484640
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017611239363446242
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017844126433595204
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017696034866746627
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017810931380101498
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017648642997598650
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -5017779329933557725
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

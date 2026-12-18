@@ -1,0 +1,109 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4881
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 118497476608
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 25214
+ },
+ "_button": {
+  "m_FileID": 0,
+  "m_PathID": 22604
+ },
+ "_selection": {
+  "m_FileID": 0,
+  "m_PathID": 3609
+ },
+ "_lockOverlay": {
+  "m_FileID": 0,
+  "m_PathID": 3155
+ },
+ "_getButton": {
+  "m_FileID": 0,
+  "m_PathID": 21170
+ },
+ "_moneyButton": {
+  "m_FileID": 0,
+  "m_PathID": 25636
+ },
+ "_moneyText": {
+  "m_FileID": 0,
+  "m_PathID": 25020
+ },
+ "_hardCashButton": {
+  "m_FileID": 0,
+  "m_PathID": 24164
+ },
+ "_hardCashText": {
+  "m_FileID": 0,
+  "m_PathID": 20928
+ },
+ "_adsButtonRoot": {
+  "m_FileID": 0,
+  "m_PathID": 4265
+ },
+ "_adsButton": {
+  "m_FileID": 0,
+  "m_PathID": 21067
+ },
+ "_adsProcessingButtonView": {
+  "m_FileID": 0,
+  "m_PathID": 23876
+ },
+ "_goalButton": {
+  "m_FileID": 0,
+  "m_PathID": 23139
+ },
+ "_goalText": {
+  "m_FileID": 0,
+  "m_PathID": 25479
+ },
+ "_goalParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 25048
+ },
+ "_specificValueString": {
+  "mTerm": "common_button/SpecificValue",
+  "mRTL_IgnoreArabicFix": 0,
+  "mRTL_MaxLineLength": 0,
+  "mRTL_ConvertNumbers": 0,
+  "m_DontLocalizeParameters": 0
+ },
+ "_goalIcon": {
+  "m_FileID": 0,
+  "m_PathID": 24155
+ },
+ "_tip": {
+  "m_FileID": 0,
+  "m_PathID": 16512
+ },
+ "_fadeAnimationConfig": {
+  "fadeDelay": 0.0,
+  "fadeDuration": 0.25,
+  "startFadeValue": 0.0,
+  "middleDelay": 3.0,
+  "endFadeValue": 1.0,
+  "endDelay": 0.0,
+  "ease": 1,
+  "loop": 1
+ },
+ "_tipText": {
+  "m_FileID": 0,
+  "m_PathID": 21146
+ },
+ "_tipParamsManager": {
+  "m_FileID": 0,
+  "m_PathID": 24358
+ }
+}

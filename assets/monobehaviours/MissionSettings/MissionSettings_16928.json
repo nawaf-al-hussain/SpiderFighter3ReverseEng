@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 144552493056
+ },
+ "m_Name": "MissionSettings",
+ "acceptDistance": 20.0,
+ "missionDestroyDistance": 40.0,
+ "missionDestroyIntervalInSeconds": 0.5
+}

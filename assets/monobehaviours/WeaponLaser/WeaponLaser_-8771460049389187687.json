@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -8771329954286351593
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7772018546132910080
+ },
+ "m_Name": "",
+ "Laser": {
+  "m_FileID": 0,
+  "m_PathID": -8771374272119326557
+ },
+ "laserEndPointObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "maxDistance": 50.0,
+ "showDuration": 0.10000000149011612,
+ "hitLayers": {
+  "m_Bits": 262912
+ }
+}

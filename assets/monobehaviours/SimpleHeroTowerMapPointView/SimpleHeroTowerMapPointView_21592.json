@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5601
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 155424129024
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "rectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 14366
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 24364
+ },
+ "icon": {
+  "m_FileID": 0,
+  "m_PathID": 22349
+ },
+ "selectBorder": {
+  "m_FileID": 0,
+  "m_PathID": 3403
+ }
+}

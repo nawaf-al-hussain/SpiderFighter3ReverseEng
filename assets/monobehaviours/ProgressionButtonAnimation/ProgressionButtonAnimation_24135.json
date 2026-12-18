@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6475
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 48737812480
+ },
+ "m_Name": "",
+ "_sparkleTransform": {
+  "m_FileID": 0,
+  "m_PathID": 12115
+ },
+ "_sparkleConfig": {
+  "startOffset": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "startDelay": 0.0,
+  "durationToEndPosition": 1.0,
+  "durationToStartPosition": 0.0,
+  "endPosition": {
+   "x": 200.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "endDelay": 1.600000023841858,
+  "ease": 1,
+  "loop": -1
+ },
+ "_iconGlowTransform": {
+  "m_FileID": 0,
+  "m_PathID": 15896
+ },
+ "_iconGlowCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16387
+ },
+ "_glowFadeConfig": {
+  "fadeDelay": 0.0,
+  "fadeDuration": 0.5,
+  "startFadeValue": 0.0,
+  "middleDelay": 0.0,
+  "endFadeValue": 1.0,
+  "endDelay": 1.600000023841858,
+  "ease": 1,
+  "loop": -1
+ },
+ "_animationEase": 1,
+ "_iconWhiteCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16373
+ },
+ "_iconColorTransform": {
+  "m_FileID": 0,
+  "m_PathID": 12619
+ },
+ "_iconColorCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16519
+ }
+}

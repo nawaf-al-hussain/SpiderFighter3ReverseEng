@@ -1,0 +1,93 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "22_HG_IntroHistoryTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -724517628412531566
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724716947816881825
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724663038796969608
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724543587168205856
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724517256200643382
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724608880320085967
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724743936388934920
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724605258585183906
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724697452224512132
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724520579465067123
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724643138264148563
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724754336607263267
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724630037338974248
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724673644191551115
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724537753359633541
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724579236554826238
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -724519767545770978
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

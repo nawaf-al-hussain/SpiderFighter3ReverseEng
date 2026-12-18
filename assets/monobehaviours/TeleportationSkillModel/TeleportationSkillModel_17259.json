@@ -1,0 +1,75 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 167788937216
+ },
+ "m_Name": "BlackCat_SetStage_Teleportation",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "blackCatTP",
+ "skillFamily": 1,
+ "maxCharges": 1,
+ "chargeCooldown": 100000.0,
+ "takeChargeOnComplete": 1,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 6,
+ "useButtonTrigger": 1,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17260
+ },
+ "extraSearchConfigs": [],
+ "hideMeshOnComplete": 0,
+ "attributes": [
+  {
+   "name": "Invulnerable"
+  },
+  {
+   "name": "Evading"
+  }
+ ],
+ "tpBeginAnimation": {
+  "parameterName": "HandsSkill",
+  "parameterValue": 100001
+ },
+ "tpCompleteAnimation": {
+  "parameterName": "HandsSkill",
+  "parameterValue": 100002
+ },
+ "releaseUnitDelay": 0.0,
+ "hideMeshEvent": "HideSkin",
+ "showMeshEvent": "ShowSkin",
+ "tpPointModel": {
+  "m_FileID": 0,
+  "m_PathID": 17250
+ },
+ "hasNewSkinMaterial": 1,
+ "skinMaterialReference": {
+  "m_AssetGUID": "2038002f8627b44e6b631cc915507e0e",
+  "m_SubObjectName": "",
+  "m_SubObjectType": ""
+ }
+}

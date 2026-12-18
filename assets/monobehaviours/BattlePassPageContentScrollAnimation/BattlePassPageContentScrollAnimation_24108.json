@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6264
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 101133058048
+ },
+ "m_Name": "",
+ "_centerAnchor": {
+  "m_FileID": 0,
+  "m_PathID": 13879
+ },
+ "_upperAnchor": {
+  "m_FileID": 0,
+  "m_PathID": 13210
+ },
+ "_bottomAnchor": {
+  "m_FileID": 0,
+  "m_PathID": 14516
+ },
+ "_duration": 0.3499999940395355,
+ "_ease": 7
+}

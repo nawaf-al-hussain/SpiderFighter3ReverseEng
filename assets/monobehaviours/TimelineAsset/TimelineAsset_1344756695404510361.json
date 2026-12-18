@@ -1,0 +1,69 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "Cutscene_Strider_Cat_HGTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344750189947900819
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344793831499975979
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344772265379614530
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344802455903416551
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344786697264639405
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344798726431282956
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344765024675634481
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344697813727475879
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344770599892929609
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344869628998040990
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1344877329491680031
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

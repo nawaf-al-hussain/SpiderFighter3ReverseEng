@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3651
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 158041374720
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16495
+ },
+ "wrapper": {
+  "m_FileID": 0,
+  "m_PathID": 2641
+ },
+ "timerLabel": {
+  "m_FileID": 0,
+  "m_PathID": 24619
+ }
+}

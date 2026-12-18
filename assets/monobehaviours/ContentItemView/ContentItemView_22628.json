@@ -1,0 +1,128 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2673
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 164869701632
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_rewardFront": {
+  "m_FileID": 0,
+  "m_PathID": 2439
+ },
+ "_rewardBack": {
+  "m_FileID": 0,
+  "m_PathID": 5138
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 25121
+ },
+ "_amountLabel": {
+  "m_FileID": 0,
+  "m_PathID": 23644
+ },
+ "_rarityFrontBackground": {
+  "m_FileID": 0,
+  "m_PathID": 20596
+ },
+ "_rarityBackBackground": {
+  "m_FileID": 0,
+  "m_PathID": 21340
+ },
+ "_frontSprites": [
+  {
+   "rarity": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 914
+   }
+  },
+  {
+   "rarity": 1,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 914
+   }
+  },
+  {
+   "rarity": 2,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1445
+   }
+  },
+  {
+   "rarity": 4,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1445
+   }
+  },
+  {
+   "rarity": 8,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1395
+   }
+  },
+  {
+   "rarity": 16,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1395
+   }
+  }
+ ],
+ "_backSprites": [
+  {
+   "rarity": 0,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1514
+   }
+  },
+  {
+   "rarity": 1,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1514
+   }
+  },
+  {
+   "rarity": 2,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 850
+   }
+  },
+  {
+   "rarity": 4,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 850
+   }
+  },
+  {
+   "rarity": 8,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1011
+   }
+  },
+  {
+   "rarity": 16,
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1011
+   }
+  }
+ ]
+}

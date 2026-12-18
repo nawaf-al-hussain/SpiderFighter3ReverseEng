@@ -1,0 +1,74 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5599
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 90731184128
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16336
+ },
+ "closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 23987
+ },
+ "pointsWrapper": {
+  "m_FileID": 0,
+  "m_PathID": 13374
+ },
+ "mapBackground": {
+  "m_FileID": 0,
+  "m_PathID": 13283
+ },
+ "mapAreaLimiter": {
+  "m_FileID": 0,
+  "m_PathID": 12382
+ },
+ "mainMap": {
+  "m_FileID": 0,
+  "m_PathID": 6596
+ },
+ "summerMap": {
+  "m_FileID": 0,
+  "m_PathID": 3413
+ },
+ "summerMapRectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 12325
+ },
+ "zoomIcon": {
+  "m_FileID": 0,
+  "m_PathID": 3231
+ },
+ "mapPointInfo": {
+  "m_FileID": 0,
+  "m_PathID": 22382
+ },
+ "heroCatalog": {
+  "m_FileID": 0,
+  "m_PathID": 23498
+ },
+ "mapManipulator": {
+  "m_FileID": 0,
+  "m_PathID": 25139
+ },
+ "heroButtons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 23982
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22964
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25612
+  }
+ ]
+}

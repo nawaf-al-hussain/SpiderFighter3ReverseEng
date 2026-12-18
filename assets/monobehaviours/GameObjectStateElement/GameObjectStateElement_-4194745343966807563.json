@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -4194550351044450313
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1907514754889416704
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "DefaultState": {
+  "IsActive": 1
+ },
+ "States": [
+  {
+   "Name": "Apocaliptic",
+   "IsDefault": 0,
+   "Data": {
+    "IsActive": 0
+   }
+  },
+  {
+   "Name": "Default",
+   "IsDefault": 1,
+   "Data": {
+    "IsActive": 0
+   }
+  }
+ ]
+}

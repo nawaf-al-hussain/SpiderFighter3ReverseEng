@@ -1,0 +1,98 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6420292290459205632
+ },
+ "m_Name": "CameraPreset_SlowMo0.3 1",
+ "zoom": 0,
+ "zoomConfig": {
+  "zoomInDuration": 0.0,
+  "zoomInCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "zoomDuration": 0.0,
+  "zoomOutDuration": 0.0,
+  "zoomOutCurve": {
+   "m_Curve": [],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "zoom": 0.0
+ },
+ "slowMotion": 1,
+ "SlowMotionConfig": {
+  "duration": 0.800000011920929,
+  "scaleCurve": {
+   "m_Curve": [
+    {
+     "time": -0.0019083889201283455,
+     "value": 1.0056556463241577,
+     "inSlope": 0.3253483772277832,
+     "outSlope": 0.3253483772277832,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 1.0
+    },
+    {
+     "time": 0.03715334087610245,
+     "value": 0.3555604815483093,
+     "inSlope": -3.53555965423584,
+     "outSlope": -3.53555965423584,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.19278648495674133
+    },
+    {
+     "time": 0.25238481163978577,
+     "value": 0.16839702427387238,
+     "inSlope": 0.549885630607605,
+     "outSlope": 0.549885630607605,
+     "weightedMode": 0,
+     "inWeight": 0.3756050169467926,
+     "outWeight": 0.1784071922302246
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 0.05773000419139862,
+     "outSlope": 0.05773000419139862,
+     "weightedMode": 0,
+     "inWeight": 1.0,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  }
+ },
+ "shake": 1,
+ "shakeIntence": 0.5,
+ "HapticEffectPreset": {
+  "AndroidPreset": {
+   "IsEnabled": 0,
+   "HapticClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "HapticPreset": 0
+  },
+  "IosPreset": {
+   "IsEnabled": 0,
+   "HapticClip": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "HapticPreset": 0
+  }
+ }
+}

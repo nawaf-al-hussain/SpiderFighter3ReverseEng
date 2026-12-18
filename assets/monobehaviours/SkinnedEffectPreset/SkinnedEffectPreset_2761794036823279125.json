@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -5533716534926508032
+ },
+ "m_Name": "Skinned_PFX_Hackergirl_Hoverboard_Trail",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": -5362854821876274194
+ },
+ "effectPresetsBySkin": []
+}

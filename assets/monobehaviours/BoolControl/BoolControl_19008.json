@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2144
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 68014833664
+ },
+ "m_Name": "SR_",
+ "SelectionModeToggle": {
+  "m_FileID": 0,
+  "m_PathID": 19076
+ },
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 19625
+ },
+ "Toggle": {
+  "m_FileID": 0,
+  "m_PathID": 19628
+ }
+}

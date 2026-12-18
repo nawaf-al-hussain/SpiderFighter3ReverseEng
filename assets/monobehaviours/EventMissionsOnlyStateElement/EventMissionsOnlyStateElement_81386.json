@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6563
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 47529852928
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 82347
+ },
+ "DefaultState": {
+  "IsEnabled": 0,
+  "EventMissionsToEnable": []
+ },
+ "States": [
+  {
+   "Name": "Apocaliptic",
+   "IsDefault": 0,
+   "Data": {
+    "IsEnabled": 1,
+    "EventMissionsToEnable": [
+     {
+      "value": "BrandNewDayEventMissions"
+     }
+    ]
+   }
+  },
+  {
+   "Name": "Default",
+   "IsDefault": 1,
+   "Data": {
+    "IsEnabled": 0,
+    "EventMissionsToEnable": []
+   }
+  }
+ ]
+}

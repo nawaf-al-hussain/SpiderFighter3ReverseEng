@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1775
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 68182605824
+ },
+ "m_Name": "SR_",
+ "Canvas": {
+  "m_FileID": 0,
+  "m_PathID": 11139
+ },
+ "CanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16320
+ },
+ "TabController": {
+  "m_FileID": 0,
+  "m_PathID": 18871
+ }
+}

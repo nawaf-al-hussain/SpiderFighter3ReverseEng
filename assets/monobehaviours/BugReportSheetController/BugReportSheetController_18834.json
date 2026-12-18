@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2147
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 67712843776
+ },
+ "m_Name": "SR_",
+ "ButtonContainer": {
+  "m_FileID": 0,
+  "m_PathID": 1913
+ },
+ "ButtonText": {
+  "m_FileID": 0,
+  "m_PathID": 18858
+ },
+ "CancelButton": {
+  "m_FileID": 0,
+  "m_PathID": 19179
+ },
+ "DescriptionField": {
+  "m_FileID": 0,
+  "m_PathID": 19655
+ },
+ "EmailField": {
+  "m_FileID": 0,
+  "m_PathID": 19636
+ },
+ "ProgressBar": {
+  "m_FileID": 0,
+  "m_PathID": 18854
+ },
+ "ResultMessageText": {
+  "m_FileID": 0,
+  "m_PathID": 19660
+ },
+ "SubmitButton": {
+  "m_FileID": 0,
+  "m_PathID": 19664
+ }
+}

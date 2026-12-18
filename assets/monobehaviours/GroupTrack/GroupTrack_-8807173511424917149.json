@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Audio",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -8807330029829912068
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807296980379943358
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807083524374927676
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807266322131318564
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807140406876925095
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807349792188996073
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807177253845119970
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807288072398337300
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -8807316580801028994
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

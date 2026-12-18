@@ -1,0 +1,57 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4458
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 128429588480
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_button": {
+  "m_FileID": 0,
+  "m_PathID": 22770
+ },
+ "_numberTexts": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 24033
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25282
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23636
+  }
+ ],
+ "_viewStatesViewports": [
+  {
+   "_key": 0,
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 12877
+   }
+  },
+  {
+   "_key": 2,
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 16241
+   }
+  },
+  {
+   "_key": 1,
+   "_value": {
+    "m_FileID": 0,
+    "m_PathID": 13900
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1856
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 135828340736
+ },
+ "m_Name": "SR_",
+ "BottomHandle": {
+  "m_FileID": 0,
+  "m_PathID": 1923
+ },
+ "CanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16332
+ },
+ "Console": {
+  "m_FileID": 0,
+  "m_PathID": 19602
+ },
+ "Dropdown": {
+  "m_FileID": 0,
+  "m_PathID": 1885
+ },
+ "DropdownToggleSprite": {
+  "m_FileID": 0,
+  "m_PathID": 18846
+ },
+ "TextErrors": {
+  "m_FileID": 0,
+  "m_PathID": 19070
+ },
+ "TextInfo": {
+  "m_FileID": 0,
+  "m_PathID": 19537
+ },
+ "TextWarnings": {
+  "m_FileID": 0,
+  "m_PathID": 19331
+ },
+ "ToggleErrors": {
+  "m_FileID": 0,
+  "m_PathID": 18951
+ },
+ "ToggleInfo": {
+  "m_FileID": 0,
+  "m_PathID": 18829
+ },
+ "ToggleWarnings": {
+  "m_FileID": 0,
+  "m_PathID": 19723
+ },
+ "TopBar": {
+  "m_FileID": 0,
+  "m_PathID": 1888
+ },
+ "TopHandle": {
+  "m_FileID": 0,
+  "m_PathID": 1825
+ },
+ "TopSafeAreaSpacer": {
+  "m_FileID": 0,
+  "m_PathID": 6243
+ },
+ "BottomSafeAreaSpacer": {
+  "m_FileID": 0,
+  "m_PathID": 6340
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 9875
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 149283667968
+ },
+ "m_Name": "",
+ "m_Spline": {
+  "m_EditModeType": 1,
+  "m_Knots": [],
+  "m_MetaData": [],
+  "m_Closed": 0,
+  "m_IntData": {
+   "m_Data": []
+  },
+  "m_FloatData": {
+   "m_Data": []
+  },
+  "m_Float4Data": {
+   "m_Data": []
+  },
+  "m_ObjectData": {
+   "m_Data": []
+  }
+ },
+ "m_Splines": [
+  {
+   "m_EditModeType": 1,
+   "m_Knots": [
+    {
+     "Position": {
+      "x": 28.012237548828125,
+      "y": 4.76837158203125e-07,
+      "z": 14.73834228515625
+     },
+     "TangentIn": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -4.345276355743408
+     },
+     "TangentOut": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 4.345276355743408
+     },
+     "Rotation": {
+      "value": {
+       "x": 3.8187351947271964e-07,
+       "y": 0.9422127604484558,
+       "z": -1.9401331030621805e-07,
+       "w": -0.33501505851745605
+      }
+     }
+    },
+    {
+     "Position": {
+      "x": 13.001068115234375,
+      "y": 4.76837158203125e-07,
+      "z": 3.7523269653320312
+     },
+     "TangentIn": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -5.76186990737915
+     },
+     "TangentOut": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 5.76186990737915
+     },
+     "Rotation": {
+      "value": {
+       "x": -2.7926449774895445e-07,
+       "y": 0.769717812538147,
+       "z": 2.8537314733512176e-07,
+       "w": -0.6383842825889587
+      }
+     }
+    }
+   ],
+   "m_MetaData": [
+    {
+     "Mode": 2,
+     "Tension": 0.5
+    },
+    {
+     "Mode": 2,
+     "Tension": 0.5
+    }
+   ],
+   "m_Closed": 0,
+   "m_IntData": {
+    "m_Data": []
+   },
+   "m_FloatData": {
+    "m_Data": []
+   },
+   "m_Float4Data": {
+    "m_Data": []
+   },
+   "m_ObjectData": {
+    "m_Data": []
+   }
+  }
+ ],
+ "m_Knots": {
+  "m_KnotsLink": []
+ }
+}

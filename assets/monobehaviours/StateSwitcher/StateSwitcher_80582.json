@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3981
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 135794786304
+ },
+ "m_Name": "",
+ "states": [
+  "DisableWebHandles",
+  "EnableWebHandles"
+ ],
+ "elements": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 77439
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": -4666427439962535673
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7624048860209348608
+ },
+ "m_Name": "",
+ "effects": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4666363925088247909
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4666552398278244504
+  }
+ ],
+ "trails": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -4666560878637270372
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -4666315854929835467
+  }
+ ],
+ "car": {
+  "m_FileID": 0,
+  "m_PathID": -4666356703377552007
+ }
+}

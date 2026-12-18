@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6563
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19277021184
+ },
+ "m_Name": "",
+ "StateSwitcher": {
+  "m_FileID": 0,
+  "m_PathID": 82347
+ },
+ "DefaultState": {
+  "MusicTheme": 0
+ },
+ "States": [
+  {
+   "Name": "Apocaliptic",
+   "IsDefault": 0,
+   "Data": {
+    "MusicTheme": 2
+   }
+  },
+  {
+   "Name": "Default",
+   "IsDefault": 1,
+   "Data": {
+    "MusicTheme": 0
+   }
+  }
+ ]
+}

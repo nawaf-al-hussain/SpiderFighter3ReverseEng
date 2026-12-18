@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4980
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 139167006720
+ },
+ "m_Name": "",
+ "playerSpeedLabel": {
+  "m_FileID": 0,
+  "m_PathID": 21842
+ },
+ "playerFOVLabel": {
+  "m_FileID": 0,
+  "m_PathID": 20969
+ },
+ "fovProgress": {
+  "m_FileID": 0,
+  "m_PathID": 21776
+ },
+ "speedProgress": {
+  "m_FileID": 0,
+  "m_PathID": 20401
+ },
+ "minFov": 50.0,
+ "maxFov": 90.0,
+ "maxSpeed": 50.0
+}

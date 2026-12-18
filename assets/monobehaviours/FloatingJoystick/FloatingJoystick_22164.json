@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4058
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 82627788800
+ },
+ "m_Name": "",
+ "handleRange": 1.0,
+ "deadZone": 0.0,
+ "axisOptions": 0,
+ "snapX": 0,
+ "snapY": 0,
+ "background": {
+  "m_FileID": 0,
+  "m_PathID": 13498
+ },
+ "handle": {
+  "m_FileID": 0,
+  "m_PathID": 13496
+ }
+}

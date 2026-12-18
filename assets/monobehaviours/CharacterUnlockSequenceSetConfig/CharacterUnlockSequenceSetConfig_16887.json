@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 60515418112
+ },
+ "m_Name": "CharacterUnlockSequenceSetConfig",
+ "items": [
+  {
+   "id": "default",
+   "sequence": [
+    {
+     "characterId": {
+      "value": "IronMan"
+     },
+     "campaignLevelRequired": 7,
+     "characterPartsRequired": 100,
+     "characterPartsLevelReward": 20,
+     "boostPercent": 0.3
+    },
+    {
+     "characterId": {
+      "value": "Hulk"
+     },
+     "campaignLevelRequired": 7,
+     "characterPartsRequired": 100,
+     "characterPartsLevelReward": 10,
+     "boostPercent": 0.2
+    }
+   ]
+  }
+ ],
+ "defaultSequenceId": "default"
+}

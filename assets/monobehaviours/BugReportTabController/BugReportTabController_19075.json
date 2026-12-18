@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2073
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 69877104640
+ },
+ "m_Name": "SR_",
+ "BugReportSheetPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 18834
+ },
+ "Container": {
+  "m_FileID": 0,
+  "m_PathID": 11340
+ }
+}

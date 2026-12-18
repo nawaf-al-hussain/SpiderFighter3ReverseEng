@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2489
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 89892323328
+ },
+ "m_Name": "",
+ "shortAnswerImage": {
+  "m_FileID": 0,
+  "m_PathID": 21248
+ },
+ "_button": {
+  "m_FileID": 0,
+  "m_PathID": 21375
+ },
+ "_lable": {
+  "m_FileID": 0,
+  "m_PathID": 24083
+ }
+}

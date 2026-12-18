@@ -1,0 +1,385 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 66186117120
+ },
+ "m_Name": "FlightSettings_HackerGirl",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "maxSpeed": 50.0,
+ "gravityMultiplier": -0.30000001192092896,
+ "gravityByAngle": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": -0.3499999940395355,
+    "inSlope": 0.0037632454186677933,
+    "outSlope": 0.0037632454186677933,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 1.0
+   },
+   {
+    "time": 92.02790832519531,
+    "value": 0.0005382595118135214,
+    "inSlope": 0.0038600536063313484,
+    "outSlope": 0.0038600536063313484,
+    "weightedMode": 0,
+    "inWeight": 0.9987236857414246,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 92.18255615234375,
+    "value": 0.5,
+    "inSlope": -Infinity,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 180.0,
+    "value": 0.0,
+    "inSlope": -0.00569362984970212,
+    "outSlope": -0.00569362984970212,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "gravityByHorizontalVelocity": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 1.0,
+    "inSlope": -1.0,
+    "outSlope": -1.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -1.0,
+    "outSlope": -1.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "downForce": 5.0,
+ "downForceByAngle": {
+  "m_Curve": [
+   {
+    "time": 0.005939006805419922,
+    "value": -0.000278472900390625,
+    "inSlope": 1.6379741282435134e-05,
+    "outSlope": 1.6379741282435134e-05,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 1.0
+   },
+   {
+    "time": 89.98694610595703,
+    "value": 0.00045176222920417786,
+    "inSlope": 2.0864410544163547e-05,
+    "outSlope": 2.0864410544163547e-05,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 140.0022430419922,
+    "value": 1.0001194477081299,
+    "inSlope": 0.0001903107186080888,
+    "outSlope": 0.0001903107186080888,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 180.08103942871094,
+    "value": 1.0044059753417969,
+    "inSlope": 1.8508888388168998e-05,
+    "outSlope": 1.8508888388168998e-05,
+    "weightedMode": 0,
+    "inWeight": 1.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "invertPullControl": 1,
+ "verticalDirectionBySpeed": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "inputPowerBySpeed": {
+  "m_Curve": [
+   {
+    "time": -0.002223968505859375,
+    "value": 0.5,
+    "inSlope": 0.1792946308851242,
+    "outSlope": 0.1792946308851242,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0789765939116478
+   },
+   {
+    "time": 1.0010986328125,
+    "value": 1.0,
+    "inSlope": 0.42197227478027344,
+    "outSlope": 0.42197227478027344,
+    "weightedMode": 0,
+    "inWeight": 0.05895445495843887,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "angleOfAttackByInput": {
+  "m_Curve": [
+   {
+    "time": -1.0,
+    "value": -1.7000000476837158,
+    "inSlope": 1.7019888162612915,
+    "outSlope": 1.7019888162612915,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": -0.0028330765198916197,
+    "value": -0.002833068370819092,
+    "inSlope": 1.350994348526001,
+    "outSlope": 1.350994348526001,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 1.0,
+    "outSlope": 1.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "animationBySpeed": {
+  "m_Curve": [
+   {
+    "time": -0.002223968505859375,
+    "value": -1.0,
+    "inSlope": -0.09402593970298767,
+    "outSlope": -0.09402593970298767,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.12626487016677856
+   },
+   {
+    "time": 0.39509105682373047,
+    "value": 0.5282201170921326,
+    "inSlope": 6.370025157928467,
+    "outSlope": 5.02061653137207,
+    "weightedMode": 0,
+    "inWeight": 0.06563981622457504,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.5320079922676086,
+    "value": 0.9349951148033142,
+    "inSlope": -0.02115613967180252,
+    "outSlope": -0.02115613967180252,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.1114872619509697
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.05300716310739517,
+    "outSlope": 0.05300716310739517,
+    "weightedMode": 0,
+    "inWeight": 0.08898782730102539,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "animationTiltByAngle": {
+  "m_Curve": [
+   {
+    "time": 29.833152770996094,
+    "value": 1.0023574829101562,
+    "inSlope": 0.00018404809816274792,
+    "outSlope": 0.00018404809816274792,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.14238044619560242
+   },
+   {
+    "time": 90.0,
+    "value": 0.5,
+    "inSlope": -0.00047593345516361296,
+    "outSlope": -0.00047593345516361296,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.11012259870767593
+   },
+   {
+    "time": 150.1668701171875,
+    "value": -0.004704313352704048,
+    "inSlope": 7.988439278960868e-07,
+    "outSlope": 7.988439278960868e-07,
+    "weightedMode": 0,
+    "inWeight": 0.12013312429189682,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "animationChangeSpeed": 3.0,
+ "xAxisProgress": {
+  "m_Curve": [
+   {
+    "time": -1.0,
+    "value": -1.0,
+    "inSlope": 0.08020128309726715,
+    "outSlope": 0.08020128309726715,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": -0.30000001192092896,
+    "value": 0.0,
+    "inSlope": -0.0,
+    "outSlope": -0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3807935416698456
+   },
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.30000001192092896,
+    "value": 0.0,
+    "inSlope": 0.044778935611248016,
+    "outSlope": 0.044778935611248016,
+    "weightedMode": 0,
+    "inWeight": 0.35113096237182617,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 2.0,
+    "outSlope": 2.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "horizontalAnglesRange": {
+  "x": 110.0,
+  "y": 70.0
+ },
+ "horizontalVelocityScale": 0.5,
+ "durationToStartClampVelocity": 3.0,
+ "velocityNormalizeSpeed": 4.0,
+ "minimalHorizontalSpeedOnStart": 5.0,
+ "rollTrailEffectChangeSpeed": 1.0,
+ "targetRoll": 25.0,
+ "rollSpeed": 150.0,
+ "turnSpeed": 160.0,
+ "tricks": [
+  {
+   "parameterName": "Gwen",
+   "parameterValue": 21
+  },
+  {
+   "parameterName": "Gwen",
+   "parameterValue": 22
+  },
+  {
+   "parameterName": "Gwen",
+   "parameterValue": 23
+  }
+ ],
+ "minMaxTrickInterval": {
+  "x": 2.0,
+  "y": 4.0
+ },
+ "resetTrickTimerOnStart": 0
+}

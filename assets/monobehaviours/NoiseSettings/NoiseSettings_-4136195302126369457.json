@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -2173864325578489856
+ },
+ "m_Name": "Handheld_tele_strong",
+ "PositionNoise": [],
+ "OrientationNoise": [
+  {
+   "X": {
+    "Frequency": 0.38999998569488525,
+    "Amplitude": 6.190000057220459,
+    "Constant": 0
+   },
+   "Y": {
+    "Frequency": 0.15000000596046448,
+    "Amplitude": 4.0,
+    "Constant": 0
+   },
+   "Z": {
+    "Frequency": 0.10000000149011612,
+    "Amplitude": 1.0,
+    "Constant": 0
+   }
+  },
+  {
+   "X": {
+    "Frequency": 1.75,
+    "Amplitude": 1.840000033378601,
+    "Constant": 0
+   },
+   "Y": {
+    "Frequency": 0.8999999761581421,
+    "Amplitude": 0.5,
+    "Constant": 0
+   },
+   "Z": {
+    "Frequency": 0.0,
+    "Amplitude": 0.0,
+    "Constant": 0
+   }
+  },
+  {
+   "X": {
+    "Frequency": 2.0,
+    "Amplitude": 2.299999952316284,
+    "Constant": 0
+   },
+   "Y": {
+    "Frequency": 1.399999976158142,
+    "Amplitude": 0.5,
+    "Constant": 0
+   },
+   "Z": {
+    "Frequency": 0.0,
+    "Amplitude": 0.0,
+    "Constant": 0
+   }
+  }
+ ]
+}

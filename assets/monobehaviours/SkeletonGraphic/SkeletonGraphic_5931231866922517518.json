@@ -1,0 +1,99 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5931147079935991630
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 309983866016235520
+ },
+ "m_Name": "",
+ "m_Material": {
+  "m_FileID": 0,
+  "m_PathID": 6920494545280555786
+ },
+ "m_Color": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "m_RaycastTarget": 1,
+ "m_RaycastPadding": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_Maskable": 1,
+ "m_OnCullStateChanged": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "skeletonDataAsset": {
+  "m_FileID": 0,
+  "m_PathID": 1926728019568404112
+ },
+ "additiveMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 1613069874786264366
+ },
+ "multiplyMaterial": {
+  "m_FileID": 0,
+  "m_PathID": -3517104132979625343
+ },
+ "screenMaterial": {
+  "m_FileID": 0,
+  "m_PathID": -9045997870284807712
+ },
+ "initialSkinName": "default",
+ "initialFlipX": 0,
+ "initialFlipY": 0,
+ "startingAnimation": "animation",
+ "startingLoop": 1,
+ "timeScale": 1.0,
+ "freeze": 0,
+ "updateWhenInvisible": 3,
+ "unscaledTime": 1,
+ "allowMultipleCanvasRenderers": 1,
+ "canvasRenderers": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5930979931156311589
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5931153381326012358
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5931053250677313787
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5931026906506444379
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5931113742657503510
+  }
+ ],
+ "separatorSlotNames": [],
+ "enableSeparatorSlots": 0,
+ "separatorParts": [],
+ "updateSeparatorPartLocation": 1,
+ "meshGenerator": {
+  "settings": {
+   "useClipping": 1,
+   "zSpacing": 0.0,
+   "pmaVertexColors": 1,
+   "tintBlack": 0,
+   "canvasGroupTintBlack": 0,
+   "calculateTangents": 0,
+   "addNormals": 0,
+   "immutableTriangles": 0
+  }
+ }
+}

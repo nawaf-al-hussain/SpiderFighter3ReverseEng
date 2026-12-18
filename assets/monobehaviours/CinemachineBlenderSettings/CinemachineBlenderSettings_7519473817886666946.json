@@ -1,0 +1,952 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8239697054880759808
+ },
+ "m_Name": "Camera Blends",
+ "m_CustomBlends": [
+  {
+   "m_From": "LockCamera",
+   "m_To": "ThirdPersonCamera",
+   "m_Blend": {
+    "m_Style": 1,
+    "m_Time": 1.25,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "LobbyCamera",
+   "m_To": "ThirdPersonCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 2.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 1.4995800256729126,
+       "outSlope": 1.4995800256729126,
+       "weightedMode": 0,
+       "inWeight": 0.3333333432674408,
+       "outWeight": 0.06095552071928978
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": 0.31705406308174133,
+       "outSlope": 0.31705406308174133,
+       "weightedMode": 0,
+       "inWeight": 0.06919276714324951,
+       "outWeight": 0.3333333432674408
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "Spider_Camera",
+   "m_To": "StaticCamera",
+   "m_Blend": {
+    "m_Style": 0,
+    "m_Time": 2.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "Spider_Camera",
+   "m_To": "ThirdPersonCamera",
+   "m_Blend": {
+    "m_Style": 2,
+    "m_Time": 0.5,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "ThirdPersonCameraCompleteLvl",
+   "m_To": "ThirdPersonCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 2.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.9976415634155273,
+       "inSlope": -2.729602813720703,
+       "outSlope": -2.729602813720703,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.084255151450634
+      },
+      {
+       "time": 1.0,
+       "value": 0.002368927001953125,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "ThirdPersonCameraCompleteLvl",
+   "m_To": "LobbyCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 2.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.9976415634155273,
+       "inSlope": -2.729602813720703,
+       "outSlope": -2.729602813720703,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.084255151450634
+      },
+      {
+       "time": 1.0,
+       "value": 0.002368927001953125,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "ThirdPersonCamera",
+   "m_To": "LobbyCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 0.20000000298023224,
+    "m_CustomCurve": {
+     "m_Curve": [],
+     "m_PreInfinity": 0,
+     "m_PostInfinity": 0,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "ThirdPersonCamera",
+   "m_To": "Spider_Camera",
+   "m_Blend": {
+    "m_Style": 2,
+    "m_Time": 0.30000001192092896,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": -0.06852725893259048,
+       "outSlope": -0.06852725893259048,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13766729831695557
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": 0.11421233415603638,
+       "outSlope": 0.11421233415603638,
+       "weightedMode": 0,
+       "inWeight": 0.10325050354003906,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "ThirdPersonCamera",
+   "m_To": "ThirdPersonCameraCompleteLvl",
+   "m_Blend": {
+    "m_Style": 3,
+    "m_Time": 0.5,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.9976415634155273,
+       "inSlope": -2.729602813720703,
+       "outSlope": -2.729602813720703,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.084255151450634
+      },
+      {
+       "time": 1.0,
+       "value": 0.002368927001953125,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "ThirdPersonCamera",
+   "m_To": "ThirdPersonWebSwingCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 1.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "ThirdPersonWebSwingCamera",
+   "m_To": "ThirdPersonCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 0.4000000059604645,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 1.7015234231948853,
+       "outSlope": 1.7015234231948853,
+       "weightedMode": 0,
+       "inWeight": 0.3333333432674408,
+       "outWeight": 0.04942339286208153
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": 0.7047532796859741,
+       "outSlope": 0.7047532796859741,
+       "weightedMode": 0,
+       "inWeight": 0.046692609786987305,
+       "outWeight": 0.3333333432674408
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "**ANY CAMERA**",
+   "m_To": "SphereClimbCamera",
+   "m_Blend": {
+    "m_Style": 2,
+    "m_Time": 0.10000000149011612,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "SphereClimbCamera",
+   "m_To": "ThirdPersonCamera",
+   "m_Blend": {
+    "m_Style": 2,
+    "m_Time": 1.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 1.7015234231948853,
+       "outSlope": 1.7015234231948853,
+       "weightedMode": 0,
+       "inWeight": 0.3333333432674408,
+       "outWeight": 0.04942339286208153
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": 0.7047532796859741,
+       "outSlope": 0.7047532796859741,
+       "weightedMode": 0,
+       "inWeight": 0.046692609786987305,
+       "outWeight": 0.3333333432674408
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "SphereClimbCamera",
+   "m_To": "ThirdPersonWebSwingCamera",
+   "m_Blend": {
+    "m_Style": 2,
+    "m_Time": 1.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "**ANY CAMERA**",
+   "m_To": "StaticCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 2.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "ThirdPersonWebSwingCamera",
+   "m_To": "ThirdPersonAirCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 10.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "ThirdPersonAirCamera",
+   "m_To": "ThirdPersonCamera",
+   "m_Blend": {
+    "m_Style": 2,
+    "m_Time": 1.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "ThirdPersonAirCamera",
+   "m_To": "ThirdPersonWebSwingCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 1.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "StaticCamera",
+   "m_To": "ThirdPersonAirCamera",
+   "m_Blend": {
+    "m_Style": 2,
+    "m_Time": 0.10000000149011612,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "SphereClimbCamera",
+   "m_To": "ThirdPersonAirCamera",
+   "m_Blend": {
+    "m_Style": 2,
+    "m_Time": 1.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "**ANY CAMERA**",
+   "m_To": "ThirdPersonCamera",
+   "m_Blend": {
+    "m_Style": 2,
+    "m_Time": 0.5,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "**ANY CAMERA**",
+   "m_To": "CutsceneCamera",
+   "m_Blend": {
+    "m_Style": 0,
+    "m_Time": 2.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "CutsceneCamera",
+   "m_To": "**ANY CAMERA**",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 1.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "**ANY CAMERA**",
+   "m_To": "CarChaseCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 1.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "**ANY CAMERA**",
+   "m_To": "LockCamera",
+   "m_Blend": {
+    "m_Style": 7,
+    "m_Time": 1.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "**ANY CAMERA**",
+   "m_To": "DialogCamera",
+   "m_Blend": {
+    "m_Style": 3,
+    "m_Time": 2.5,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "DialogCamera",
+   "m_To": "ThirdPersonCamera",
+   "m_Blend": {
+    "m_Style": 2,
+    "m_Time": 1.5,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "**ANY CAMERA**",
+   "m_To": "CarCamera",
+   "m_Blend": {
+    "m_Style": 6,
+    "m_Time": 0.5,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  },
+  {
+   "m_From": "**ANY CAMERA**",
+   "m_To": "FirstPersonCamera",
+   "m_Blend": {
+    "m_Style": 0,
+    "m_Time": 2.0,
+    "m_CustomCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.00016343510651495308,
+       "outSlope": 0.00016343510651495308,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.13193117082118988
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": -0.1115170419216156,
+       "outSlope": -0.1115170419216156,
+       "weightedMode": 0,
+       "inWeight": 0.1261950135231018,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 0
+    }
+   }
+  }
+ ]
+}

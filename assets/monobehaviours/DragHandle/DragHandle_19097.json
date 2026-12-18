@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1833
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 97039417344
+ },
+ "m_Name": "SR_",
+ "Axis": 1,
+ "Invert": 0,
+ "MaxSize": -1.0,
+ "TargetLayoutElement": {
+  "m_FileID": 0,
+  "m_PathID": 18946
+ },
+ "TargetRectTransform": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

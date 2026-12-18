@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 90429194240
+ },
+ "m_Name": "HackerGirl_GlidingJump",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "key": "gwen_jump",
+ "skillFamily": 4,
+ "maxCharges": 1,
+ "chargeCooldown": 0.0,
+ "takeChargeOnComplete": 0,
+ "treatChargesAsCooldown": 1,
+ "haveToSpendSkillEnergy": 0,
+ "buttonReloadType": 0,
+ "breakPriority": 0,
+ "useButtonTrigger": 1,
+ "allowRun": 0,
+ "isZoomOnStartSkillEnabled": 0,
+ "zoomSettingPresetId": {
+  "value": ""
+ },
+ "searchConfig": {
+  "m_FileID": 0,
+  "m_PathID": 17405
+ },
+ "extraSearchConfigs": [],
+ "jumpBeginAnimation": {
+  "parameterName": "Jump",
+  "parameterValue": 81
+ },
+ "jumpFlyAnimation": {
+  "parameterName": "Jump",
+  "parameterValue": 82
+ },
+ "jumpVerticalVelocity": 25.0,
+ "jumpForwardVelocity": 20.0,
+ "increaseVelocityDuration": 0.5
+}

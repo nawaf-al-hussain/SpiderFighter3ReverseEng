@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Robo_Spider",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": 1422445224230563511
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1422373450860194669
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1422439017952521869
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1422302198852243072
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1422307912301460469
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1422446021177469798
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

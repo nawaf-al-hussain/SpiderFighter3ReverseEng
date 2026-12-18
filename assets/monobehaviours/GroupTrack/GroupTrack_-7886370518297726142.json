@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1428270132785840128
+ },
+ "m_Name": "Fighter",
+ "m_Version": 3,
+ "m_AnimClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Locked": 0,
+ "m_Muted": 0,
+ "m_CustomPlayableFullTypename": "",
+ "m_Curves": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Parent": {
+  "m_FileID": 0,
+  "m_PathID": -7886581166633466465
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886379182075536510
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886606071006232964
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886395897686719701
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886568645163150606
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": -7886600772955918242
+  }
+ ],
+ "m_Clips": [],
+ "m_Markers": {
+  "m_Objects": []
+ }
+}

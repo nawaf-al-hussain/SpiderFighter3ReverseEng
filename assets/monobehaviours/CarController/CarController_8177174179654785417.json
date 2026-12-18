@@ -1,0 +1,64 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8177363358213993081
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8727439286858678272
+ },
+ "m_Name": "",
+ "_enemyDetector": {
+  "m_FileID": 0,
+  "m_PathID": 8177318090570030332
+ },
+ "_wheelRotator": {
+  "m_FileID": 0,
+  "m_PathID": 8177398361621740468
+ },
+ "_engineAudioSource": {
+  "m_FileID": 0,
+  "m_PathID": 8177342838046031294
+ },
+ "_vehicleController": {
+  "m_FileID": 0,
+  "m_PathID": 8177131909903327721
+ },
+ "_vehicleRigidbody": {
+  "m_FileID": 0,
+  "m_PathID": 8177393273837112718
+ },
+ "_topSpeedSpeedometer": 230.0,
+ "_carInteractionObject": {
+  "m_FileID": 0,
+  "m_PathID": 8177401125027961485
+ },
+ "_speedVfxController": {
+  "m_FileID": 0,
+  "m_PathID": 8177297674094075670
+ },
+ "cameraFollowOffset": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "raycastAnchor": {
+  "m_FileID": 0,
+  "m_PathID": 8177256853742464016
+ },
+ "webHandle": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "state": {
+  "RaycastAnchor": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "Body": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "Signals": []
+}

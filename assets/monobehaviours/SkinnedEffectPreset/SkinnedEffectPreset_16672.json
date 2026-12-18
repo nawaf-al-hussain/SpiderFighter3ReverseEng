@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 121668370432
+ },
+ "m_Name": "Skinned_PFX_SM_SandSpalsh_02",
+ "defaultEffectPreset": {
+  "m_FileID": 0,
+  "m_PathID": 16670
+ },
+ "effectPresetsBySkin": [
+  {
+   "CharacterSkinId": {
+    "value": "sandman_air"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 16667
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_water"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 16671
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_lava"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 16669
+   }
+  },
+  {
+   "CharacterSkinId": {
+    "value": "sandman_gold"
+   },
+   "EffectPreset": {
+    "m_FileID": 0,
+    "m_PathID": 16668
+   }
+  }
+ ]
+}

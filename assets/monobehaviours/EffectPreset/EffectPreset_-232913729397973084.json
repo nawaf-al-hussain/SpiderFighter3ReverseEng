@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -6562897025057161216
+ },
+ "m_Name": "MassiveExplosionEffectPreset",
+ "EffectId": {
+  "value": "MassiveExplosion"
+ },
+ "Lifetime": 10.0,
+ "useRealtime": 0,
+ "UseUnitMesh": 0,
+ "UseCustomMesh": 0,
+ "CustomMeshName": "",
+ "AttachToBoneRotation": 0,
+ "AttachToBoneTranslation": 0,
+ "Bone": 18,
+ "NonHumanoidBone": "Root",
+ "Offset": {
+  "x": -150.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "isRelativeOffset": 0,
+ "boneRotation": 0,
+ "Rotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "setScale": 1,
+ "Scale": {
+  "x": 8.0,
+  "y": 8.0,
+  "z": 8.0
+ }
+}

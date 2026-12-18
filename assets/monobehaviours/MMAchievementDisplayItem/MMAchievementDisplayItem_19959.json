@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2275
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 53770977280
+ },
+ "m_Name": "",
+ "BackgroundLocked": {
+  "m_FileID": 0,
+  "m_PathID": 19965
+ },
+ "BackgroundUnlocked": {
+  "m_FileID": 0,
+  "m_PathID": 19967
+ },
+ "Icon": {
+  "m_FileID": 0,
+  "m_PathID": 19962
+ },
+ "Title": {
+  "m_FileID": 0,
+  "m_PathID": 19961
+ },
+ "Description": {
+  "m_FileID": 0,
+  "m_PathID": 19963
+ },
+ "ProgressBarDisplay": {
+  "m_FileID": 0,
+  "m_PathID": 19964
+ }
+}

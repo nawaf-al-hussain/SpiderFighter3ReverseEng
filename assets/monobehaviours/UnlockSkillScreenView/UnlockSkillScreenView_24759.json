@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6496
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 125795565568
+ },
+ "m_Name": "",
+ "_viewCanvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 16444
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 25632
+ },
+ "skillIcon": {
+  "m_FileID": 0,
+  "m_PathID": 23211
+ },
+ "skillName": {
+  "m_FileID": 0,
+  "m_PathID": 20426
+ },
+ "videoPlayerComponent": {
+  "m_FileID": 0,
+  "m_PathID": 23658
+ },
+ "horizontalLayoutGroup": {
+  "m_FileID": 0,
+  "m_PathID": 24006
+ }
+}

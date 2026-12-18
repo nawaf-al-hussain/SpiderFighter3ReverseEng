@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8204058624
+ },
+ "m_Name": "HeroSenseDetectorSetting",
+ "serializationData": {
+  "SerializedFormat": 0,
+  "SerializedBytes": [],
+  "ReferencedUnityObjects": [],
+  "SerializedBytesString": "",
+  "Prefab": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "PrefabModificationsReferencedUnityObjects": [],
+  "PrefabModifications": [],
+  "SerializationNodes": []
+ },
+ "_heroSenseLocationArea": 35.0,
+ "_objectOfInterestHighlightDelay": 0.5,
+ "_heroSenseWaveWidth": 0.10000000149011612,
+ "_heroSenseWaveSpeed": 40.0,
+ "_heroSenseWaveRange": 40.0,
+ "_heroSenseWaveColour": {
+  "r": 0.8784313797950745,
+  "g": 0.8784313797950745,
+  "b": 0.8784313797950745,
+  "a": 0.0
+ },
+ "_overlayEmission": 0.9900000095367432,
+ "_heroSenseEmissionRange": 40.0,
+ "_heroSenseWaveNumber": 1,
+ "_heroSenseLocatorDelay": 0.0
+}

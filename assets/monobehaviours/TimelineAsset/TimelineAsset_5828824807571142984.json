@@ -1,0 +1,61 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": -7955671587154296832
+ },
+ "m_Name": "07_HeroBaseDead_x_CutsceneTimeline",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5828993502016672931
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5829009009637311340
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5829041711652575352
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5829001809370672945
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5828901101804045005
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5829018505331853384
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5828845311127151196
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5828865034361699450
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5829045337690536712
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

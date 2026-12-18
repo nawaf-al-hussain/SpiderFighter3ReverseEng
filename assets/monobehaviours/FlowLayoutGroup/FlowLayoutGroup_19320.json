@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1974
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 165909889024
+ },
+ "m_Name": "SR_",
+ "m_Padding": {
+  "m_Left": 5,
+  "m_Right": 5,
+  "m_Top": 39,
+  "m_Bottom": 10
+ },
+ "m_ChildAlignment": 0,
+ "ChildForceExpandHeight": 1,
+ "ChildForceExpandWidth": 0,
+ "Spacing": 5.0
+}
