@@ -82,3 +82,7 @@ scripts/make_ghidra_inputs.py       # symbol + target files
   completion command is in `code/ghidra_project/README.md`.
 - Local checkouts of models/textures/audio were deleted after commit (disk
   cap); everything is in git/GitHub.
+- Asset-restore path verified; full-tree restore costs ~750 MB transient
+  (blob hash of a restored avatar file matched its git object exactly;
+  with a sparse checkout, widen `git sparse-checkout set '/*'` before
+  `git checkout HEAD -- assets/...`).
