@@ -89,6 +89,12 @@ All UnityFS containers open with plaintext `UnityFS` headers — **no container-
 
 ## Suspicious / encrypted files (first pass)
 
+> **Resolution (S2):** these 31 `\0IAP` files are **PairIP VM program containers**
+> (Google Play integrity protection), not game assets — 21 are referenced by
+> `com.pairip.VMRunner.invoke()` stubs in the DEX, 3 by appended native stubs.
+> Full analysis and references: `docs/FILE_FORMATS.md`. The game's own UnityFS
+> containers are all plaintext. The original first-pass record follows.
+
 **31 extension-less, 16-char-random-named files in base `assets/` carrying a custom `\x00IAP` magic** — the only genuinely suspicious artifacts in the package:
 
 - Common 10-byte header: `00 49 41 50 | 02 00 00 00 | 08 07` (magic `\0IAP`, u32 version=2, u16 `0x0708`), immediately followed by per-file diverging bytes
