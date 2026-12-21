@@ -1,0 +1,52 @@
+{
+ "_provenance": "MissionDatabase classes are near-empty shells; mission content is fed at runtime via Addressables/services (see GAMEPLAY_LOGIC.md)",
+ "databases": {
+  "CampaignMissionDatabase": [
+   {
+    "_src": {
+     "path_id": 17155,
+     "script": "CampaignMissionDatabase"
+    },
+    "fields": {
+     "EnableDebug": 0
+    }
+   }
+  ],
+  "EncounterMissionDatabase": [
+   {
+    "_src": {
+     "path_id": 17156,
+     "script": "EncounterMissionDatabase"
+    },
+    "fields": {}
+   }
+  ],
+  "ArenaMissionDatabase": [
+   {
+    "_src": {
+     "path_id": 17153,
+     "script": "ArenaMissionDatabase"
+    },
+    "fields": {}
+   }
+  ],
+  "CampMissionDatabase": [
+   {
+    "_src": {
+     "path_id": 17154,
+     "script": "CampMissionDatabase"
+    },
+    "fields": {}
+   }
+  ],
+  "EventMissionDatabase": [
+   {
+    "_src": {
+     "path_id": 17157,
+     "script": "EventMissionDatabase"
+    },
+    "fields": {}
+   }
+  ]
+ }
+}

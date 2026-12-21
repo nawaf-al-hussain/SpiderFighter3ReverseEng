@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spider Fighter 3 — Web Asset Kit</title>
+<style>
+  :root { --bg:#111418; --card:#1b2129; --fg:#e8ecf1; --dim:#9aa7b4; --acc:#4fc3f7; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: clamp(1rem, 4vw, 2rem); }
+  h1 { font-size: clamp(1.25rem, 4.5vw, 1.8rem); margin:0 0 .25rem; }
+  header p { color:var(--dim); margin:0; font-size: clamp(.8rem, 2.5vw, .9rem); }
+  nav { display:flex; gap:.5rem; flex-wrap:wrap; padding:0 clamp(1rem, 4vw, 2rem); }
+  nav button { background:var(--card); color:var(--fg); border:1px solid #2c3540;
+               border-radius:.6rem; padding:.5rem 1rem; cursor:pointer;
+               font-size: clamp(.82rem, 2.6vw, .92rem); }
+  nav button[aria-selected="true"] { border-color:var(--acc); color:var(--acc); }
+  #search { display:block; margin:1rem clamp(1rem, 4vw, 2rem) .5rem; width:min(420px, 90%);
+            background:var(--card); border:1px solid #2c3540; border-radius:.6rem;
+            color:var(--fg); padding:.55rem .8rem; }
+  main { padding: .5rem clamp(1rem, 4vw, 2rem) 2rem; }
+  .stats { color:var(--dim); font-size:.85rem; margin:.25rem 0 1rem; }
+  #grid { display:grid; gap:.75rem;
+          grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .card { background:var(--card); border-radius:.6rem; overflow:hidden;
+          border:1px solid #232b34; }
+  .card img, .card .ph { width:100%; aspect-ratio:1; object-fit:contain;
+          background:#0d1013; display:block; }
+  .card .ph { display:flex; align-items:center; justify-content:center;
+              color:var(--dim); font-size:.75rem; text-align:center; }
+  .card figcaption { padding:.45rem .6rem; font-size:.72rem; word-break:break-all;
+                     color:var(--dim); }
+  .row { background:var(--card); border:1px solid #232b34; border-radius:.6rem;
+         padding:.6rem .8rem; margin-bottom:.5rem; display:flex; gap:.8rem;
+         align-items:center; flex-wrap:wrap; }
+  .row .name { word-break:break-all; flex:1 1 240px; font-size:.85rem; }
+  .row .meta { color:var(--dim); font-size:.75rem; white-space:nowrap; }
+  .row audio { width:100%; min-width:200px; flex:1 1 200px; height:34px; }
+  audio { display:none; }
+  .row.playing audio { display:block; }
+  @media (max-width: 640px) {
+    #grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap:.5rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Spider Fighter 3 — Web Asset Kit</h1>
+  <p>Web-friendly conversions of the extracted game assets (v3.55.5, com.starplay.spider.fighter.openworld).
+     GLB geometry, WebP textures, OGG audio. See <code>assets/web/manifest.jsonl</code>.</p>
+</header>
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-tab="textures">Textures</button>
+  <button role="tab" aria-selected="false" data-tab="models">Models</button>
+  <button role="tab" aria-selected="false" data-tab="audio">Audio</button>
+</nav>
+<input id="search" type="search" placeholder="Filter by name…">
+<main>
+  <div class="stats" id="stats"></div>
+  <div id="grid"></div>
+</main>
+<script>
+const LIMIT = 500;
+let entries = [], tab = 'textures', q = '';
+const grid = document.getElementById('grid'), stats = document.getElementById('stats');
+const fmtMB = b => (b/1048576).toFixed(1) + ' MB';
+const base = p => p.split('/').pop();
+
+function render() {
+  const kind = tab === 'textures' ? 'texture' : tab === 'models' ? 'mesh' : 'audio';
+  const items = entries.filter(e => e.kind === kind);
+  const found = items.filter(e => !q || e.dst.toLowerCase().includes(q));
+  const shown = found.slice(0, LIMIT);
+  stats.textContent = `${found.length.toLocaleString()} of ${items.length.toLocaleString()} shown: ${shown.length}` +
+                      (found.length > LIMIT ? ' (raise LIMIT in source to see more)' : '');
+  grid.innerHTML = '';
+  const frag = document.createDocumentFragment();
+  for (const e of shown) {
+    const src = base(e.dst);
+    if (tab === 'textures') {
+      const fig = document.createElement('figure'); fig.className = 'card';
+      const img = new Image(); img.loading = 'lazy'; img.alt = src; img.src = e.dst;
+      img.width = e.w || 128; fig.appendChild(img);
+      const cap = document.createElement('figcaption');
+      cap.textContent = `${src} — ${e.w}×${e.h}, ${fmtMB(e.bytes)}`;
+      fig.appendChild(cap); frag.appendChild(fig);
+    } else {
+      const row = document.createElement('div'); row.className = 'row';
+      const name = document.createElement('span'); name.className = 'name'; name.textContent = src;
+      const meta = document.createElement('span'); meta.className = 'meta';
+      meta.textContent = tab === 'audio' ? `${e.seconds ?? '?'}s · ${fmtMB(e.bytes)}`
+                                         : `${fmtMB(e.bytes)}`;
+      row.appendChild(name); row.appendChild(meta);
+      if (tab === 'audio') {
+        const a = document.createElement('audio'); a.controls = true;
+        a.preload = 'none'; a.src = e.dst;
+        row.addEventListener('click', ev => {
+          if (ev.target.tagName === 'AUDIO') return;
+          row.classList.toggle('playing');
+          if (row.classList.contains('playing')) { document.querySelectorAll('.row.playing audio').forEach(x => { if (x !== a) { x.pause(); x.parentElement.classList.remove('playing'); } }); a.play().catch(()=>{}); }
+          else a.pause();
+        });
+        row.appendChild(a);
+      }
+      frag.appendChild(row);
+    }
+  }
+  grid.appendChild(frag);
+}
+document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('nav button').forEach(x => x.setAttribute('aria-selected', x === b));
+  tab = b.dataset.tab; render();
+}));
+document.getElementById('search').addEventListener('input', ev => { q = ev.target.value.toLowerCase(); render(); });
+fetch('manifest.jsonl').then(r => r.text()).then(t => {
+  entries = t.trim().split('\n').map(JSON.parse).filter(e => e.ok !== false);
+  render();
+}).catch(() => {
+  stats.textContent = 'manifest.jsonl could not be loaded (serve this directory over HTTP, e.g. `python3 -m http.server`).';
+});
+</script>
+</body>
+</html>

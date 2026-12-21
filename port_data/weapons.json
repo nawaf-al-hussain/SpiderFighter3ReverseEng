@@ -1,0 +1,1292 @@
+{
+ "_provenance": "WeaponPreset ScriptableObjects",
+ "weapons": [
+  {
+   "_src": {
+    "path_id": null,
+    "script": null
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.l/arm_stretch.l/forearm_stretch.l/hand.l",
+    "rightHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.r/arm_stretch.r/forearm_stretch.r/hand.r",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "aa0628f1b8f704d4ba523782050027e3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "playerHitHands"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": null
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "762854d6797aa4048a318b17d40d5058",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": null,
+    "script": null
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "bc9f2c03b164313408ec595004d10a2f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 17289,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "b85761bee431efb4e8bab59498d6959d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 17318,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "b85761bee431efb4e8bab59498d6959d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 17338,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "12e0c5665673d444182679274acca4a8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 17444,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "762854d6797aa4048a318b17d40d5058",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 17445,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "1e884b8f668feff408cb57c24bbec79b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 17451,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "8cd7222262db6f049b2fa850822feecb",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 17452,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "bc9f2c03b164313408ec595004d10a2f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18425,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "bc9f2c03b164313408ec595004d10a2f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18671,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 1,
+    "leftHandBone": "Root/Pelvis/Spine_01/Spine_02/Chest_M/Scapula_L/Shoulder_L/Elbow_L/Wrist_L",
+    "rightHandBone": "Root/Pelvis/Spine_01/Spine_02/Chest_M/Scapula_R/Shoulder_R/Elbow_R/Wrist_R",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "137991c63efb3e74abda3a60686963b0",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "137991c63efb3e74abda3a60686963b0",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "playerHitHands"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18672,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "\u0432",
+    "rightHandBone": "Root/Pelvis/Spine_01/Spine_02/Chest_M/Scapula_R/Shoulder_R/Elbow_R/Wrist_R",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "195e622b46f7b794c904b9ad2553f82c",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "playerHitHands"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18673,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "6d681d8c0b8ff204ea958a229a248b39",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "e14dcb43f7cd1f941889cedad4f0a52b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "playerHitHands"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18676,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "\u0432",
+    "rightHandBone": "Root/Pelvis/Spine_01/Spine_02/Chest_M/Scapula_R/Shoulder_R/Elbow_R/Wrist_R",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "0a0857008ddf3fc4c8f31f582e7605f8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": ""
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18677,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "Root/Pelvis/Spine_01/Spine_02/Chest_M/Scapula_R/Shoulder_R/Elbow_R/Wrist_R",
+    "weaponType": 2,
+    "weaponLeftHand": {
+     "m_AssetGUID": "6d681d8c0b8ff204ea958a229a248b39",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "e7b4763625e10a24d9c905610dc84f71",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": "bazookaMuzzle"
+    },
+    "ShootSound": {
+     "value": "shootRocket"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18678,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.l/arm_stretch.l/forearm_stretch.l/hand.l",
+    "rightHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.r/arm_stretch.r/forearm_stretch.r/hand.r",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "aa0628f1b8f704d4ba523782050027e3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": ""
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18679,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.l/arm_stretch.l/forearm_stretch.l/hand.l",
+    "rightHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.r/arm_stretch.r/forearm_stretch.r/hand.r",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "aa0628f1b8f704d4ba523782050027e3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "129f600182a1b824dadb030be74f785f",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "playerHitHands"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18680,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.l/arm_stretch.l/forearm_stretch.l/hand.l",
+    "rightHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.r/arm_stretch.r/forearm_stretch.r/hand.r",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "6d681d8c0b8ff204ea958a229a248b39",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "aa0628f1b8f704d4ba523782050027e3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": ""
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18681,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "Root/Pelvis/Spine_01/Spine_02/Chest_M/Scapula_R/Shoulder_R/Elbow_R/Wrist_R",
+    "weaponType": 2,
+    "weaponLeftHand": {
+     "m_AssetGUID": "6d681d8c0b8ff204ea958a229a248b39",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "62421ab3a651ca44aa5f617fa39f10f8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": "bulletMuzzle"
+    },
+    "ShootSound": {
+     "value": ""
+    },
+    "DistanceToCameraForShootSoundFar": 10.0,
+    "ShootSoundFar": {
+     "value": "shootMachineGunFar"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18682,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.r/arm_stretch.r/forearm_stretch.r/hand.r",
+    "weaponType": 2,
+    "weaponLeftHand": {
+     "m_AssetGUID": "6d681d8c0b8ff204ea958a229a248b39",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "d090b99d9f4a21f4297ba6a7f1d400d2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": "bulletMuzzle"
+    },
+    "ShootSound": {
+     "value": "shootGun"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18683,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "Root/Pelvis/Spine_01/Spine_02/Chest_M/Scapula_R/Shoulder_R/Elbow_R/Wrist_R",
+    "weaponType": 2,
+    "weaponLeftHand": {
+     "m_AssetGUID": "6d681d8c0b8ff204ea958a229a248b39",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "1c121b972515b634eae2c946d09e565b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": "bulletMuzzle"
+    },
+    "ShootSound": {
+     "value": "shootGun"
+    },
+    "DistanceToCameraForShootSoundFar": 10.0,
+    "ShootSoundFar": {
+     "value": "shootGunFar"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18684,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 1,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 2,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e689d3b67909542058d0d1036d302414",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "6993fd0e7237f024e80f00288eb435cd",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": "bulletMuzzle"
+    },
+    "ShootSound": {
+     "value": ""
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18685,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 2,
+    "weaponLeftHand": {
+     "m_AssetGUID": "",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "170a62fa6c06caf4593146a3b674b5f8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "shootRocket"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18686,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.r/arm_stretch.r/forearm_stretch.r/hand.r",
+    "weaponType": 2,
+    "weaponLeftHand": {
+     "m_AssetGUID": "6d681d8c0b8ff204ea958a229a248b39",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "b7009bfe5932b6740aed4e26434e39b3",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": "bulletMuzzle"
+    },
+    "ShootSound": {
+     "value": "shootMachineGun"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18687,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "Root/Pelvis/Spine_01/Spine_02/Chest_M/Scapula_R/Shoulder_R/Elbow_R/Wrist_R",
+    "weaponType": 2,
+    "weaponLeftHand": {
+     "m_AssetGUID": "6d681d8c0b8ff204ea958a229a248b39",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "d7b490f82d3bdbb4ab3b6c9304658ed8",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": "bulletMuzzle"
+    },
+    "ShootSound": {
+     "value": "shootMachineGun"
+    },
+    "DistanceToCameraForShootSoundFar": 10.0,
+    "ShootSoundFar": {
+     "value": "shootMachineGunFar"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18688,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 1,
+    "leftHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.l/arm_stretch.l/forearm_stretch.l/hand.l",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "5b9b50092f4da6d41ab222b66d41a4ba",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "755716d9d8207478f96d815075c8bda5",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "5b9b50092f4da6d41ab222b66d41a4ba",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": ""
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18689,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 4,
+    "leftHandBone": "",
+    "rightHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.r/arm_stretch.r/forearm_stretch.r/hand.r",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "58e0cec82b1edce4b83a4753b7b73035",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "755716d9d8207478f96d815075c8bda5",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e6bfd50f1fc731d4bb37b99a6cdda672",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": ""
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18690,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 1,
+    "leftHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.l/arm_stretch.l/forearm_stretch.l/hand.l",
+    "rightHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.r/arm_stretch.r/forearm_stretch.r/hand.r",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "2c6344f383df2734ca58fb419fbbab1e",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "a7947b634a03473468cde951d4023926",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "playerHitHands"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 18691,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 1,
+    "leftHandBone": "Root/Pelvis/Spine_01/Spine_02/Chest_M/Scapula_L/Shoulder_L/Elbow_L",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "28ddbd19dd136f742b086da0b087d6b2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "a7947b634a03473468cde951d4023926",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "playerHitHands"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  },
+  {
+   "_src": {
+    "path_id": 3768057853794707107,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "1e884b8f668feff408cb57c24bbec79b",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 6965268557386421118,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "",
+    "weaponType": 1,
+    "weaponLeftHand": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "8cd7222262db6f049b2fa850822feecb",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "e7a14deb83b6e4e8baf200dce08ca91d",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 0.0,
+    "MuzzleFlashId": {
+     "value": ""
+    },
+    "ShootSound": {
+     "value": "empty"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 0
+   }
+  },
+  {
+   "_src": {
+    "path_id": 7798227945132893612,
+    "script": "WeaponPreset"
+   },
+   "fields": {
+    "equipType": 2,
+    "leftHandBone": "",
+    "rightHandBone": "Root/root.x/spine_01.x/spine_02.x/spine_03.x/shoulder.r/arm_stretch.r/forearm_stretch.r/hand.r",
+    "weaponType": 2,
+    "weaponLeftHand": {
+     "m_AssetGUID": "6d681d8c0b8ff204ea958a229a248b39",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponRightHand": {
+     "m_AssetGUID": "d090b99d9f4a21f4297ba6a7f1d400d2",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "weaponTwoHanded": {
+     "m_AssetGUID": "4d5e45013e2bb8042b0207cf4a203289",
+     "m_SubObjectName": "",
+     "m_SubObjectType": ""
+    },
+    "laserMaxDistance": 100.0,
+    "MuzzleFlashId": {
+     "value": "bulletMuzzle"
+    },
+    "ShootSound": {
+     "value": "shootGun"
+    },
+    "DistanceToCameraForShootSoundFar": -1.0,
+    "ShootSoundFar": {
+     "value": "empty"
+    },
+    "UseWeaponSettings": 1
+   }
+  }
+ ]
+}

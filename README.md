@@ -34,22 +34,33 @@ Identity is anchored to the package name, never to the store title.
    states / 100 parameters with a `Trigger+Id` skill-dispatch pattern;
    per-hero fatality states on the universal enemy controller
    (`docs/ANIMATIONS.md` + per-controller maps in `docs/animations/`).
-6. **Gameplay logic**: class-surface pass + Ghidra decompilation of 146
-   gameplay targets, byte-verified against raw disassembly
+6. **Gameplay logic**: class-surface pass + Ghidra decompilation of the 146
+   core targets plus the 433-target namespaced gameplay set (432/433 exported,
+   one decompiler timeout), byte-verified against raw disassembly
    (`docs/GAMEPLAY_LOGIC.md`, `code/ghidra_project/`).
 7. A **developer cheat menu** ships in the release build (`CheatMenuPresenter`
    + per-domain `CheatOptions` classes).
+8. **Port kit distilled** (no new RE needed): `port_data/` gameplay JSONs —
+   the 226-unit database with stats/movement/skills, 535 skills across 176
+   classes, the web-swing scoring multipliers, weapons, economy — and
+   `assets/web/` web-friendly conversions (3,810 GLB, 2,610 WebP, 517 OGG,
+   6,937-entry manifest + verify report + static browser). See
+   `docs/PORT_DATA.md`.
 
 ## Repository layout
 
 ```
 docs/         APK_RECON, ASSETS, ANIMATIONS (+ animations/ per-controller maps),
-              GAMEPLAY_LOGIC, FILE_FORMATS
+              GAMEPLAY_LOGIC, FILE_FORMATS, PORT_DATA
 scripts/      acquisition, recon/stride verification, extractor + verify/dedup
-              toolchain, animation analyzer, Ghidra scripts (scripts/ghidra/)
+              toolchain, animation analyzer, Ghidra scripts (scripts/ghidra/),
+              port-kit distillation + web conversion + manifest/verify
 assets/       extracted assets by type + inventory.jsonl (models/textures/audio
               checkouts committed then removed locally for disk space — restore:
-              git checkout -- assets/models assets/textures assets/audio)
+              git checkout -- assets/models assets/textures assets/audio);
+              assets/web/ = web-friendly kit (GLB/WebP/OGG + manifest + browser)
+port_data/    distilled gameplay constants for porting (units, skills, swing,
+              weapons, missions, economy, enums) with per-entry provenance
 code/         il2cpp_dump (dump.cs, script.json.gz, stringliteral.json,
               il2cpp.h.gz, DummyDll/, v39_layout_spec.json) and ghidra_project
               (decompiled gameplay functions + pipeline README)
@@ -69,6 +80,10 @@ scripts/verify_assets.py            # quality + count reconciliation
 scripts/analyze_animations.py       # controller state maps
 scripts/make_ghidra_inputs.py       # symbol + target files
 # + the 3-command Ghidra pipeline in code/ghidra_project/README.md
+# port kit (runs on the committed extraction, no APK needed):
+scripts/distill_port_data.py        # port_data/*.json from monobehaviour dumps
+scripts/convert_assets_web.py       # assets/web/ GLB/WebP/OGG conversions
+scripts/build_web_manifest.py       # manifest.jsonl + reconciliation + spot checks
 ```
 
 ## Limitations
@@ -77,11 +92,13 @@ scripts/make_ghidra_inputs.py       # symbol + target files
   script is version-pinned and re-runnable).
 - 938 MonoBehaviours (2.89%) unresolvable — field types reference editor-only
   assemblies not shipped in the APK (verified; see ASSETS.md).
-- The Ghidra export of the 146 gameplay targets was still running at session
-  end — at least Analytics (50 methods) exported+verified; the one-line
-  completion command is in `code/ghidra_project/README.md`.
+- The Ghidra export was completed after this note was written: 146/146 core
+  targets byte-verified, 432/433 namespaced gameplay targets exported (one
+  decompiler timeout: `CampaignMissionDatabase::GetMissionIndex` @0x41991cc);
+  see `logs/progress.log` session 3 and `docs/GAMEPLAY_LOGIC.md`.
 - Local checkouts of models/textures/audio were deleted after commit (disk
-  cap); everything is in git/GitHub.
+  cap); everything is in git/GitHub. The `assets/web/` conversions at HEAD
+  were built from restored checkouts and committed independently.
 - Asset-restore path verified; full-tree restore costs ~750 MB transient
   (blob hash of a restored avatar file matched its git object exactly;
   with a sparse checkout, widen `git sparse-checkout set '/*'` before

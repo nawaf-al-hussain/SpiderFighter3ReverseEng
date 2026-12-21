@@ -1,0 +1,3113 @@
+{
+ "_provenance": "currency / chest / offer serialized configs",
+ "configs": {
+  "HardCurrencyConfig": [
+   {
+    "_src": {
+     "path_id": 16900,
+     "script": "HardCurrencyConfig"
+    },
+    "fields": {
+     "_cashAmountPerOneHardCash": 100
+    }
+   }
+  ],
+  "ChestLootBox": [
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 0,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -2194980601943562204
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195097778531517136
+      }
+     ],
+     "_blockersVisual": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195212396563877323
+      }
+     ],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -2195109613213626206
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 0,
+     "_lootBoxConfig": {
+      "m_FileID": 4,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195059674717980518
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2194975359330959844
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -2195192885466552460
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195142265746191478
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195080260356485043
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2194981092381827979
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 4,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -2194975359330959844
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195059674717980518
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195090445074954549
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2194997890135955842
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195089907155847329
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195084001118394856
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195074301090185841
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195128735537804249
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -2195071688746087605
+      }
+     ],
+     "_isSendingGameMetricBlocked": 1
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 15,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194600213364384623
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194600710550826689
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194549308008780339
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194735898825042061
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194702671930863482
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194701090217118067
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194570131074730699
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194697118917709625
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194746032426609269
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194643248811655763
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194701090217118067
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194702671930863482
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194624388937677885
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194667128908695738
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194774611944126848
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194581220523357311
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194680033378682068
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194776429384348984
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194663725972715817
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 12,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194611057214526627
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194675594506679048
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194689118930152672
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194815849651979375
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194749776499502074
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194752078250314058
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194580845733087474
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194669655226162692
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194642503831185796
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194777575936074819
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194752078250314058
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194749776499502074
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194669545626098080
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194745808212189944
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194600480718792957
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194588402037782756
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194737483919871382
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194713517255786655
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194723742501129572
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 4,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194695110360327716
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194614329747820006
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194646641184123208
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194612329547638833
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194705228332997630
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194749586715564488
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194704119983081088
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194575967531858596
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194714702162823013
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194614896763435742
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194749586715564488
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194705228332997630
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194624382765784576
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194799148444645184
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194813884391883702
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194708939561547781
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194809023201121675
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194801263239278457
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194796094597025688
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 1,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194574967695014731
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194628642405020366
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194716525235198427
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194686140636800019
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194658953973165355
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194783857093869898
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194803776862521642
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194585081183036016
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194800874603818781
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194649112542772577
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194783857093869898
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194658953973165355
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194728183814614320
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194754249985065186
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194688962165821433
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194576122967276372
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194546043860039061
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194573634457904027
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194744514070071430
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 5,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194695369998334502
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194629910601453662
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194582140666087507
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194729489393265088
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194734290776462589
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194583857402006903
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194696361687932349
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194607000841219708
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194721247579447128
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194578199941490198
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194583857402006903
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194734290776462589
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194632919591627211
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194585175076151290
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194635945801564859
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194630346233495884
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194664593165344014
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194578125939527949
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194557744537272034
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 2,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194767410012776100
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194634583867947657
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194668407649022863
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194661058823166408
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194766154401469509
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194787911141175174
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194743009845380269
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194681628814409769
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194756990811515397
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194590601608091709
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194787911141175174
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194766154401469509
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194673191145803182
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194740783276121662
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194752339376819308
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194809849609585493
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194648930566434454
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194751741284076742
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194756554364295393
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 16,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194807956840879255
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194726756574349021
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194651150444213450
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194784476562199276
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194715928662101203
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194821402929215646
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194568253695763374
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194707731948744720
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194634809528847118
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194620448332110582
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194821402929215646
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194715928662101203
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194714667434392340
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194761590529248822
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194645146929888849
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194659498431818127
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194795044880161011
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194604898227263251
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194761019148600361
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 17,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194707412165691513
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194638298998767360
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194713324755063573
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194693739028340403
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194750779192047533
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194594031619837807
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194719956570660330
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194541264405122033
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194600372178366437
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194814780365750888
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194594031619837807
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194750779192047533
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194750804098008636
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194585764960829019
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194599512760526566
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194567721090638590
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194728187016778195
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194816728949401110
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194599805812242056
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 10,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194574195483633745
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194737837716767715
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194809627269673950
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194793105634803594
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194801813690668577
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194666937744334342
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194815665692042960
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194778040108395795
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194634959493796967
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194692396458682695
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194666937744334342
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194801813690668577
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194789859536223718
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194792420031085324
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194661419918355529
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194670083190845173
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194541870311592768
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194650145012050198
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194817038866867221
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 13,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194730109401747402
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194682349008915590
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194710125092611148
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194652411851670818
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194564280944668222
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194785947157467575
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194742334806601267
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194646490633665702
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194676559725828026
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194819874908662022
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194785947157467575
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194564280944668222
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194633897942504800
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194809660128135263
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194552253327927057
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194587883199759947
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194665192211822548
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194716020703145280
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194629727477831312
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 14,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194801269821002053
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194631476610631279
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194696457940726079
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194589356797661062
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194638181889893147
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194544181901434898
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194613328541245160
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194786990835809198
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194671230930196041
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194690713201298138
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194544181901434898
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194638181889893147
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194816451660176840
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194654597984450982
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194572411670694844
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194731022116866612
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194576067654269950
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194807356369612947
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194781303458349843
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 3,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194651007656988944
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194795175000025529
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194784541852339769
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194689015174427238
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194797564875492007
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194696516981173524
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194577055421260397
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194780146228710582
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194559959843156653
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194650537550472177
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194696516981173524
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194797564875492007
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194780163362413319
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194585686404324379
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194672948192241801
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194731195380004220
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194551538418776063
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194698818492144076
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194657338059185547
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 8,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194592043119307173
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194714616178981223
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194677496724967819
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194708373789645158
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194571648827496818
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194650922291172544
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194670798495184207
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194761004383251513
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194720479309100671
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194572835880937118
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194650922291172544
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194571648827496818
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194587368034814947
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194740998473095631
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194630260116318575
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194794928386773117
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194660998628171293
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194673356259886396
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194582819114266888
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 7,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194702852899769636
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194764163792343100
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194711519907328963
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194608045323747119
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194668687684091616
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194792753045324586
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194786661015912501
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194812530371384850
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194783090006580428
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194608656148640868
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194792753045324586
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194668687684091616
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194585699715089835
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194759124578337229
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194611114053420138
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194766392093744148
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194576364241152507
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194618322537872727
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194711220304982361
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 40,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194599766436640104
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194577053593694589
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194756652323697327
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194792765980411353
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 0,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194721266683618848
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194756853456795645
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194678158883629219
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194743957776639343
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194790680777600070
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194631648576505985
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194756853456795645
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194721266683618848
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194765830643899717
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194808250508661577
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194623691562720716
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194569184796773844
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194782935200342571
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194569959298347996
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194619314684034522
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 9,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194581945688846879
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194694450431797486
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194556489594290088
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194633565546258452
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194813016082496857
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194619796532624596
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194564153532244885
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194790084883216825
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194660722645111942
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194622618496418155
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194619796532624596
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194813016082496857
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194579309722445162
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194636232193392097
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194784514977645840
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194695066663662918
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194780021879403521
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194710679451066156
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194771058614285386
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 18,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194772978978165446
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194777552399176835
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194801904118146557
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194666305026664712
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194551060891263415
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194736963176280547
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194795546539769398
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194560712212343710
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194753693974382139
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194771711806792173
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194736963176280547
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194551060891263415
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194681653045686574
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194770936135914327
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194609234195261227
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194757653523243631
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194618335951467442
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194613885332159707
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194736769601398407
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 0,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194803734891185797
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194814818250718046
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194721967350762220
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194646054813977915
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194587216156884694
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194723613823384777
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194668136841900129
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194651151943746509
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194679429952926335
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194565116939333845
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194723613823384777
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194587216156884694
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194666173551126056
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194588308230004667
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194816564329750870
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194759319376566021
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194627725621025448
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194793746811076226
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194645345745329469
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 19,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194695841104702165
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194759970345358247
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194628124896811978
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194800754066037127
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194562480429646323
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194727934082986472
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194688678230012054
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194704973073847035
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194665838959130103
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194585577330451872
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194727934082986472
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194562480429646323
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194722909095646448
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194701637713714091
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194560476771575395
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194799642356555831
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194606448465368785
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194687260826686991
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194552559154213846
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 6,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194798344232435523
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194821073209715534
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194575267376815272
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194614707697869931
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194643116501591244
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194759222775662694
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194789780160375280
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194642743141045267
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194793934363996405
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194735871171756718
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194759222775662694
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194643116501591244
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194600295130225240
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194659910531246121
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194727393138919595
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194640241758564659
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194673175429682917
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194569114804285943
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194790897398806620
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": null,
+     "script": null
+    },
+    "fields": {
+     "_id": 11,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194685026986986618
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194607409333880783
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194715632621638069
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": -4194591959467417163
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 2,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194576003335428760
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194645152681036197
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": -4194652887051680001
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194551574711558534
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194701815021736120
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194568402728063092
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 2,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194645152681036197
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194576003335428760
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194599711483583980
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194578679648601145
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194791392889481896
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194783141245049360
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194592725053922021
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194672271787431206
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": -4194718598810066345
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": 4575316401117866881,
+     "script": "ChestLootBox"
+    },
+    "fields": {
+     "_id": 0,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575313251878018690
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575180877699094581
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575244599029574118
+      }
+     ],
+     "_blockersVisual": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575109422470869541,
+       "m_PathID_ref": {
+        "script": "HideShowAnimationObject",
+        "error": "retry: ValueError: Referenced type not found: ScaleAnimation Other.ShowHideAnimations Game.Scripts",
+        "ambiguous": false
+       }
+      }
+     ],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": 4575252450593990736
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 1,
+     "_lootBoxConfig": {
+      "m_FileID": 4,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575291405630112267
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575218324008634100
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": 4575368830313827517
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575264419094468230
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575261721675731402
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575354799283412167
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 4,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575218324008634100
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575291405630112267
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575264720342128405
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575153011736493897
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575155844652233946
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575351776331158141
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575342036725854984
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575130229171096691
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4575178773924559182
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   },
+   {
+    "_src": {
+     "path_id": 4861071100502270119,
+     "script": "ChestLootBox"
+    },
+    "fields": {
+     "_id": 100,
+     "_colliders": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860874262585628370
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860998640814379324
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860844965131047721
+      }
+     ],
+     "_blockersVisual": [],
+     "_beacon": {
+      "m_FileID": 0,
+      "m_PathID": 4861043411208285055
+     },
+     "_beaconEnabled": 0,
+     "isAdsEnabled": 0,
+     "_lootBoxConfig": {
+      "m_FileID": 6,
+      "m_PathID": -8633591063210084013
+     },
+     "_renderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860831109089091831
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860973334644405740
+      }
+     ],
+     "_animator": {
+      "m_FileID": 0,
+      "m_PathID": 4860818892293151676
+     },
+     "_vfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860835868708148022
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860861356463493003
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860884179668085234
+      }
+     ],
+     "_coreChestMaterial": {
+      "m_FileID": 6,
+      "m_PathID": -6169047719448867198
+     },
+     "_chestRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860973334644405740
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860831109089091831
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860949313042068155
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4861045140206518710
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860876895061523669
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860839122952137317
+      }
+     ],
+     "_coreChestVfxRenderers": [
+      {
+       "m_FileID": 0,
+       "m_PathID": 4861055175623698767
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4860903581940282504
+      },
+      {
+       "m_FileID": 0,
+       "m_PathID": 4861047797657495149
+      }
+     ],
+     "_isSendingGameMetricBlocked": 0
+    }
+   }
+  ],
+  "OfferMiniOfferSetConfig": [
+   {
+    "_src": {
+     "path_id": 16907,
+     "script": "OfferMiniOfferSetConfig"
+    },
+    "fields": {
+     "items": [
+      {
+       "offerId": {
+        "value": "Offer_MegaPack"
+       },
+       "backgroundColor": {
+        "r": 0.7803921699523926,
+        "g": 0.10588235408067703,
+        "b": 0.23137255012989044,
+        "a": 1.0
+       },
+       "iconId": {
+        "value": "MiniOffer_Megapack"
+       },
+       "title": {
+        "key": {
+         "mTerm": "cash_shop_screen/RevengersPack",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "color": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "style": {
+         "value": "SingleSleeve_Shadow5px"
+        }
+       },
+       "button": {
+        "textKey": {
+         "mTerm": "common_button/Show",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "textColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "textStyle": {
+         "value": "SingleSleeve_Shadow5px"
+        },
+        "backgroundColor": {
+         "r": 0.1411764770746231,
+         "g": 0.1411764770746231,
+         "b": 0.1411764770746231,
+         "a": 1.0
+        }
+       }
+      },
+      {
+       "offerId": {
+        "value": "Offer_Skin_Strider_Noir"
+       },
+       "backgroundColor": {
+        "r": 0.9803921580314636,
+        "g": 0.9803921580314636,
+        "b": 0.9803921580314636,
+        "a": 1.0
+       },
+       "iconId": {
+        "value": "MiniOffer_Noir"
+       },
+       "title": {
+        "key": {
+         "mTerm": "cash_shop_screen/StriderNoirTitle",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "color": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 1.0
+        },
+        "style": {
+         "value": "SingleSleeve"
+        }
+       },
+       "button": {
+        "textKey": {
+         "mTerm": "common_button/Show",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "textColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "textStyle": {
+         "value": "SingleSleeve_Shadow5px"
+        },
+        "backgroundColor": {
+         "r": 0.1411764770746231,
+         "g": 0.1411764770746231,
+         "b": 0.1411764770746231,
+         "a": 1.0
+        }
+       }
+      },
+      {
+       "offerId": {
+        "value": "Offer_Skin_Venom_Full"
+       },
+       "backgroundColor": {
+        "r": 0.9333333373069763,
+        "g": 0.8313725590705872,
+        "b": 0.33725491166114807,
+        "a": 1.0
+       },
+       "iconId": {
+        "value": "MiniOffer_Virus"
+       },
+       "title": {
+        "key": {
+         "mTerm": "cash_shop_screen/PremiumOfferVenomFullTitle",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "color": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 1.0
+        },
+        "style": {
+         "value": "SingleSleeve"
+        }
+       },
+       "button": {
+        "textKey": {
+         "mTerm": "common_button/Show",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "textColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "textStyle": {
+         "value": "SingleSleeve_Shadow5px"
+        },
+        "backgroundColor": {
+         "r": 0.1411764770746231,
+         "g": 0.1411764770746231,
+         "b": 0.1411764770746231,
+         "a": 1.0
+        }
+       }
+      },
+      {
+       "offerId": {
+        "value": "Offer_Skin_Venom_Lite"
+       },
+       "backgroundColor": {
+        "r": 0.9333333373069763,
+        "g": 0.8313725590705872,
+        "b": 0.33725491166114807,
+        "a": 1.0
+       },
+       "iconId": {
+        "value": "MiniOffer_Virus"
+       },
+       "title": {
+        "key": {
+         "mTerm": "cash_shop_screen/PremiumOfferVenomLiteTitle",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "color": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 1.0
+        },
+        "style": {
+         "value": "SingleSleeve"
+        }
+       },
+       "button": {
+        "textKey": {
+         "mTerm": "common_button/Show",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "textColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "textStyle": {
+         "value": "SingleSleeve_Shadow5px"
+        },
+        "backgroundColor": {
+         "r": 0.1411764770746231,
+         "g": 0.1411764770746231,
+         "b": 0.1411764770746231,
+         "a": 1.0
+        }
+       }
+      },
+      {
+       "offerId": {
+        "value": "Offer_Skin_HackerGirl_Full"
+       },
+       "backgroundColor": {
+        "r": 0.45098039507865906,
+        "g": 0.3176470696926117,
+        "b": 0.8941176533699036,
+        "a": 1.0
+       },
+       "iconId": {
+        "value": "MiniOffer_HackerGirl"
+       },
+       "title": {
+        "key": {
+         "mTerm": "cash_shop_screen/PremiumOfferHackergirlFullTitle",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "color": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "style": {
+         "value": "SingleSleeve_Shadow5px"
+        }
+       },
+       "button": {
+        "textKey": {
+         "mTerm": "common_button/Show",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "textColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "textStyle": {
+         "value": "SingleSleeve_Shadow5px"
+        },
+        "backgroundColor": {
+         "r": 0.1411764770746231,
+         "g": 0.1411764770746231,
+         "b": 0.1411764770746231,
+         "a": 1.0
+        }
+       }
+      },
+      {
+       "offerId": {
+        "value": "Offer_Skin_HackerGirl_Lite"
+       },
+       "backgroundColor": {
+        "r": 0.45098039507865906,
+        "g": 0.3176470696926117,
+        "b": 0.8941176533699036,
+        "a": 1.0
+       },
+       "iconId": {
+        "value": "MiniOffer_HackerGirl"
+       },
+       "title": {
+        "key": {
+         "mTerm": "cash_shop_screen/PremiumOfferHackergirlFullTitle",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "color": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "style": {
+         "value": "SingleSleeve_Shadow5px"
+        }
+       },
+       "button": {
+        "textKey": {
+         "mTerm": "common_button/Show",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "textColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "textStyle": {
+         "value": "SingleSleeve_Shadow5px"
+        },
+        "backgroundColor": {
+         "r": 0.1411764770746231,
+         "g": 0.1411764770746231,
+         "b": 0.1411764770746231,
+         "a": 1.0
+        }
+       }
+      },
+      {
+       "offerId": {
+        "value": "Offer_Skin_Sandman_Full"
+       },
+       "backgroundColor": {
+        "r": 0.45098039507865906,
+        "g": 0.3176470696926117,
+        "b": 0.8941176533699036,
+        "a": 1.0
+       },
+       "iconId": {
+        "value": "MiniOffer_Sandstroke"
+       },
+       "title": {
+        "key": {
+         "mTerm": "cash_shop_screen/PremiumOfferSandmanFullTitle",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "color": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "style": {
+         "value": "SingleSleeve_Shadow5px"
+        }
+       },
+       "button": {
+        "textKey": {
+         "mTerm": "common_button/Show",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "textColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "textStyle": {
+         "value": "SingleSleeve_Shadow5px"
+        },
+        "backgroundColor": {
+         "r": 0.1411764770746231,
+         "g": 0.1411764770746231,
+         "b": 0.1411764770746231,
+         "a": 1.0
+        }
+       }
+      },
+      {
+       "offerId": {
+        "value": "Offer_Skin_Sandman_Lite"
+       },
+       "backgroundColor": {
+        "r": 0.45098039507865906,
+        "g": 0.3176470696926117,
+        "b": 0.8941176533699036,
+        "a": 1.0
+       },
+       "iconId": {
+        "value": "MiniOffer_Sandstroke"
+       },
+       "title": {
+        "key": {
+         "mTerm": "cash_shop_screen/PremiumOfferSandmanFullTitle",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "color": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "style": {
+         "value": "SingleSleeve_Shadow5px"
+        }
+       },
+       "button": {
+        "textKey": {
+         "mTerm": "common_button/Show",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "textColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "textStyle": {
+         "value": "SingleSleeve_Shadow5px"
+        },
+        "backgroundColor": {
+         "r": 0.1411764770746231,
+         "g": 0.1411764770746231,
+         "b": 0.1411764770746231,
+         "a": 1.0
+        }
+       }
+      },
+      {
+       "offerId": {
+        "value": "Offer_Skin_Wolverine_Beast"
+       },
+       "backgroundColor": {
+        "r": 0.43921568989753723,
+        "g": 0.7372549176216125,
+        "b": 0.9960784316062927,
+        "a": 1.0
+       },
+       "iconId": {
+        "value": "MiniOffer_Wolverine"
+       },
+       "title": {
+        "key": {
+         "mTerm": "cash_shop_screen/RazorwolfBeastForm",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "color": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "style": {
+         "value": "SingleSleeve_Shadow5px"
+        }
+       },
+       "button": {
+        "textKey": {
+         "mTerm": "common_button/Show",
+         "mRTL_IgnoreArabicFix": 0,
+         "mRTL_MaxLineLength": 0,
+         "mRTL_ConvertNumbers": 0,
+         "m_DontLocalizeParameters": 0
+        },
+        "textColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0
+        },
+        "textStyle": {
+         "value": "SingleSleeve_Shadow5px"
+        },
+        "backgroundColor": {
+         "r": 0.1411764770746231,
+         "g": 0.1411764770746231,
+         "b": 0.1411764770746231,
+         "a": 1.0
+        }
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

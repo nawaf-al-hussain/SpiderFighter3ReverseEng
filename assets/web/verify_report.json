@@ -1,0 +1,245 @@
+{
+ "manifest_entries": 6937,
+ "ok": 6937,
+ "failed": [],
+ "reconciliation": {
+  "texture": {
+   "sources": 2610,
+   "outputs_ok": 2610,
+   "match": true
+  },
+  "audio": {
+   "sources": 517,
+   "outputs_ok": 517,
+   "match": true
+  },
+  "mesh": {
+   "sources": 3810,
+   "outputs_ok": 3810,
+   "match": true
+  }
+ },
+ "spot_checks": {
+  "webp": [
+   {
+    "dst": "assets/web/textures/FX_Trianlge.webp",
+    "size": [
+     9,
+     32
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/sprites/MiniOffer_Noir.webp",
+    "size": [
+     183,
+     206
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/PolygonParticles_Swipe_02.webp",
+    "size": [
+     256,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/sprites/ToggleBackground.webp",
+    "size": [
+     273,
+     76
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/sprites/AbsorbHealthSeparator.webp",
+    "size": [
+     7,
+     8
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/sprites/IndicatorGraffiti.webp",
+    "size": [
+     47,
+     77
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/sprites/Icon_AllGadgets.webp",
+    "size": [
+     103,
+     117
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/sprites/Icon_Effect_Onepunch.webp",
+    "size": [
+     230,
+     210
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/AbstractTrail04.webp",
+    "size": [
+     128,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/DigitalTrail3.webp",
+    "size": [
+     128,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/sprites/SF_logo_01.webp",
+    "size": [
+     512,
+     198
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "assets/web/textures/Skin_Hulk_Graffity.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGBA"
+   }
+  ],
+  "ogg": [
+   {
+    "dst": "assets/web/audio/Bug_Hit.ogg",
+    "seconds": 0.37
+   },
+   {
+    "dst": "assets/web/audio/Bug_attack_2.ogg",
+    "seconds": 0.89
+   },
+   {
+    "dst": "assets/web/audio/Thunder.ogg",
+    "seconds": 6.87
+   },
+   {
+    "dst": "assets/web/audio/sixrockets_Air.ogg",
+    "seconds": 3.07
+   },
+   {
+    "dst": "assets/web/audio/PlayerDamage_4.ogg",
+    "seconds": 0.47
+   },
+   {
+    "dst": "assets/web/audio/Clash_of_Titans_in_Dust_and_Webs.ogg",
+    "seconds": 20.54
+   },
+   {
+    "dst": "assets/web/audio/ven_loop-001.ogg",
+    "seconds": 1.44
+   },
+   {
+    "dst": "assets/web/audio/CharJumpUp_03.ogg",
+    "seconds": 0.25
+   }
+  ],
+  "glb": [
+   {
+    "dst": "assets/web/models/Graffity_12.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "assets/web/models/FX_PortalPlane.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "assets/web/models/Door_1_2.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "assets/web/models/Flamingo_Collider1.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 0
+   },
+   {
+    "dst": "assets/web/models/steps_collider4.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 0
+   },
+   {
+    "dst": "assets/web/models/BankHall_Grass.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "assets/web/models/BigTable_collider3.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 0
+   },
+   {
+    "dst": "assets/web/models/Collider_07_23.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "assets/web/models/Collider_10.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "assets/web/models/sofaMin_collider5.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "assets/web/models/Tree_Mid_Trunk_1.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "assets/web/models/02_Cop.glb",
+    "version": 2,
+    "meshes": 1,
+    "materials": 1
+   }
+  ]
+ },
+ "port_data": {
+  "units_extracted": 213,
+  "units_total": 226,
+  "variants_extracted": 32,
+  "variants_total": 32,
+  "missing_presets": 13,
+  "skills": 535,
+  "skill_classes": 176,
+  "swing_multipliers": {
+   "distanceScoreMultiplier": 1.0,
+   "inputDirectionScoreMultiplier": 100.0,
+   "velocityScoreMultiplier": 30.0,
+   "arcClearanceScoreMultiplier": 40.0
+  }
+ }
+}
