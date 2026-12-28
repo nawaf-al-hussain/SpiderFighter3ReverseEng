@@ -1,0 +1,1942 @@
+{
+ "meta": {
+  "textureDir": "textures/",
+  "note": "Texture names -> <name>.webp restored from the research repo's web-optimized set; materials branch on the shader family actually present (_MainTex hybrid / _BaseMap URP)."
+ },
+ "flagshipName": "Strider_Mask",
+ "models": {
+  "Strider_Mask": {
+   "renderers": [
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Shoes",
+       "tex": "textures/Shoes_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Shoes_BaseColor_HandPainted"
+      },
+      {
+       "name": "SpiderHero_Legs",
+       "tex": "textures/Legs_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Legs_BaseColor_HandPainted"
+      },
+      {
+       "name": "SpiderHero_Jacket",
+       "tex": "textures/Jacket_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Jacket_BaseColor_HandPainted"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Mask",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_HeadClose",
+       "tex": "textures/CloseHead_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "headclose",
+       "texSlot": "_MainTex",
+       "texName": "CloseHead_BaseColor_HandPainted"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 4,
+   "matCount": 5
+  },
+  "Strider_Marvel": {
+   "renderers": [
+    {
+     "go": "Strider_Marvel_skin",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Marvel",
+       "tex": "textures/Strider_Marvel_skin_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": null,
+       "texSlot": "_MainTex",
+       "texName": "Strider_Marvel_skin_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 1,
+   "matCount": 2
+  },
+  "Strider_Kitsune": {
+   "renderers": [
+    {
+     "go": "Strider_KitsuneMask",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "Strider_Skin7_Mask",
+       "tex": "textures/Skin7_Mask_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "mask",
+       "texSlot": "_MainTex",
+       "texName": "Skin7_Mask_BaseColor"
+      },
+      {
+       "name": "Strider_Skin7_Head",
+       "tex": "textures/Skin7_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "Skin7_Head_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "Strider_Skin7_Shoes",
+       "tex": "textures/Skin7_Shoes_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Skin7_Shoes_BaseColor"
+      },
+      {
+       "name": "Strider_Skin7_Legs",
+       "tex": "textures/Skin7_Legs_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Skin7_Legs_BaseColor"
+      },
+      {
+       "name": "Strider_Skin7_Jacket",
+       "tex": "textures/Skin7_Jacket_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Skin7_Jacket_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 5,
+   "matCount": 6
+  },
+  "Strider_Rocker": {
+   "renderers": [
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin4_Shoes",
+       "tex": "textures/Skin4_Shoes_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Skin4_Shoes_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin4_Legs",
+       "tex": "textures/Skin4_Legs_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Skin4_Legs_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin4_Jacket",
+       "tex": "textures/Skin4_Jacket_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Skin4_Jacket_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Mask",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin4_HeadClose",
+       "tex": "textures/Skin4__Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "headclose",
+       "texSlot": "_MainTex",
+       "texName": "Skin4__Head_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_SpikesBracers",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin4_RockerDetails",
+       "tex": "textures/Skin4_RockerDetails_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "rockerdetails",
+       "texSlot": "_MainTex",
+       "texName": "Skin4_RockerDetails_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_SpikesHead",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin4_RockerDetails",
+       "tex": "textures/Skin4_RockerDetails_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "rockerdetails",
+       "texSlot": "_MainTex",
+       "texName": "Skin4_RockerDetails_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_SpikesShoulder",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin4_RockerDetails",
+       "tex": "textures/Skin4_RockerDetails_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "rockerdetails",
+       "texSlot": "_MainTex",
+       "texName": "Skin4_RockerDetails_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 7,
+   "matCount": 8
+  },
+  "Strider_Oni": {
+   "renderers": [
+    {
+     "go": "Strider_OniMask",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin11_HeadClose",
+       "tex": "textures/T_Strider_Skin9_Oni_Head_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "headclose",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin9_Oni_Head_Albedo"
+      },
+      {
+       "name": "SpiderHero_Skin11_Details",
+       "tex": "textures/T_Strider_Skin9_Oni_Details_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "details",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin9_Oni_Details_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Strider_Coat.002",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin11_Details",
+       "tex": "textures/T_Strider_Skin9_Oni_Details_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "details",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin9_Oni_Details_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin11_Shoes",
+       "tex": "textures/T_Strider_Skin9_Oni_Shoes_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin9_Oni_Shoes_Albedo"
+      },
+      {
+       "name": "SpiderHero_Skin11_Legs",
+       "tex": "textures/T_Strider_Skin9_Oni_Legs_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin9_Oni_Legs_Albedo"
+      },
+      {
+       "name": "SpiderHero_Skin11_Jacket",
+       "tex": "textures/T_Strider_Skin9_Oni_Jacket_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin9_Oni_Jacket_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 6,
+   "matCount": 7
+  },
+  "Strider_Graffiti": {
+   "renderers": [
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin5_Shoes",
+       "tex": "textures/Skin5_Shoes_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Skin5_Shoes_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin5_Legs",
+       "tex": "textures/Skin5_Legs_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Skin5_Legs_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin5_Jacket",
+       "tex": "textures/Skin5_Jacket_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Skin5_Jacket_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Graffiti",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin5_GraffitiDetails",
+       "tex": "textures/Skin5_Graffiti_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "graffitidetails",
+       "texSlot": "_MainTex",
+       "texName": "Skin5_Graffiti_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Mask",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin5_HeadClose",
+       "tex": "textures/Skin5_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "headclose",
+       "texSlot": "_MainTex",
+       "texName": "Skin5_Head_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 5,
+   "matCount": 6
+  },
+  "Strider_Venom": {
+   "renderers": [
+    {
+     "go": "Strider_venom_skin",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin13_Head",
+       "tex": "textures/Strider_venom_skin_albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "Strider_venom_skin_albedo"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 1,
+   "matCount": 2
+  },
+  "Strider_Chinese": {
+   "renderers": [
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "Strider_Skin8_Shoes",
+       "tex": "textures/Skin8_Shoes_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Skin8_Shoes_BaseColor"
+      },
+      {
+       "name": "Strider_Skin8_Legs",
+       "tex": "textures/Skin8_Legs_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Skin8_Legs_BaseColor"
+      },
+      {
+       "name": "Strider_Skin8_Jacket",
+       "tex": "textures/Skin8_Jacket_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Skin8_Jacket_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Chinese",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "Strider_Skin8_Mask",
+       "tex": "textures/Skin8_Mask_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "mask",
+       "texSlot": "_MainTex",
+       "texName": "Skin8_Mask_BaseColor"
+      },
+      {
+       "name": "Strider_Skin8_Head",
+       "tex": "textures/Skin8_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "Skin8_Head_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 5,
+   "matCount": 6
+  },
+  "SpiderHero_Housemaid": {
+   "renderers": [
+    {
+     "go": "Strider_hausmaid_skin_lp",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Housemaid",
+       "tex": "textures/Strider_housemaid_base_color.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": null,
+       "texSlot": "_MainTex",
+       "texName": "Strider_housemaid_base_color"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 1,
+   "matCount": 2
+  },
+  "Strider_Gold": {
+   "renderers": [
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin2_Shoes",
+       "tex": "textures/Gold_Shoes_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Gold_Shoes_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin2_Legs",
+       "tex": "textures/Gold_Legs_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Gold_Legs_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin2_Jacket",
+       "tex": "textures/Gold_Jacket_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Gold_Jacket_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Mask",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin2_Head",
+       "tex": "textures/Gold_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "Gold_Head_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 4,
+   "matCount": 5
+  },
+  "Strider_YellowBag": {
+   "renderers": [
+    {
+     "go": "Spider_Bag",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin3_Bag",
+       "tex": "textures/Skin3_Bag_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "bag",
+       "texSlot": "_MainTex",
+       "texName": "Skin3_Bag_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin3_Shoes",
+       "tex": "textures/Skin3_Shoes_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Skin3_Shoes_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin3_Legs",
+       "tex": "textures/Skin3_Legs_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Skin3_Legs_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin3_Jacket",
+       "tex": "textures/Skin3_Jacket_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Skin3_Jacket_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Mask",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_HeadClose",
+       "tex": "textures/CloseHead_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "headclose",
+       "texSlot": "_MainTex",
+       "texName": "CloseHead_BaseColor_HandPainted"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 5,
+   "matCount": 6
+  },
+  "Strider_SoftCash": {
+   "renderers": [
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin6_Shoes",
+       "tex": "textures/Skin6_Shoes_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Skin6_Shoes_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin6_Legs",
+       "tex": "textures/Skin6_Legs_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Skin6_Legs_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin6_Jacket",
+       "tex": "textures/Skin6_Jacket_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Skin6_Jacket_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Cash",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin6_SoftDetails",
+       "tex": "textures/Skin6_Soft_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "softdetails",
+       "texSlot": "_MainTex",
+       "texName": "Skin6_Soft_BaseColor"
+      },
+      {
+       "name": "Money",
+       "tex": null,
+       "color": [
+        0.979,
+        0.948,
+        1,
+        1
+       ],
+       "role": null,
+       "texSlot": "_MainTex",
+       "texName": "(unresolved)"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Mask",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin6_HeadClose",
+       "tex": "textures/Skin6_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "headclose",
+       "texSlot": "_MainTex",
+       "texName": "Skin6_Head_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 5,
+   "matCount": 7
+  },
+  "Strider_BagHead_Anxious": {
+   "renderers": [
+    {
+     "go": "Spider_BagHead",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin1_Smile1",
+       "tex": "textures/Bag_Smile1_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": null,
+       "texSlot": "_MainTex",
+       "texName": "Bag_Smile1_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Shoes",
+       "tex": "textures/Shoes_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Shoes_BaseColor_HandPainted"
+      },
+      {
+       "name": "SpiderHero_Legs",
+       "tex": "textures/Legs_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Legs_BaseColor_HandPainted"
+      },
+      {
+       "name": "SpiderHero_Jacket",
+       "tex": "textures/Jacket_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Jacket_BaseColor_HandPainted"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 4,
+   "matCount": 5
+  },
+  "Strider_Assassin": {
+   "renderers": [
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "Strider_Skin7_Shoes",
+       "tex": "textures/Skin7_Shoes_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Skin7_Shoes_BaseColor"
+      },
+      {
+       "name": "Strider_Skin7_Legs",
+       "tex": "textures/Skin7_Legs_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Skin7_Legs_BaseColor"
+      },
+      {
+       "name": "Strider_Skin7_Ver2_Jacket",
+       "tex": "textures/Skin7_Jacket_Ver2_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Skin7_Jacket_Ver2_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Mask",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "Strider_Skin7_Ver2_Head",
+       "tex": "textures/Skin7_Head_Ver2_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "Skin7_Head_Ver2_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 4,
+   "matCount": 5
+  },
+  "Strider_Maskot": {
+   "renderers": [
+    {
+     "go": "Maskot",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Maskot",
+       "tex": "textures/T_Maskot_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "mask",
+       "texSlot": "_MainTex",
+       "texName": "T_Maskot_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Maskot.001",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Maskot",
+       "tex": "textures/T_Maskot_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "mask",
+       "texSlot": "_MainTex",
+       "texName": "T_Maskot_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 2,
+   "matCount": 3
+  },
+  "Strider_Desert": {
+   "renderers": [
+    {
+     "go": "Strider_Sand_skin",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Desert",
+       "tex": "textures/T_Strider_Sand_skin_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": null,
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Sand_skin_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    },
+    {
+     "go": "Sandman",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 1,
+   "matCount": 3
+  },
+  "Strider_naked_noir_skin": {
+   "renderers": [
+    {
+     "go": "Strider_naked_noir_skin",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Noir_naked",
+       "tex": "textures/T_Strider_naked_noir_skin_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": null,
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_naked_noir_skin_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 1,
+   "matCount": 2
+  },
+  "Strider_AntiFisk": {
+   "renderers": [
+    {
+     "go": "Strider_AntiFisk",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "Strider_Skin10_FiskDetails",
+       "tex": "textures/T_Strider_Skin10_AntiFisk_Details_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "details",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin10_AntiFisk_Details_Albedo"
+      },
+      {
+       "name": "Strider_Skin10_Head",
+       "tex": "textures/T_Strider_Skin10_AntiFisk_Head_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin10_AntiFisk_Head_Albedo"
+      },
+      {
+       "name": "Strider_Skin10_Shoes",
+       "tex": "textures/T_Strider_Skin10_AntiFisk_Shoes_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin10_AntiFisk_Shoes_Albedo"
+      },
+      {
+       "name": "Strider_Skin10_Legs",
+       "tex": "textures/T_Strider_Skin10_AntiFisk_Legs_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin10_AntiFisk_Legs_Albedo"
+      },
+      {
+       "name": "Strider_Skin10_Jacket",
+       "tex": "textures/T_Strider_Skin10_AntiFisk_Jacket_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin10_AntiFisk_Jacket_Albedo"
+      },
+      {
+       "name": "Strider_Skin10_FiskDetails",
+       "tex": "textures/T_Strider_Skin10_AntiFisk_Details_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "details",
+       "texSlot": "_MainTex",
+       "texName": "T_Strider_Skin10_AntiFisk_Details_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 6,
+   "matCount": 7
+  },
+  "Strider_WheelOfFortune": {
+   "renderers": [
+    {
+     "go": "Maralies_Glasses",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin18_Head",
+       "tex": "textures/T_Maralies_Green_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "T_Maralies_Green_Head_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Maralies_Hair2",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin18_Head",
+       "tex": "textures/T_Maralies_Green_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "T_Maralies_Green_Head_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Maralies_Head",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin18_Head",
+       "tex": "textures/T_Maralies_Green_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "T_Maralies_Green_Head_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin18_Head",
+       "tex": "textures/T_Maralies_Green_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "T_Maralies_Green_Head_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin18_Head",
+       "tex": "textures/T_Maralies_Green_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "T_Maralies_Green_Head_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin18_Head",
+       "tex": "textures/T_Maralies_Green_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "T_Maralies_Green_Head_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Maralies_Mask",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin18_Head",
+       "tex": "textures/T_Maralies_Green_Head_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "head",
+       "texSlot": "_MainTex",
+       "texName": "T_Maralies_Green_Head_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin18_Shoes",
+       "tex": "textures/T_Maralies_Green__Shoes_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "T_Maralies_Green__Shoes_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin18_Legs",
+       "tex": "textures/T_Maralies_Green__Legs_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "T_Maralies_Green__Legs_BaseColor"
+      },
+      {
+       "name": "SpiderHero_Skin18_Jacket",
+       "tex": "textures/T_Maralies_Green__Jacket_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "T_Maralies_Green__Jacket_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 10,
+   "matCount": 11
+  },
+  "Strider_BagHead_Tongue": {
+   "renderers": [
+    {
+     "go": "Spider_BagHead",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Skin1_Smile2",
+       "tex": "textures/Bag_Smile2_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": null,
+       "texSlot": "_MainTex",
+       "texName": "Bag_Smile2_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Shoes",
+       "tex": "textures/Shoes_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Shoes_BaseColor_HandPainted"
+      },
+      {
+       "name": "SpiderHero_Legs",
+       "tex": "textures/Legs_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Legs_BaseColor_HandPainted"
+      },
+      {
+       "name": "SpiderHero_Jacket",
+       "tex": "textures/Jacket_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Jacket_BaseColor_HandPainted"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 4,
+   "matCount": 5
+  },
+  "Strider_Christmass": {
+   "renderers": [
+    {
+     "go": "Strider_Christmas_skin.001",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Christmass",
+       "tex": "textures/Strider_Christmas_skin_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": null,
+       "texSlot": "_MainTex",
+       "texName": "Strider_Christmas_skin_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Strider_Christmas_skin",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "SpiderHero_Christmass",
+       "tex": "textures/Strider_Christmas_skin_Albedo.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": null,
+       "texSlot": "_MainTex",
+       "texName": "Strider_Christmas_skin_Albedo"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 2,
+   "matCount": 3
+  },
+  "Strider_BagHead_Portal": {
+   "renderers": [
+    {
+     "go": "Spider_BagHead",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "StriderHero_Skin1_FX_Smile2",
+       "tex": "textures/Bag_Smile2_BaseColor.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": null,
+       "texSlot": "_MainTex",
+       "texName": "Bag_Smile2_BaseColor"
+      }
+     ]
+    },
+    {
+     "go": "Spider_Body",
+     "skinned": true,
+     "materials": [
+      {
+       "name": "StriderHero_FX_Shoes",
+       "tex": "textures/Shoes_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "shoes",
+       "texSlot": "_MainTex",
+       "texName": "Shoes_BaseColor_HandPainted"
+      },
+      {
+       "name": "StriderHero_FX_Legs",
+       "tex": "textures/Legs_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "legs",
+       "texSlot": "_MainTex",
+       "texName": "Legs_BaseColor_HandPainted"
+      },
+      {
+       "name": "StriderHero_FX_Jacket",
+       "tex": "textures/Jacket_BaseColor_HandPainted.webp",
+       "color": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "jacket",
+       "texSlot": "_MainTex",
+       "texName": "Jacket_BaseColor_HandPainted"
+      }
+     ]
+    },
+    {
+     "go": "Web_Enemy03",
+     "skinned": true,
+     "materials": [
+      {
+       "name": null,
+       "tex": null,
+       "color": null,
+       "role": null
+      }
+     ]
+    }
+   ],
+   "texCount": 4,
+   "matCount": 5
+  }
+ },
+ "suitSets": [
+  {
+   "id": "classic",
+   "label": "Classic (HandPainted)",
+   "tex": {
+    "shoes": "Shoes_BaseColor_HandPainted",
+    "legs": "Legs_BaseColor_HandPainted",
+    "jacket": "Jacket_BaseColor_HandPainted",
+    "headclose": "CloseHead_BaseColor_HandPainted"
+   },
+   "maskSwap": true
+  },
+  {
+   "id": "gold",
+   "label": "Gold",
+   "tex": {
+    "shoes": "Gold_Shoes_BaseColor",
+    "legs": "Gold_Legs_BaseColor",
+    "jacket": "Gold_Jacket_BaseColor",
+    "headclose": "Gold_Head_BaseColor"
+   },
+   "maskSwap": true
+  },
+  {
+   "id": "rocker",
+   "label": "Rocker (Skin4)",
+   "tex": {
+    "shoes": "Skin4_Shoes_BaseColor",
+    "legs": "Skin4_Legs_BaseColor",
+    "jacket": "Skin4_Jacket_BaseColor",
+    "headclose": "Skin4__Head_BaseColor"
+   },
+   "maskSwap": true
+  },
+  {
+   "id": "graffiti",
+   "label": "Graffiti (Skin5)",
+   "tex": {
+    "shoes": "Skin5_Shoes_BaseColor",
+    "legs": "Skin5_Legs_BaseColor",
+    "jacket": "Skin5_Jacket_BaseColor",
+    "headclose": "Skin5_Head_BaseColor"
+   },
+   "maskSwap": true
+  },
+  {
+   "id": "softcash",
+   "label": "SoftCash (Skin6)",
+   "tex": {
+    "shoes": "Skin6_Shoes_BaseColor",
+    "legs": "Skin6_Legs_BaseColor",
+    "jacket": "Skin6_Jacket_BaseColor",
+    "headclose": "Skin6_Head_BaseColor"
+   },
+   "maskSwap": true
+  },
+  {
+   "id": "kitsune",
+   "label": "Kitsune (Skin7)",
+   "tex": {
+    "shoes": "Skin7_Shoes_BaseColor",
+    "legs": "Skin7_Legs_BaseColor",
+    "jacket": "Skin7_Jacket_BaseColor",
+    "headclose": "Skin7_Head_BaseColor"
+   },
+   "maskSwap": false,
+   "note": "prefab textures its own KitsuneMask mesh \u2014 mask kept classic on the flagship"
+  },
+  {
+   "id": "chinese",
+   "label": "Chinese (Skin8)",
+   "tex": {
+    "shoes": "Skin8_Shoes_BaseColor",
+    "legs": "Skin8_Legs_BaseColor",
+    "jacket": "Skin8_Jacket_BaseColor",
+    "headclose": "Skin8_Head_BaseColor"
+   },
+   "maskSwap": false,
+   "note": "prefab textures its own Spider_Chinese mask mesh \u2014 mask kept classic on the flagship"
+  },
+  {
+   "id": "oni",
+   "label": "Oni (Skin9)",
+   "tex": {
+    "shoes": "T_Strider_Skin9_Oni_Shoes_Albedo",
+    "legs": "T_Strider_Skin9_Oni_Legs_Albedo",
+    "jacket": "T_Strider_Skin9_Oni_Jacket_Albedo",
+    "headclose": "T_Strider_Skin9_Oni_Head_Albedo"
+   },
+   "maskSwap": false,
+   "note": "prefab textures its own Strider_OniMask mesh \u2014 mask kept classic on the flagship"
+  }
+ ]
+}

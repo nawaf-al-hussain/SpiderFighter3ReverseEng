@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Interactive 3D viewer for the assets reverse-engineered from Spider Fighter 3: Action Game (Starplay) — the full 344-clip player animation set on the Strider rig, 22 suit models with texture coverage, straight from the game's Addressables bundles.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1420'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23e6b422' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.2' fill='%23e6b422'/%3E%3C/svg%3E">
+<title>Spider Fighter 3 Reverse Engineering — Model &amp; Animation Viewer</title>
+<style>
+  :root{
+    --bg:#0e1420; --panel:#151d2e; --panel2:#1b2537; --line:#26314a;
+    --text:#dfe6f3; --dim:#8fa0bd; --acc:#e6b422; --acc2:#4da3ff; --ok:#3ecf8e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+  a{color:var(--acc2);text-decoration:none}
+  header{padding:28px 22px 18px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#131b2b,#0e1420)}
+  h1{margin:0;font-size:clamp(19px,4.5vw,24px);letter-spacing:.3px}
+  h1 .red{color:var(--acc)}
+  .sub{color:var(--dim);margin-top:6px;max-width:980px}
+  .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-width:0}
+  .stat b{font-size:17px}
+  .stat span{color:var(--dim);font-size:12px;margin-left:6px}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 18px}
+  section{padding:26px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:19px;margin:0 0 4px}
+  h2 .n{color:var(--acc);font-size:13px;vertical-align:middle;margin-right:8px;border:1px solid var(--acc);border-radius:6px;padding:1px 7px}
+  .hint{color:var(--dim);font-size:13px;margin:2px 0 14px}
+  .viewer{display:grid;grid-template-columns:1fr 330px;gap:14px}
+  @media(max-width:960px){.viewer{grid-template-columns:1fr}}
+  .canvas{position:relative;background:#101827;border:1px solid var(--line);border-radius:10px;overflow:hidden;min-height:420px}
+  canvas{display:block;width:100%;height:560px}
+  .hud{position:absolute;top:8px;left:10px;font:12px monospace;color:var(--dim);white-space:pre;pointer-events:none}
+  .badge{position:absolute;top:8px;right:10px;background:#0009;border:1px solid var(--line);border-radius:6px;padding:3px 8px;font-size:12px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:10px}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px}
+  button:hover{border-color:var(--acc)}
+  button.on{background:var(--acc);color:#141414;border-color:var(--acc);font-weight:600}
+  button.small{padding:4px 9px;font-size:12px}
+  input[type=search],select{background:#101827;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13px;width:100%}
+  input[type=range]{width:120px}
+  label.chk{display:flex;gap:6px;align-items:center;color:var(--dim);font-size:13px;cursor:pointer}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{padding:4px 10px;border:1px solid var(--line);border-radius:99px;font-size:12px;cursor:pointer;color:var(--dim)}
+  .chip:hover{border-color:var(--acc);color:var(--text)}
+  .chip.on{color:#141414;background:var(--acc);border-color:var(--acc);font-weight:600}
+  .clips{overflow-y:auto;height:280px;border:1px solid var(--line);border-radius:8px;background:#101827}
+  .clip{padding:7px 10px;border-bottom:1px solid #1a2438;cursor:pointer;display:flex;justify-content:space-between;gap:8px}
+  .clip:hover{background:#182338}
+  .clip.cur{background:#2a3a5c}
+  .clip .t{color:var(--dim);font-size:11px;white-space:nowrap}
+  .clip .bound{color:var(--ok);font-size:10px;border:1px solid var(--ok);border-radius:4px;padding:0 4px}
+  .clip .rm{color:var(--acc);font-size:10px;border:1px solid var(--acc);border-radius:4px;padding:0 4px;margin-left:4px}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer}
+  .card:hover{border-color:var(--acc)}
+  .card.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+  .card b{display:block;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .card span{color:var(--dim);font-size:11px}
+  table{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  th,td{padding:7px 10px;border-bottom:1px solid #1a2438;text-align:left}
+  th{color:var(--dim);font-weight:600;background:#121a2b;position:sticky;top:0}
+  td a{cursor:pointer}
+  .note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;padding:12px 14px;color:var(--dim);font-size:13px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:900px){.cols{grid-template-columns:1fr}}
+  ul{margin:6px 0;padding-left:18px} li{margin:3px 0}
+  footer{padding:22px;color:var(--dim);font-size:12px;text-align:center}
+  #load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#101827cc;font-size:13px;color:var(--dim);z-index:2}
+  .cmpLab{position:absolute;bottom:8px;font:12px monospace;background:#0009;border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--acc);pointer-events:none}
+  .cmpLab.l{left:10px}.cmpLab.r{right:10px;color:var(--acc2)}
+  .errbar{display:none;background:#3a1414;color:#ff9d9d;border:1px solid #7a2e2e;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:13px}
+  :focus-visible{outline:2px solid var(--acc2);outline-offset:1px}
+  body{overflow-wrap:anywhere}
+  html{scroll-behavior:smooth}
+  h1,h2{text-wrap:balance}
+  .stat b,.clip .t,td,th,#speedV{font-variant-numeric:tabular-nums}
+  .tscroll{max-height:420px;overflow:auto;border-radius:10px}
+  @media(max-width:960px){
+    canvas{height:420px}
+    .canvas{min-height:0}
+    input[type=search],select{font-size:16px}
+    .clip{padding:10px}
+    button{padding:9px 13px}
+  }
+</style>
+</head>
+<body>
+<noscript><div style="margin:0;padding:12px 18px;background:#3a2b05;color:#e6b422;font-size:13px">This viewer needs JavaScript — the 3D scene, clip list and gallery are rendered client-side.</div></noscript>
+<header>
+  <div class="wrap">
+    <h1>Spider Fighter 3 <span class="red">Reverse Engineering</span> — Model &amp; Animation Viewer</h1>
+    <div class="sub">Interactive showcase for the extracted assets of <b>Spider Fighter 3: Action Game</b> (Starplay, v3.55.5, Unity 6000.3.25f1).
+    Every model and animation below comes straight from the game's plaintext Addressables bundles — humanoid muscle curves are converted to bone rotations by unity-asset-reader-animation's Avatar-based converter (matches Unity 6000.3 to ≤ 8e-7 rad), with the game's original skin weights untouched.</div>
+    <div class="stats">
+      <div class="stat"><b id="st-play">–</b><span>player clips playable</span></div>
+      <div class="stat"><b id="st-lib">–</b><span>clip library</span></div>
+      <div class="stat"><b id="st-rm">–</b><span>clips with root tracks</span></div>
+      <div class="stat"><b id="st-models">–</b><span>models</span></div>
+      <div class="stat"><b id="st-ver">–</b><span>build</span></div>
+    </div>
+    <div class="errbar" id="errbar"></div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="viewer">
+    <h2><span class="n">1</span> Model &amp; Animation Viewer</h2>
+    <div class="hint">Pick a clip (or search). <b class="rm" style="color:var(--acc);border:1px solid var(--acc);border-radius:4px;font-size:10px;padding:0 4px">RM</b> marks clips whose authored RootT/RootQ tracks move — the badge equals playback (root-truth invariant). All 23 models render with their recovered textures; clips play on the flagship Strider.</div>
+    <div class="viewer">
+      <div class="canvas">
+        <canvas id="c"></canvas>
+        <div class="hud" id="hud"></div>
+        <div class="badge" id="badge3d">–</div>
+        <div class="cmpLab l" id="cmpL" style="display:none"></div>
+        <div class="cmpLab r" id="cmpR" style="display:none"></div>
+        <div id="load">loading model…</div>
+      </div>
+      <div class="panel">
+        <select id="modelSel" aria-label="model"></select>
+        <div id="modelInfo" class="hint"></div>
+        <div class="row" id="suitRow" style="display:none">
+          <label class="chk" style="flex:0 0 auto">suit</label>
+          <select id="suitSel" aria-label="suit texture set"></select>
+          <button id="cmpT" class="small" style="margin-left:auto">compare: off</button>
+        </div>
+        <div class="row" id="cmpRow" style="display:none">
+          <label class="chk" style="flex:0 0 auto">right suit</label>
+          <select id="suitSelB" aria-label="right suit texture set"></select>
+        </div>
+        <input type="search" id="q" placeholder="search clips…" aria-label="search clips">
+        <div class="chips" id="cats"></div>
+        <div class="clips" id="clipList"></div>
+        <div class="row">
+          <button id="play" class="small">⏸ pause</button>
+          <button id="step" class="small">⏮ first frame</button>
+          <label class="chk">speed <input type="range" id="speed" min="0.25" max="2" step="0.05" value="1"><span id="speedV">1.0×</span></label>
+        </div>
+        <div class="row">
+          <button id="loopT" class="small on">loop: on</button>
+          <button id="skelT" class="small">skeleton</button>
+          <button id="gridT" class="small on">grid</button>
+          <button id="side" class="small" title="orthographic side view for foot checks">side view</button>
+          <button id="front" class="small">front</button>
+        </div>
+        <div class="hint" id="rmNote"></div>
+      </div>
+    </div>
+  </section>
+  <section id="catalog">
+    <h2><span class="n">2</span> Player clip catalog <span id="catCount" style="color:var(--dim);font-size:13px"></span></h2>
+    <div class="hint">All 344 clips bound by the player's BareHandsController_Spider / SpiderBND / Noir controllers (one shared library). RootT axis ranges are the authored body-displacement extents from the curve-absence scan.</div>
+    <div class="tscroll"><table id="catTable">
+      <thead><tr><th>clip</th><th>category</th><th>dur s</th><th>fps</th><th>root</th><th>RootT extent (m)</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+  <section id="modelsSec">
+    <h2><span class="n">3</span> Model browser <span id="modCount" style="color:var(--dim);font-size:13px"></span></h2>
+    <div class="hint">Suit variants of the player "Strider" rig (41 prefabs ship in the game's spiderskins bundle; exported set below). Texture coverage lists the material slots' original texture bindings from the bundle's materials.</div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+  <section id="library">
+    <h2><span class="n">4</span> Full clip library <span id="libCount" style="color:var(--dim);font-size:13px"></span></h2>
+    <div class="hint">Every AnimationClip object in the build, classified by the binding-resolution pass (player / boss / enemy / cutscene / ui-prop / unbound / library). Camera-polluted cutscene tracks are separated, never mixed into the playable catalog.</div>
+    <div class="row" style="margin-bottom:10px"><input type="search" id="qAll" placeholder="search library…" style="max-width:320px"><button id="libMore" class="small">show more</button></div>
+    <div class="tscroll"><table id="libTable">
+      <thead><tr><th>clip</th><th>class</th><th>dur s</th><th>rootT</th><th>source bundle</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+  <section id="notes">
+    <h2><span class="n">5</span> Pipeline &amp; method notes</h2>
+    <div class="cols">
+      <div class="note">
+        <b>Extraction pipeline (approved, pinned)</b>
+        <ul>
+          <li><code>unity-asset-reader@2.1.0</code> — plaintext UnityFS containers (data.unity3d, datapack.unity3d, 449 Addressables bundles; the build carries no asset encryption).</li>
+          <li><code>unity-asset-reader-animation@2.0.1</code> — <code>clipCurves()</code> decoded all 2,139 clips (0 failures); <code>sceneToGltf()</code> wrote the GLB exports.</li>
+          <li>Khronos glTF Validator: <b>0 errors, 0 warnings</b> on every shipped file (flagship + 22 suit models).</li>
+          <li>Flagship GLB SHA-256 <span id="glbSha"></span></li>
+        </ul>
+      </div>
+      <div class="note">
+        <b>Root motion &amp; fidelity</b>
+        <ul>
+          <li>The pipeline converts muscle curves to bone rotations but does <i>not</i> bake RootT/RootQ — hips keep skeleton-space position. RM clips therefore ship with badges from the curve scan; playback ordering is derived separately on the mechanics page and marked <i>recreation</i> where approximated.</li>
+          <li>1,333 of 2,139 clips carry authored RootT/RootQ tracks (62.3%); every one of the 344 player clips is root-driven.</li>
+          <li>IK goal tracks (LeftFootT/Q…) exist on all muscle clips; the two-bone IK pass is <b>disabled</b> pending the Stage-4 retest (reference-project evidence: plain FK measured within 2.5 cm of Unity ground truth, IK fits measured worse).</li>
+          <li>One documented build-defect repair: Web_Enemy03's two null bone pointers (zero vertex weights — attachment sockets absent in this prefab) patched in the serialized bytes before export; visual effect none.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><a href="./mechanics.html">Mechanics pages (recreation)</a> · Static reverse-engineering showcase · assets extracted from the shipped APK (package identity anchored, hash-pinned) · recreations are labeled as such · reference methodology: <a href="https://nawaf-al-hussain.github.io/SpideyReverseEng/">SpiderFuser showcase</a></footer>
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}
+</script>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+const $ = (id) => document.getElementById(id);
+function fail(msg) { const e = $("errbar"); e.textContent = msg; e.style.display = "block"; }
+
+let DATA = null;
+try {
+  DATA = await (await fetch("./data.json")).json();
+} catch (e) { fail("data.json failed to load: " + e.message); }
+if (!DATA) throw new Error("no data");
+
+$("st-play").textContent = DATA.meta.playableCount;
+$("st-lib").textContent = DATA.meta.libraryCount;
+$("st-rm").textContent = DATA.meta.rootTClips;
+$("st-models").textContent = DATA.meta.modelCount + 1;
+$("st-ver").textContent = DATA.meta.version.split(" ")[0];
+$("glbSha").textContent = DATA.meta.glbSha256.slice(0, 24) + "…";
+$("catCount").textContent = `(${DATA.clips.length})`;
+$("modCount").textContent = `(${DATA.meta.modelCount + 1})`;
+$("libCount").textContent = "";
+
+/* ---------------- three.js scene ---------------- */
+const canvas = $("c");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x101827);
+const camera = new THREE.PerspectiveCamera(45, 1, 0.01, 200);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.target.set(0, 1, 0);
+
+const hemi = new THREE.HemisphereLight(0xbfd4ff, 0x30271a, 1.0);
+scene.add(hemi);
+const dir = new THREE.DirectionalLight(0xffffff, 2.2);
+dir.position.set(3, 6, 4);
+scene.add(dir);
+const grid = new THREE.GridHelper(20, 40, 0x2c3854, 0x1c2536);
+scene.add(grid);
+let skeletonHelper = null;
+
+function resize() {
+  const r = canvas.getBoundingClientRect();
+  const w = Math.max(1, Math.floor(r.width)), h = Math.max(1, Math.floor(r.height));
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+addEventListener("resize", resize);
+
+function fitCamera(obj) {
+  const box = new THREE.Box3().setFromObject(obj);
+  if (box.isEmpty()) return;
+  const size = box.getSize(new THREE.Vector3()), center = box.getCenter(new THREE.Vector3());
+  const maxDim = Math.max(size.x, size.y, size.z);
+  const dist = maxDim / (2 * Math.tan((camera.fov * Math.PI) / 360)) * 1.6;
+  camera.position.set(center.x + dist * 0.55, center.y + size.y * 0.25, center.z + dist * 0.8);
+  controls.target.copy(center);
+  controls.update();
+}
+
+const loader = new GLTFLoader();
+let current = null, mixer = null, clips = [], curAction = null, curClipMeta = null;
+let paused = false, loopOn = true;
+const clock = new THREE.Clock();
+
+function disposeModel() {
+  if (skeletonHelper) { scene.remove(skeletonHelper); skeletonHelper = null; }
+  if (current) {
+    scene.remove(current);
+    current.traverse((o) => {
+      if (o.geometry) o.geometry.dispose();
+      if (o.material) { for (const m of [].concat(o.material)) { for (const k in m) if (m[k] && m[k].isTexture) m[k].dispose(); m.dispose(); } }
+    });
+    current = null;
+  }
+  mixer = null; curAction = null; clips = [];
+}
+
+function loadGLB(url, opts = {}) {
+  $("load").style.display = "flex";
+  return new Promise((res, rej) => {
+    loader.load(url, (gltf) => {
+      disposeModel();
+      current = gltf.scene;
+      scene.add(current);
+      mixer = new THREE.AnimationMixer(current);
+      clips = gltf.animations || [];
+      captureHipsBind();
+      if (opts.fit !== false) fitCamera(current);
+      if ($("skelT").classList.contains("on")) makeSkeleton();
+      $("load").style.display = "none";
+      res(gltf);
+    }, undefined, (e) => { $("load").style.display = "none"; rej(e); });
+  });
+}
+
+function makeSkeleton() {
+  if (!current) return;
+  if (skeletonHelper) scene.remove(skeletonHelper);
+  skeletonHelper = new THREE.SkeletonHelper(current);
+  skeletonHelper.visible = true;
+  scene.add(skeletonHelper);
+}
+
+/* --------- RM playback: authored RootT body-displacement ordering --------
+ * The pipeline does not bake RootT/RootQ into the GLB. RootQ is already folded
+ * into the hips rotation by the Avatar-based muscle converter; the remaining
+ * authored body TRANSLATION (RootT) is applied here per frame on the rig's
+ * hips node ("root.x"), calibrated against the Avatar's own constants:
+ *   hips(t) = hipsBind + (−ΔRootT.x, ΔRootT.y, ΔRootT.z)   [glTF x-flip]
+ *   X/Z stripped of their first-frame value; Y kept relative to the first frame.
+ * Units: avatar meters (K=1), verified by the foot-contact check (see assets/verify). */
+let rootTracks = null;
+try {
+  const rt = await fetch("./root_tracks.json");
+  if (rt.ok) rootTracks = await rt.json();
+} catch {}
+let rmHips = null, rmHipsBind = null, rmActive = null; // rmActive = {t,tx,ty,tz,dur}
+function findHipsNode(root) {
+  let found = null;
+  root.traverse((o) => { if (!found && /^(root\.?x|rootx|Hips)$/i.test(o.name)) found = o; });
+  return found;
+}
+function captureHipsBind() {
+  rmHips = current ? findHipsNode(current) : null;
+  rmHipsBind = rmHips ? rmHips.position.clone() : null;
+}
+function sampleTrack(arr, t, dur, loop) {
+  if (!arr || !arr.length) return null;
+  let tt = t;
+  if (loop && dur > 0) tt = ((t % dur) + dur) % dur;
+  const n = arr.length;
+  const dt = dur / (n - 1);
+  if (n === 1 || tt <= 0) return arr[0];
+  if (tt >= dt * (n - 1)) return arr[n - 1];
+  const f = tt / dt;
+  const i = Math.min(n - 2, Math.floor(f));
+  const fr = f - i;
+  return arr[i] + (arr[i + 1] - arr[i]) * fr;
+}
+function applyRootMotion(actionTime) {
+  let tr = null;
+  if (rmActive) {
+    const { t, tx, ty, tz, dur } = rmActive;
+    const x0 = tx[0], y0 = ty[0], z0 = tz[0];
+    const x = sampleTrack(tx, actionTime, dur, loopOn), y = sampleTrack(ty, actionTime, dur, loopOn), z = sampleTrack(tz, actionTime, dur, loopOn);
+    if (x != null && y != null && z != null) tr = { dx: -(x - x0), dy: y - y0, dz: z - z0 };
+  }
+  if (rmHips && rmHipsBind) {
+    if (!tr) rmHips.position.copy(rmHipsBind);
+    else rmHips.position.set(
+      rmHipsBind.x + tr.dx,   // glTF x-flip of the Unity-space displacement
+      rmHipsBind.y + tr.dy,   // keep first-frame Y height
+      rmHipsBind.z + tr.dz    // strip starting X/Z
+    );
+  }
+  if (cmp && cmp.hips && cmp.hipsBind) {
+    if (!tr) cmp.hips.position.copy(cmp.hipsBind);
+    else cmp.hips.position.set(cmp.hipsBind.x + tr.dx, cmp.hipsBind.y + tr.dy, cmp.hipsBind.z + tr.dz);
+  }
+}
+function updateRmNote() {
+  const n = $("rmNote");
+  const tr = rootTracks && curClipMeta ? rootTracks[curClipMeta.name] : null;
+  if (tr && tr.hasT) {
+    n.innerHTML = `RM ordering <b>active</b>: authored RootT applied on hips (${tr.ty[0].toFixed(3)} m body anchor), ${tr.t.length} samples. RootQ is folded into the hips rotation by the converter.`;
+  } else if (tr && tr.hasQ) {
+    n.innerHTML = `RM ordering <b>active</b> (rotation-only clip): RootQ folded into hips rotation; no authored body translation.`;
+  } else if (curClipMeta && curClipMeta.rootMotion) {
+    n.innerHTML = `Authored root tracks: ${curClipMeta.rootSource}. Tracks not in root_tracks.json — playback is plain FK.`;
+  } else {
+    n.textContent = "No authored root tracks on this clip — plain FK is exact.";
+  }
+}
+
+/* ---------------- materials & suit swap (Stage 5) ---------------- */
+let MATMAP = null;
+try { const r = await fetch("./materials_map.json"); if (r.ok) MATMAP = await r.json(); } catch {}
+const texCache = new Map();
+function loadTex(file) {
+  if (texCache.has(file)) return texCache.get(file);
+  const t = new THREE.TextureLoader().load(file);
+  t.flipY = false; // glTF UV convention
+  t.colorSpace = THREE.SRGBColorSpace;
+  texCache.set(file, t);
+  return t;
+}
+const normGo = (s) => String(s || "").replace(/[^A-Za-z0-9]/g, "").toLowerCase();
+function applyMaterials(modelName, root, setOverride) {
+  root = root || current;
+  if (!root || !MATMAP) return;
+  const name = modelName === "__flagship" ? MATMAP.flagshipName : modelName;
+  const entry = MATMAP.models[name];
+  if (!entry) return;
+  const set = setOverride === undefined ? ((modelName === "__flagship" && DATA.suitSel) ? MATMAP.suitSets.find((s) => s.id === DATA.suitSel) : null) : setOverride;
+  let applied = 0, fallback = 0, prims = 0;
+  for (const r of entry.renderers) {
+    const key = normGo(r.go);
+    const mats = r.materials;
+    if (!mats || !mats.length) continue;
+    // GLTFLoader spawns one Mesh per primitive: "<GO>" (single) or "<GO>_<N>" children (N = 1-based primitive index)
+    const targets = [];
+    root.traverse((o) => {
+      if (!o.isMesh) return;
+      const n = normGo(o.name);
+      if (n === key) targets.push([o, 0]);
+      else if (n.startsWith(key)) {
+        const m = n.slice(key.length).match(/^(\d+)$/);
+        if (m) targets.push([o, +m[1] - 1]);
+      }
+    });
+    for (const [mesh, idx] of targets) {
+      // Unity rule: submeshes beyond the material list render with the LAST material
+      const m = mats[Math.min(idx, mats.length - 1)];
+      if (!m) continue;
+      const opts = { roughness: 0.85, metalness: 0.05 };
+      if (m.color && m.color.length === 4 && m.color.some((c) => c !== 1)) opts.color = new THREE.Color(m.color[0], m.color[1], m.color[2]);
+      let texFile = m.tex;
+      if (set && m.role) {
+        const k = m.role === "head" ? "headclose" : m.role;
+        if (set.tex[k] && (set.maskSwap || k !== "headclose")) texFile = "textures/" + set.tex[k] + ".webp";
+      }
+      if (texFile) { opts.map = loadTex(texFile); applied++; }
+      else { opts.color = opts.color || new THREE.Color(0x9aa4b5); fallback++; }
+      mesh.material = new THREE.MeshStandardMaterial(opts);
+      prims++;
+    }
+  }
+  DATA.matStats = { applied, fallback, prims };
+}
+function renderSuitSel() {
+  const sel = $("suitSel");
+  if (!MATMAP || !MATMAP.suitSets) { $("suitRow").style.display = "none"; return; }
+  sel.innerHTML = `<option value="">classic (authored)</option>` + MATMAP.suitSets.map((s) => `<option value="${s.id}">${s.label}</option>`).join("");
+  DATA.suitSel = "";
+  $("suitRow").style.display = "";
+  sel.onchange = () => {
+    DATA.suitSel = sel.value || "";
+    if (DATA.modelSel === "__flagship") { applyMaterials("__flagship"); }
+    const s = MATMAP.suitSets.find((x) => x.id === DATA.suitSel);
+    $("rmNote").innerHTML = s ? `Suit set <b>${s.label}</b> — Spider_Body texture variants (same authored UVs)${s.note ? " · " + s.note : ""}.` : "";
+    if (cmp) cmpLabel("cmpL", "L · " + suitLabelOf(DATA.suitSel));
+  };
+}
+
+/* ---------------- compare mode (v4): flagship split-screen, two suit sets ---------------- */
+let cmp = null, cmpCam = null;
+function suitLabelOf(idv) { const s = MATMAP && MATMAP.suitSets.find((x) => x.id === idv); return s ? s.label : "classic (authored)"; }
+function cmpLabel(id, txt) { const el = $(id); if (el) el.textContent = txt; }
+function renderCmpSel() {
+  const sel = $("suitSelB");
+  sel.innerHTML = `<option value="">classic (authored)</option>` + MATMAP.suitSets.map((s) => `<option value="${s.id}">${s.label}</option>`).join("");
+  sel.value = cmp ? cmp.suit : "";
+}
+async function enterCompare() {
+  if (cmp || !MATMAP) return;
+  try {
+    $("load").style.display = "flex";
+    const gltf = await new Promise((res, rej) => loader.load("./assets/strider_flagship.glb", res, undefined, rej));
+    const rootB = gltf.scene;
+    rootB.position.x = 100;
+    scene.add(rootB);
+    const g2 = new THREE.GridHelper(20, 40, 0x2c3854, 0x1c2536);
+    g2.position.x = 100;
+    scene.add(g2);
+    const hipsB = findHipsNode(rootB);
+    cmp = { root: rootB, mixer: new THREE.AnimationMixer(rootB), clips: gltf.animations || [], action: null, hips: hipsB, hipsBind: hipsB ? hipsB.position.clone() : null, suit: DATA.suitSel || "", grid: g2 };
+    applyMaterials("__flagship", rootB, MATMAP.suitSets.find((s) => s.id === cmp.suit) || null);
+    if (!cmpCam) cmpCam = camera.clone();
+    if (curClipMeta) {
+      const c = cmp.clips.find((x) => x.name === curClipMeta.name);
+      if (c) { cmp.action = cmp.mixer.clipAction(c); cmp.action.play(); if (curAction) cmp.action.time = curAction.time; }
+    }
+    renderCmpSel();
+    $("cmpRow").style.display = "";
+    $("cmpL").style.display = $("cmpR").style.display = "";
+    cmpLabel("cmpL", "L · " + suitLabelOf(DATA.suitSel));
+    cmpLabel("cmpR", "R · " + suitLabelOf(cmp.suit));
+    $("cmpT").textContent = "compare: on";
+  } catch (e) { fail("compare load failed: " + e.message); }
+}
+function exitCompare() {
+  if (!cmp) return;
+  scene.remove(cmp.root);
+  scene.remove(cmp.grid);
+  cmp.root.traverse((o) => { if (o.geometry) o.geometry.dispose(); if (o.material) { for (const m of [].concat(o.material)) { for (const k in m) if (m[k] && m[k].isTexture) m[k].dispose(); m.dispose(); } } });
+  cmp = null;
+  $("cmpRow").style.display = "none";
+  $("cmpL").style.display = $("cmpR").style.display = "none";
+  $("cmpT").textContent = "compare: off";
+  renderer.setScissorTest(false);
+}
+$("cmpT").onclick = () => { if (cmp) exitCompare(); else enterCompare(); };
+$("suitSelB").onchange = (e) => {
+  if (!cmp) return;
+  cmp.suit = e.target.value || "";
+  applyMaterials("__flagship", cmp.root, MATMAP.suitSets.find((s) => s.id === cmp.suit) || null);
+  cmpLabel("cmpR", "R · " + suitLabelOf(cmp.suit));
+};
+
+/* ---------------- clip list ---------------- */
+const catColors = { idle:"#8fa0bd", locomotion:"#4da3ff", web:"#e6b422", combat:"#ff7a6b", finisher:"#c792ea", "cutscene/emote":"#3ecf8e", other:"#8fa0bd" };
+let curCat = "all";
+function filteredClips() {
+  const q = $("q").value.trim().toLowerCase();
+  return DATA.clips.filter((c) => (curCat === "all" || c.cat === curCat) && (!q || c.name.toLowerCase().includes(q)));
+}
+function renderCats() {
+  const counts = {};
+  for (const c of DATA.clips) counts[c.cat] = (counts[c.cat] || 0) + 1;
+  const chips = [["all", DATA.clips.length], ...Object.entries(counts).sort((a, b) => b[1] - a[1])];
+  $("cats").innerHTML = chips.map(([k, n]) => `<span class="chip${k === curCat ? " on" : ""}" data-cat="${k}">${k} ${n}</span>`).join("");
+  for (const el of $("cats").children) el.onclick = () => { curCat = el.dataset.cat; renderCats(); renderClipList(); };
+}
+function renderClipList() {
+  const list = filteredClips();
+  $("clipList").innerHTML = list.map((c) => {
+    const i = DATA.clips.indexOf(c);
+    return `<div class="clip" data-i="${i}"><span>${c.name}</span><span><span class="t">${c.dur}s</span>${c.rootMotion ? '<span class="rm">RM</span>' : ""}</span></div>`;
+  }).join("") || "<div class='clip'>no match</div>";
+  for (const el of $("clipList").children) el.onclick = () => playClip(+el.dataset.i);
+}
+
+/* ---------------- playback ---------------- */
+function playClip(i) {
+  const meta = DATA.clips[i];
+  if (!meta) return;
+  if (DATA.modelSel && DATA.modelSel !== "__flagship") { selectModel("__flagship", true).then(() => playClip(i)); return; }
+  const gltfClip = clips.find((c) => c.name === meta.name) || clips[i];
+  if (!gltfClip || !mixer) return;
+  if (curAction) curAction.stop();
+  curAction = mixer.clipAction(gltfClip);
+  curAction.setLoop(loopOn ? THREE.LoopRepeat : THREE.LoopOnce, Infinity);
+  curAction.clampWhenFinished = !loopOn;
+  curAction.reset().play();
+  if (cmp) {
+    const c2 = cmp.clips.find((x) => x.name === curClipMeta.name);
+    if (c2) { if (cmp.action) cmp.action.stop(); cmp.action = cmp.mixer.clipAction(c2); cmp.action.setLoop(loopOn ? THREE.LoopRepeat : THREE.LoopOnce, Infinity); cmp.action.clampWhenFinished = !loopOn; cmp.action.reset().play(); if (curAction) cmp.action.time = curAction.time; }
+  }
+  rmActive = (rootTracks && rootTracks[meta.name] && rootTracks[meta.name].hasT) ? rootTracks[meta.name] : null;
+  curClipMeta = meta;
+  for (const el of $("clipList").children) el.classList.toggle("cur", +el.dataset.i === i);
+  $("badge3d").textContent = meta.name;
+  updateRmNote();
+}
+$("play").onclick = () => {
+  if (!curAction) return;
+  paused = !paused;
+  curAction.paused = paused;
+  $("play").textContent = paused ? "▶ play" : "⏸ pause";
+};
+$("step").onclick = () => { if (curAction) { curAction.paused = true; paused = true; $("play").textContent = "▶ play"; curAction.time = 0; mixer.update(0); } };
+$("speed").oninput = (e) => { const v = +e.target.value; $("speedV").textContent = v.toFixed(2).replace(/0$/, "") + "×"; if (curAction) curAction.timeScale = v; if (cmp && cmp.action) cmp.action.timeScale = v; };
+$("loopT").onclick = () => { loopOn = !loopOn; $("loopT").classList.toggle("on", loopOn); $("loopT").textContent = "loop: " + (loopOn ? "on" : "off"); if (curAction && curClipMeta) playClip(DATA.clips.indexOf(curClipMeta)); };
+$("skelT").onclick = () => { $("skelT").classList.toggle("on"); makeSkeleton(); };
+$("gridT").onclick = () => { grid.visible = !grid.visible; $("gridT").classList.toggle("on", grid.visible); };
+function setView(yaw, pitch = 0.25) {
+  if (!current) return;
+  const box = new THREE.Box3().setFromObject(current);
+  const c = box.getCenter(new THREE.Vector3());
+  const size = box.getSize(new THREE.Vector3());
+  const d = Math.max(size.x, size.y, size.z) * 1.7;
+  camera.position.set(c.x + Math.sin(yaw) * d, c.y + size.y * pitch, c.z + Math.cos(yaw) * d);
+  controls.target.copy(c);
+  controls.update();
+}
+$("side").onclick = () => setView(Math.PI / 2, 0.02);
+$("front").onclick = () => setView(0, 0.25);
+
+/* ---------------- models ---------------- */
+const MODEL_LIST = [{ name: "__flagship", label: "Strider — flagship (344 clips)", file: "./assets/strider_flagship.glb", bytes: null }, ...DATA.models.map((m) => ({ name: m.name, label: m.name, file: "./" + m.file, bytes: m.bytes }))];
+function renderModelSel() {
+  $("modelSel").innerHTML = MODEL_LIST.map((m) => `<option value="${m.name}">${m.label}</option>`).join("");
+  DATA.modelSel = "__flagship";
+}
+DATA.modelSel = "__flagship";
+async function selectModel(name, silent) {
+  const m = MODEL_LIST.find((x) => x.name === name);
+  if (!m) return;
+  if (DATA.modelSel === name && current && !silent) return;
+  DATA.modelSel = name;
+  $("modelSel").value = name;
+  try {
+    const gltf = await loadGLB(m.file);
+    const info = DATA.models.find((x) => x.name === name);
+    const texTotal = info ? info.textures.length : 0;
+    const matTotal = info ? info.materials.length : 0;
+    $("modelInfo").textContent = name === "__flagship"
+      ? `skinned player rig · ${clips.length} clips in mixer · Strider_Mask prefab (Spider_Body + Spider_Mask + Web_Enemy03)`
+      : `textured showcase (recovered materials) — play clips on the flagship · ${matTotal} materials · ${texTotal} bound textures`;
+    $("badge3d").textContent = m.label;
+    applyMaterials(name);
+    if (!silent) renderClipList();
+  } catch (e) { fail("model load failed: " + m.file + " — " + e.message); }
+}
+$("modelSel").onchange = (e) => selectModel(e.target.value);
+
+/* ---------------- catalog table ---------------- */
+function renderCatalog() {
+  const tb = $("catTable").querySelector("tbody");
+  tb.innerHTML = DATA.clips.map((c) => {
+    const ext = Object.entries(c.rootTAxis || {}).map(([k, [a, b]]) => `${k.slice(6)}:${(b - a).toFixed(2)}`).join(" ") || "—";
+    return `<tr><td><a class="cl">${c.name}</a></td><td style="color:${catColors[c.cat] || "var(--dim)"}">${c.cat}</td><td>${c.dur}</td><td>${c.fps}</td><td>${c.rootMotion ? (c.rootTMoves ? "RM" : "const") : "—"}</td><td>${ext}</td></tr>`;
+  }).join("");
+  for (const a of tb.querySelectorAll("a.cl")) {
+    a.onclick = () => {
+      const name = a.textContent;
+      const i = DATA.clips.findIndex((c) => c.name === name);
+      selectModel("__flagship", true).then(() => { playClip(i); document.getElementById("viewer").scrollIntoView({ behavior: "smooth" }); });
+    };
+  }
+}
+
+/* ---------------- model gallery ---------------- */
+function renderGallery() {
+  $("gallery").innerHTML = MODEL_LIST.slice(1).map((m) => {
+    const info = DATA.models.find((x) => x.name === m.name);
+    return `<div class="card" data-name="${m.name}"><b>${m.name}</b><span>${(info ? info.bytes : m.bytes || 0) ? ((info ? info.bytes : m.bytes) / 1e6).toFixed(1) + " MB · " : ""}${info ? info.renderers.length + " renderers · " + info.textureCount + " textures" : ""}</span></div>`;
+  }).join("") || "";
+  for (const el of $("gallery").children) el.onclick = () => {
+    for (const c of $("gallery").children) c.classList.toggle("on", c === el);
+    selectModel(el.dataset.name);
+    document.getElementById("modelsSec").scrollIntoView({ behavior: "smooth" });
+  };
+}
+
+/* ---------------- full library (optional fetch) ---------------- */
+let LIB = null;
+try { LIB = await (await fetch("./catalog_all.json")).json(); $("libCount").textContent = `(${LIB.count})`; } catch {}
+let libShown = 100;
+function renderLib() {
+  if (!LIB) { $("libMore").style.display = "none"; $("libTable").querySelector("tbody").innerHTML = "<tr><td colspan=5>catalog_all.json unavailable</td></tr>"; return; }
+  const q = $("qAll").value.trim().toLowerCase();
+  const rows = LIB.rows.filter((r) => !q || r[0].toLowerCase().includes(q));
+  const slice = rows.slice(0, libShown);
+  $("libTable").querySelector("tbody").innerHTML = slice.map((r) => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3] ? "✓" : "—"}</td><td>${r[4]}</td></tr>`).join("");
+  $("libMore").textContent = `show more (${Math.min(rows.length, libShown)}/${rows.length})`;
+  $("libMore").style.display = libShown < rows.length ? "" : "none";
+}
+$("qAll").oninput = () => { libShown = 100; renderLib(); };
+$("libMore").onclick = () => { libShown += 300; renderLib(); };
+
+/* ---------------- boot ---------------- */
+renderCats(); renderClipList(); renderCatalog(); renderModelSel(); renderGallery(); renderLib(); renderSuitSel();
+await selectModel("__flagship", true);
+// deep link: index.html?clip=<name> plays that clip on the flagship
+const urlClip = new URLSearchParams(location.search).get("clip");
+if (urlClip) {
+  const i = DATA.clips.findIndex((c) => c.name === urlClip);
+  if (i >= 0) playClip(i); else $("rmNote").textContent = `Deep-linked clip "${urlClip}" is not in the player catalog.`;
+}
+// headless-check hook: expose counts for the local/live verification script
+window.__check = { clips: () => clips.length, rmChips: () => document.querySelectorAll("#clipList .rm").length, data: DATA, mixer: () => !!mixer,
+  rm: () => ({ active: !!rmActive, hips: rmHips ? rmHips.name : null, bind: rmHipsBind ? rmHipsBind.toArray() : null }),
+  play: (name) => { const i = DATA.clips.findIndex((c) => c.name === name); if (i >= 0) playClip(i); return i; },
+  scene: () => current,
+  toeWorldY: (side) => { if (!current) return null; let node = null; const want = side === "r" ? ["toes_01.r", "toes_01r"] : ["toes_01.l", "toes_01l"]; current.traverse((o) => { if (!node && want.includes(o.name)) node = o; }); return node ? node.getWorldPosition(new THREE.Vector3()).y : null; },
+  boneWorldPos: (names) => { if (!current) return null; let node = null; const wants = [].concat(names); current.traverse((o) => { if (!node && wants.includes(o.name)) node = o; }); if (!node) return null; const p = node.getWorldPosition(new THREE.Vector3()); return [p.x, p.y, p.z]; },
+  renderer: () => renderer, camera: () => camera,
+  snapshot: () => {
+    const size = renderer.getSize(new THREE.Vector2());
+    if (cmp && cmpCam) {
+      cmpCam.position.copy(camera.position);
+      cmpCam.position.x += 100;
+      cmpCam.quaternion.copy(camera.quaternion);
+      const w2 = Math.floor(size.x / 2);
+      renderer.setScissorTest(true);
+      renderer.setViewport(0, 0, w2, size.y);
+      renderer.setScissor(0, 0, w2, size.y);
+      renderer.render(scene, camera);
+      renderer.setViewport(w2, 0, size.x - w2, size.y);
+      renderer.setScissor(w2, 0, size.x - w2, size.y);
+      renderer.render(scene, cmpCam);
+      renderer.setScissorTest(false);
+      renderer.setViewport(0, 0, size.x, size.y);
+    } else renderer.render(scene, camera);
+    return canvas.toDataURL("image/jpeg", 0.75);
+  },
+  actionTime: () => curAction ? curAction.time : null,
+  actionDur: () => curAction ? curAction.getClip().duration : null,
+  setActionTime: (t) => { if (curAction) { curAction.paused = true; curAction.time = t; mixer.update(0); } } };
+resize();
+renderer.setAnimationLoop(() => {
+  const dt = clock.getDelta();
+  if (mixer && !paused) mixer.update(dt);
+  if (cmp && cmp.mixer && !paused) cmp.mixer.update(dt);
+  if (curAction) applyRootMotion(curAction.time); else if (rmHips && rmHipsBind) rmHips.position.copy(rmHipsBind);
+  controls.update();
+  if (cmp && cmpCam) {
+    cmpCam.position.copy(camera.position);
+    cmpCam.position.x += 100;
+    cmpCam.quaternion.copy(camera.quaternion);
+    const size = renderer.getSize(new THREE.Vector2());
+    const w2 = Math.floor(size.x / 2);
+    renderer.setScissorTest(true);
+    renderer.setViewport(0, 0, w2, size.y);
+    renderer.setScissor(0, 0, w2, size.y);
+    renderer.render(scene, camera);
+    renderer.setViewport(w2, 0, size.x - w2, size.y);
+    renderer.setScissor(w2, 0, size.x - w2, size.y);
+    renderer.render(scene, cmpCam);
+    renderer.setScissorTest(false);
+    renderer.setViewport(0, 0, size.x, size.y);
+  } else renderer.render(scene, camera);
+  const clipName = curClipMeta ? curClipMeta.name : "—";
+  const t = curAction ? curAction.time.toFixed(2) : "—";
+  $("hud").textContent = `clip ${clipName}\ntime ${t}s · ${clips.length} clips · fps ${Math.round(1 / Math.max(dt, 1e-4))}`;
+});
+</script>
+
+</body>
+</html>

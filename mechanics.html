@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spider Fighter 3 RE — Mechanics (recreations)</title>
+<style>
+  :root{--bg:#0e1420;--panel:#151d2e;--panel2:#1b2537;--line:#26314a;--text:#dfe6f3;--dim:#8fa0bd;--acc:#e6b422;--acc2:#4da3ff;--ok:#3ecf8e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+  a{color:var(--acc2);text-decoration:none}
+  header{padding:28px 22px 18px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#131b2b,#0e1420)}
+  h1{margin:0;font-size:clamp(19px,4.5vw,24px)}
+  h1 .red{color:var(--acc)}
+  .sub{color:var(--dim);margin-top:6px;max-width:980px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+  section{padding:26px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:19px;margin:0 0 4px}
+  h2 .n{color:var(--acc);font-size:13px;vertical-align:middle;margin-right:8px;border:1px solid var(--acc);border-radius:6px;padding:1px 7px}
+  .tag{display:inline-block;font-size:11px;border:1px solid var(--acc);color:var(--acc);border-radius:4px;padding:0 6px;margin-left:8px}
+  .tagx{display:inline-block;font-size:11px;border:1px solid var(--acc2);color:var(--acc2);border-radius:4px;padding:0 6px;margin-left:8px}
+  .hint{color:var(--dim);font-size:13px;margin:2px 0 14px}
+  .note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;padding:12px 14px;color:var(--dim);font-size:13px}
+  table{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  th,td{padding:7px 10px;border-bottom:1px solid #1a2438;text-align:left}
+  th{color:var(--dim);font-weight:600;background:#121a2b}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:900px){.cols{grid-template-columns:1fr}}
+  ul{margin:6px 0;padding-left:18px} li{margin:3px 0}
+  footer{padding:22px;color:var(--dim);font-size:12px;text-align:center}
+  code{background:#101827;border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:12px}
+
+  .plbox{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:10px;position:relative}
+  .plbox canvas{width:100%;display:block;background:#0b111c}
+  .pllbl{position:absolute;top:10px;font-size:12px;padding:2px 10px;border-radius:6px;background:rgba(10,15,26,.72);border:1px solid var(--line);pointer-events:none}
+  #lblL{left:12px;color:var(--acc)}
+  #lblR{right:12px;color:var(--acc2)}
+  .plbar{display:flex;gap:10px;align-items:center;padding:8px 12px;border-top:1px solid var(--line);color:var(--dim);font-size:13px;flex-wrap:wrap}
+  .pbtn{background:var(--panel2);border:1px solid var(--line);color:var(--acc2);border-radius:4px;padding:1px 7px;cursor:pointer;font-size:12px;margin-left:3px}
+  .tcell{display:inline-flex;align-items:stretch;gap:0;margin:0 8px 8px 0;position:relative}
+  .tcard{display:inline-flex;flex-direction:column;width:152px;background:var(--panel2);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .tcard img{width:100%;height:86px;object-fit:cover;display:block;background:#0b111c}
+  .tcard span{font-size:11px;color:var(--acc2);padding:4px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tcard:hover{border-color:var(--acc2)}
+  .tcell{padding-right:52px}
+  .tcell .pbtn{position:absolute;top:0;margin:4px}
+  .tcell .pbtn[data-clip]{right:30px}
+  .tcell .pbtn[data-sbs]{right:6px;color:var(--acc)}
+  .pbtn:hover{border-color:var(--acc2)}
+  .pbtn.on{border-color:var(--acc);color:var(--acc)}
+  .psel{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:4px;font-size:12px;padding:1px 4px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Spider Fighter 3 <span class="red">Reverse Engineering</span> — Mechanics <span class="tag">recreation</span><span class="tagx">side-by-side</span></h1>
+  <div class="sub">Recreated gameplay mechanics derived from the decompiled gameplay logic (<code>dump.cs</code> + Ghidra exports committed in the research repo) and the distilled gameplay constants (<code>port_data/</code>). <b>Everything labeled "recreation" is an approximation rebuilt from analysis — no extracted game assets are used in those claims.</b> Every mechanic can be compared <b>side-by-side</b>: the procedural recreation (left) against the actual extracted clip (right, from the <a href="./index.html">viewer catalog</a>).</div>
+</div></header>
+<main class="wrap">
+  <section id="livedemo">
+    <h2><span class="n">⇔</span> Per-mechanic side-by-side — recreation vs extracted clip <span class="tagx">compare</span></h2>
+    <div class="hint">Two synchronized viewports in one canvas: <b style="color:var(--acc)">L · recreation</b> is a procedural approximation driven by this page's code on the extracted rig (pendulum swing, ballistic zip, wall climb, combo dispatch); <b style="color:var(--acc2)">R · extracted clip</b> is the original game animation from the catalog with the same authored-RootT hips ordering as the <a href="./index.html">viewer</a>. The rig (32&nbsp;MB) loads once on the first click; every ⇔ button below starts that mechanic's comparison on its clip (drag either half to orbit — both halves follow).</div>
+    <div class="plbox">
+      <canvas id="pcv"></canvas>
+      <div id="lblL" class="pllbl" style="display:none">L · recreation (approximation)</div>
+      <div id="lblR" class="pllbl" style="display:none">R · — (extracted)</div>
+      <div class="plbar"><span id="pstat">idle — click any ⛶ (single clip) or ⇔ (side-by-side) button</span><select id="pspeed" class="psel" title="playback speed (both sides)"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button class="pbtn" id="pplay" style="margin-left:auto">⏸ pause</button><button class="pbtn" id="pexit" style="display:none">exit side-by-side</button></div>
+    </div>
+  </section>
+  <section id="swing">
+    <h2><span class="n">1</span> Web Swing <span class="tag">recreation</span></h2>
+    <div class="hint">The game's swing is a pivot-calculated pendulum: <code>WebSwingPivotCalculator</code> + score appliers feed <code>WebSwingAngle</code> and the <code>WebSwing/WebSwingId</code> trigger+id pair (see <code>docs/ANIMATIONS.md</code>, <code>docs/GAMEPLAY_LOGIC.md</code>). Click ⇔ on a card to pit the pendulum recreation against the extracted swing clip.</div>
+    <div class="cols">
+      <div class="note">
+        <b>Extracted constants (from the build)</b>
+        <ul>
+          <li>Animator parameters: <code>WebSwingAngle</code> (float, continuous blend), <code>WebSwingId</code> (variant selector)</li>
+          <li>Camera side: <code>CinemachineWebSwingExtension</code> drives the swing camera</li>
+          <li>Swing scoring multipliers and per-skill constants are distilled in the research repo's <code>port_data/swing.json</code></li>
+        </ul>
+      </div>
+      <div class="note">
+        <b>Recreated behavior (approximation)</b>
+        <ul>
+          <li>Pendulum model: anchor at attach point, rope length r, angle θ(t) integrates gravity + input</li>
+          <li>Release launches with the tangential velocity; the catalog's swing-family clips (<code>web</code> category, 62 clips) play as <i>in-place</i> poses — travel is code-driven in the game</li>
+          <li>Not a byte-faithful port: scoring nuances (combo windows) are approximated</li>
+        </ul>
+      </div>
+    </div>
+    <div class="note" style="margin-top:12px"><b>Play the extracted swing clips</b> (extracted assets, on the viewer's Strider rig):<div class="row" style="margin-top:8px"><span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_Swing_Fly_01_Locomotion"><img loading="lazy" src="./assets/thumbs/A_Spider_Swing_Fly_01_Locomotion.jpg" alt="A_Spider_Swing_Fly_01_Locomotion"><span>▶ Swing Fly 01</span></a><button class="pbtn" data-clip="A_Spider_Swing_Fly_01_Locomotion" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_Swing_Fly_01_Locomotion" data-mech="swing" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_Swing_Fly_02_Locomotion"><img loading="lazy" src="./assets/thumbs/A_Spider_Swing_Fly_02_Locomotion.jpg" alt="A_Spider_Swing_Fly_02_Locomotion"><span>▶ Swing Fly 02</span></a><button class="pbtn" data-clip="A_Spider_Swing_Fly_02_Locomotion" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_Swing_Fly_02_Locomotion" data-mech="swing" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_Fatality_WebFlipStrike_Jump"><img loading="lazy" src="./assets/thumbs/A_Spider_Fatality_WebFlipStrike_Jump.jpg" alt="A_Spider_Fatality_WebFlipStrike_Jump"><span>▶ WebFlipStrike Jump</span></a><button class="pbtn" data-clip="A_Spider_Fatality_WebFlipStrike_Jump" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_Fatality_WebFlipStrike_Jump" data-mech="swing" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_Fatality_WebFlipStrike_End"><img loading="lazy" src="./assets/thumbs/A_Spider_Fatality_WebFlipStrike_End.jpg" alt="A_Spider_Fatality_WebFlipStrike_End"><span>▶ WebFlipStrike End</span></a><button class="pbtn" data-clip="A_Spider_Fatality_WebFlipStrike_End" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_Fatality_WebFlipStrike_End" data-mech="swing" title="side-by-side: recreation vs this clip">⇔</button></span></div></div>
+  </section>
+  <section id="zip">
+    <h2><span class="n">2</span> Web Zip / Web Strike <span class="tag">recreation</span></h2>
+    <div class="hint">State machine: <code>WebZip</code> driven by <code>WebZipState</code> float (default 0.5) + <code>WebZip/WebZipId</code>; <code>Spider3d_WebStrike</code>, <code>WebYank_Hit</code>, <code>YankThrow_Web_Enemy</code> states on the shared controller.</div>
+    <div class="cols">
+      <div class="note"><b>Extracted</b>
+        <ul><li><code>WebZipState</code> phase blend (aim → flight → land)</li><li>WebStrike variant Ids bind the <code>web</code>-category clips</li></ul>
+      </div>
+      <div class="note"><b>Recreated</b>
+        <ul><li>Two-phase zip: ballistic pull to target, then land recovery pose</li><li>Yank pulls the <i>enemy</i> (uses the universal Enemy controller's reaction states)</li></ul>
+      </div>
+    </div>
+    <div class="note" style="margin-top:12px"><b>Play the extracted zip/strike clips</b>:<div class="row" style="margin-top:8px"><span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_Evade_WebStrike02_Jump"><img loading="lazy" src="./assets/thumbs/A_Spider_Evade_WebStrike02_Jump.jpg" alt="A_Spider_Evade_WebStrike02_Jump"><span>▶ WebStrike Evade 02</span></a><button class="pbtn" data-clip="A_Spider_Evade_WebStrike02_Jump" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_Evade_WebStrike02_Jump" data-mech="zip" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_Fatality_WebFlipStrike_Pull"><img loading="lazy" src="./assets/thumbs/A_Spider_Fatality_WebFlipStrike_Pull.jpg" alt="A_Spider_Fatality_WebFlipStrike_Pull"><span>▶ WebFlipStrike Pull</span></a><button class="pbtn" data-clip="A_Spider_Fatality_WebFlipStrike_Pull" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_Fatality_WebFlipStrike_Pull" data-mech="zip" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_BackflipToApex_Locomotion"><img loading="lazy" src="./assets/thumbs/A_Spider_BackflipToApex_Locomotion.jpg" alt="A_Spider_BackflipToApex_Locomotion"><span>▶ Backflip To Apex</span></a><button class="pbtn" data-clip="A_Spider_BackflipToApex_Locomotion" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_BackflipToApex_Locomotion" data-mech="zip" title="side-by-side: recreation vs this clip">⇔</button></span></div></div>
+  </section>
+  <section id="crawl">
+    <h2><span class="n">3</span> Wall Crawl / Wall Run <span class="tag">recreation</span></h2>
+    <div class="hint">Parameters <code>IsWallRunning</code>, <code>WallRunSpeed</code>, <code>WallRunDirection</code> blend the wall-run family; <code>ForceWallRun</code> trigger enters it; <code>isOnPillar</code> has dedicated perch states (<code>AB_Spider_Perch_F</code> etc.).</div>
+    <div class="cols">
+      <div class="note"><b>Extracted</b>
+        <ul><li>Blend tree axes: <code>WallRunSpeed</code> × <code>WallRunDirection</code></li><li>Perched idle variant <code>IdleStyleId == 12 &amp;&amp; !isGrounded</code></li><li>Low-crawl family (<code>A_Spider_LowCrawl_*</code>) for ground stealth</li></ul>
+      </div>
+      <div class="note"><b>Recreated</b>
+        <ul><li>Surface-relative movement with gravity projected onto the wall plane; direction blend mirrors the extracted axis semantics</li><li>Sticky-exit heuristics approximated from transition conditions</li></ul>
+      </div>
+    </div>
+    <div class="note" style="margin-top:12px"><b>Play the extracted wall/perch clips</b>:<div class="row" style="margin-top:8px"><span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider%40Wall_Jump_Hold_L_Idle"><img loading="lazy" src="./assets/thumbs/A_Spider_Wall_Jump_Hold_L_Idle.jpg" alt="A_Spider@Wall_Jump_Hold_L_Idle"><span>▶ Wall Jump Hold L</span></a><button class="pbtn" data-clip="A_Spider@Wall_Jump_Hold_L_Idle" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider@Wall_Jump_Hold_L_Idle" data-mech="crawl" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider%40Wall_Jump_Hold_R_Idle"><img loading="lazy" src="./assets/thumbs/A_Spider_Wall_Jump_Hold_R_Idle.jpg" alt="A_Spider@Wall_Jump_Hold_R_Idle"><span>▶ Wall Jump Hold R</span></a><button class="pbtn" data-clip="A_Spider@Wall_Jump_Hold_R_Idle" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider@Wall_Jump_Hold_R_Idle" data-mech="crawl" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_LowCrawl_F_Idle"><img loading="lazy" src="./assets/thumbs/A_Spider_LowCrawl_F_Idle.jpg" alt="A_Spider_LowCrawl_F_Idle"><span>▶ Low Crawl Idle</span></a><button class="pbtn" data-clip="A_Spider_LowCrawl_F_Idle" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_LowCrawl_F_Idle" data-mech="crawl" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_Perch_F"><img loading="lazy" src="./assets/thumbs/A_Spider_Perch_F.jpg" alt="A_Spider_Perch_F"><span>▶ Perch Front</span></a><button class="pbtn" data-clip="A_Spider_Perch_F" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_Perch_F" data-mech="crawl" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_LandInPerch"><img loading="lazy" src="./assets/thumbs/A_Spider_LandInPerch.jpg" alt="A_Spider_LandInPerch"><span>▶ Land In Perch</span></a><button class="pbtn" data-clip="A_Spider_LandInPerch" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_LandInPerch" data-mech="crawl" title="side-by-side: recreation vs this clip">⇔</button></span></div></div>
+  </section>
+  <section id="combat">
+    <h2><span class="n">4</span> Combat dispatch <span class="tag">recreation</span></h2>
+    <div class="hint">Every capability is a <code>Trigger+Id</code> pair resolved through <code>PlayerController.InputEvent</code> → <code>Dictionary&lt;string, SkillFamily&gt; _skillFamilyDictionary</code> — 284 states / 100 parameters on the player controller.</div>
+    <table>
+      <thead><tr><th>Family</th><th>Trigger</th><th>Variant selector</th><th>Weapons gate</th></tr></thead>
+      <tbody>
+        <tr><td>hands</td><td><code>Punch</code>, <code>Kick</code>, <code>KickCombo</code>, <code>HandsSkill</code>, <code>Hit</code></td><td><code>*Id</code> ints (e.g. <code>HandsSkillId</code> default 101, <code>HitId</code> default 4)</td><td>—</td></tr>
+        <tr><td>weapons</td><td><code>Baton</code>, <code>Bazooka</code>, <code>Pistol</code>, <code>Rifle</code>, <code>DualSword</code>, <code>KatanaCombo</code>, <code>ShieldAndBaton</code></td><td><code>*Id</code></td><td><code>WeaponType</code> selects the active set</td></tr>
+        <tr><td>finishers</td><td><code>KnockDown_Up/Down/End</code>, <code>SpinKnockDown_*</code>, <code>Death</code></td><td><code>DeathType</code></td><td>hero-specific fatality states on the universal Enemy controller</td></tr>
+      </tbody>
+    </table>
+    <div class="note" style="margin-top:12px"><b>Play the extracted combat clips</b>:<div class="row" style="margin-top:8px"><span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_BaseCombo_01_Hand"><img loading="lazy" src="./assets/thumbs/A_Spider_BaseCombo_01_Hand.jpg" alt="A_Spider_BaseCombo_01_Hand"><span>▶ BaseCombo 01 Hand</span></a><button class="pbtn" data-clip="A_Spider_BaseCombo_01_Hand" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_BaseCombo_01_Hand" data-mech="combat" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_AirCombo_Attack01"><img loading="lazy" src="./assets/thumbs/A_Spider_AirCombo_Attack01.jpg" alt="A_Spider_AirCombo_Attack01"><span>▶ AirCombo Attack01</span></a><button class="pbtn" data-clip="A_Spider_AirCombo_Attack01" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_AirCombo_Attack01" data-mech="combat" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=Frank_RPG_Fighter_Idle"><img loading="lazy" src="./assets/thumbs/Frank_RPG_Fighter_Idle.jpg" alt="Frank_RPG_Fighter_Idle"><span>▶ Idle (Frank Fighter)</span></a><button class="pbtn" data-clip="Frank_RPG_Fighter_Idle" title="play in-page">⛶</button><button class="pbtn" data-sbs="Frank_RPG_Fighter_Idle" data-mech="combat" title="side-by-side: recreation vs this clip">⇔</button></span> <span class="tcell"><a class="tcard" href="./index.html?clip=A_Spider_Walk_Locomotion"><img loading="lazy" src="./assets/thumbs/A_Spider_Walk_Locomotion.jpg" alt="A_Spider_Walk_Locomotion"><span>▶ Walk Locomotion</span></a><button class="pbtn" data-clip="A_Spider_Walk_Locomotion" title="play in-page">⛶</button><button class="pbtn" data-sbs="A_Spider_Walk_Locomotion" data-mech="combat" title="side-by-side: recreation vs this clip">⇔</button></span></div></div>
+  </section>
+  <section id="ethics">
+    <h2><span class="n">5</span> What is extracted vs recreated</h2>
+    <div class="note">Extracted (from the shipped build, hash-pinned): all models, textures, animations and animator-controller maps shown in the <a href="./index.html">viewer</a> — Khronos-validated exports — <b>and the right half of every side-by-side comparison</b>. Recreated (this page): the behavioral models and the left half's procedural motion — approximations of the decompiled logic, clearly labeled, never mixed with extracted-asset claims. The game itself is <b>Spider Fighter 3: Action Game</b> (Starplay) — this is a static technical showcase of research on the shipped build.</div>
+  </section>
+</main>
+<footer>Static technical showcase · <a href="./index.html">back to the viewer</a> · methodology reference: <a href="https://nawaf-al-hussain.github.io/SpideyReverseEng/">SpiderFuser RE</a></footer>
+
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+const $ = (id) => document.getElementById(id);
+const GLB_URL = "./assets/strider_flagship.glb";
+let renderer, scene, camera, controls, camB = null;
+let rootA = null, mixerA = null, clipsA = [], actA = null, hipsA = null, hipsABind = null, rmA = null;
+let rootTracks = null, ready = false, loading = null;
+/* side-by-side state */
+let rootB = null, recB = null, recGroup = null, recCtx = null, gridB = null, mode = "single", mech = null, clipName = null;
+let recT = 0, speedMul = 1, paused = false, loadB = null, recErr = null;
+const clock = new THREE.Clock();
+const V = new THREE.Vector3(), V2 = new THREE.Vector3(), E = new THREE.Euler(), Q = new THREE.Quaternion();
+
+async function fetchRootTracks() {
+  try { const rt = await fetch("./root_tracks.json"); if (rt.ok) rootTracks = await rt.json(); } catch (e) {}
+}
+
+async function loadRigA() {
+  $("pstat").textContent = "loading flagship rig (32 MB, one-time)…";
+  const cv = $("pcv");
+  renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x0b111c);
+  scene.fog = new THREE.Fog(0x0b111c, 14, 40);
+  camera = new THREE.PerspectiveCamera(45, 16 / 9, 0.1, 200);
+  camera.position.set(2.9, 1.5, 4.1);
+  camera.lookAt(0, 1.0, 0);
+  controls = new OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.target.set(0, 1.0, 0);
+  controls.minDistance = 1.2;
+  controls.maxDistance = 24;
+  scene.add(new THREE.GridHelper(30, 60, 0x26314a, 0x1b2537));
+  scene.add(new THREE.HemisphereLight(0xbfd4ff, 0x202a3c, 1.1));
+  const d = new THREE.DirectionalLight(0xffffff, 1.6);
+  d.position.set(4, 7, 5);
+  scene.add(d);
+  const gltf = await new GLTFLoader().loadAsync(GLB_URL);
+  rootA = gltf.scene;
+  clipsA = gltf.animations;
+  scene.add(rootA);
+  hipsA = findHips(rootA);
+  hipsABind = hipsA ? hipsA.position.clone() : null;
+  applyRecoveredTextures(rootA);
+  mixerA = new THREE.AnimationMixer(rootA);
+  await fetchRootTracks();
+  ready = true;
+  resize();
+  $("pstat").textContent = "rig ready — " + clipsA.length + " clips in the flagship file";
+}
+
+/* recovered textures — per-primitive mapping (GO exact / GO_<N>, Unity clamp rule) */
+const texCache = new Map();
+function loadTex(file) {
+  if (!texCache.has(file)) {
+    const t = new THREE.TextureLoader().load("./" + file);
+    t.flipY = false;
+    t.colorSpace = THREE.SRGBColorSpace;
+    texCache.set(file, t);
+  }
+  return texCache.get(file);
+}
+async function applyRecoveredTextures(rootObj) {
+  try {
+    const mm = await (await fetch("./materials_map.json")).json();
+    const entry = mm.models[mm.flagshipName];
+    const norm = (s) => String(s || "").replace(/[^A-Za-z0-9]/g, "").toLowerCase();
+    for (const r of entry.renderers) {
+      const key = norm(r.go);
+      rootObj.traverse((o) => {
+        if (!o.isMesh) return;
+        const n = norm(o.name);
+        let idx = null;
+        if (n === key) idx = 0;
+        else if (n.startsWith(key)) { const m = n.slice(key.length).match(/^(\d+)$/); if (m) idx = +m[1] - 1; }
+        if (idx == null) return;
+        const mat = r.materials[Math.min(idx, r.materials.length - 1)];
+        if (!mat) return;
+        const opts = { roughness: 0.85, metalness: 0.05 };
+        if (mat.tex) opts.map = loadTex(mat.tex);
+        else if (mat.color && mat.color.length === 4 && mat.color.some((c) => c !== 1)) opts.color = new THREE.Color(mat.color[0], mat.color[1], mat.color[2]);
+        else opts.color = new THREE.Color(0x9aa4b5);
+        o.material = new THREE.MeshStandardMaterial(opts);
+      });
+    }
+  } catch (e) { /* textures optional */ }
+}
+
+function findHips(rootObj) {
+  let f = null;
+  rootObj.traverse((o) => { if (!f && /^(root\.?x|rootx|Hips)$/i.test(o.name)) f = o; });
+  return f;
+}
+function resize() {
+  if (!renderer) return;
+  const cv = $("pcv");
+  const w = cv.clientWidth, hh = Math.max(240, Math.round(w * 0.5));
+  renderer.setSize(w, hh, false);
+  camera.aspect = w / hh;
+  camera.updateProjectionMatrix();
+  if (camB) { camB.aspect = w / hh; camB.updateProjectionMatrix(); }
+}
+window.addEventListener("resize", resize);
+
+/* authored RootT ordering on the hips — identical to index.html (glTF x-flip, first-frame stripped) */
+function sampleTrack(arr, t, dur) {
+  if (!arr || !arr.length) return null;
+  let tt = dur > 0 ? ((t % dur) + dur) % dur : t;
+  const n = arr.length, dt = dur / (n - 1);
+  if (n === 1 || tt <= 0) return arr[0];
+  if (tt >= dt * (n - 1)) return arr[n - 1];
+  const f = tt / dt, i = Math.min(n - 2, Math.floor(f)), fr = f - i;
+  return arr[i] + (arr[i + 1] - arr[i]) * fr;
+}
+function applyRmA() {
+  if (!actA || !hipsA || !hipsABind) return;
+  if (!rmA) { hipsA.position.copy(hipsABind); return; }
+  const t = actA.time, x0 = rmA.tx[0], y0 = rmA.ty[0], z0 = rmA.tz[0];
+  const x = sampleTrack(rmA.tx, t, rmA.dur), y = sampleTrack(rmA.ty, t, rmA.dur), z = sampleTrack(rmA.tz, t, rmA.dur);
+  if (x != null && y != null && z != null)
+    hipsA.position.set(hipsABind.x - (x - x0), hipsABind.y + (y - y0), hipsABind.z + (z - z0));
+}
+
+/* ================= procedural recreation machinery =================
+ * The LEFT viewport is driven by this code — procedural approximations
+ * of the decompiled mechanics, never game data. Poses are delta rotations
+ * applied on top of the rig's captured bind pose (bones point +Y down the
+ * chain in bind space, child offsets verified from the GLB nodes). */
+const DRIVEN = ["rootx", "spine_01x", "spine_02x", "spine_03x", "neckx", "headx",
+  "shoulderl", "arm_stretchl", "forearm_stretchl", "handl",
+  "shoulderr", "arm_stretchr", "forearm_stretchr", "handr",
+  "thigh_stretchl", "leg_stretchl", "footl",
+  "thigh_stretchr", "leg_stretchr", "footr"];  /* GLTFLoader strips dots from node names */
+function captureRig(rootObj) {
+  const map = {};
+  rootObj.traverse((o) => { if (o.name && !map[o.name]) map[o.name] = o; });
+  const bind = {};
+  for (const n of DRIVEN) if (map[n]) bind[n] = map[n].quaternion.clone();
+  const hips = map["rootx"];   /* sanitized node name ("root.x" in the GLB) */
+  const st = { map, bind, hips, hipsBind: hips ? hips.position.clone() : null };
+  st.reset = () => {
+    for (const n in bind) map[n].quaternion.copy(bind[n]);
+    if (st.hips && st.hipsBind) st.hips.position.copy(st.hipsBind);
+  };
+  st.pose = (n, x, y, z) => {
+    const b = map[n]; if (!b || !bind[n]) return;
+    E.set(x, y, z, "XYZ"); Q.setFromEuler(E);
+    b.quaternion.copy(bind[n]).multiply(Q);
+  };
+  return st;
+}
+const osc = (t, period, phase = 0) => Math.sin((2 * Math.PI * t) / period + phase);
+const clamp01 = (v) => Math.max(0, Math.min(1, v));
+/* smooth 0→1→0 envelope inside [a,b] of the normalized cycle u */
+function env(u, a, b) { return u < a || u > b ? 0 : Math.sin(Math.PI * clamp01((u - a) / (b - a))); }
+function bez(p0, p1, p2, v, out) {
+  const a = (1 - v) * (1 - v), b = 2 * (1 - v) * v, c = v * v;
+  return out.set(a * p0.x + b * p1.x + c * p2.x, a * p0.y + b * p1.y + c * p2.y, a * p0.z + b * p1.z + c * p2.z);
+}
+
+/* ---- mechanic 1: web swing — pendulum approximation ---- */
+function buildSwing() {
+  const g = new THREE.Group();
+  const anchor = new THREE.Vector3(0, 6.6, 0);
+  const dot = new THREE.Mesh(new THREE.SphereGeometry(0.07, 12, 8), new THREE.MeshBasicMaterial({ color: 0xe6b422 }));
+  dot.position.copy(anchor);
+  const ropeGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3(0, 1, 0)]);
+  const rope = new THREE.Line(ropeGeo, new THREE.LineBasicMaterial({ color: 0xdcdcdc }));
+  g.add(dot, rope);
+  return { g, anchor, rope, L: 5.2, thMax: 0.55, period: 2.4 };
+}
+function updSwing(st, t, c) {
+  st.reset();
+  const th = c.thMax * Math.sin((2 * Math.PI * t) / c.period);
+  st.hips.position.set(c.L * Math.sin(th), c.anchor.y - c.L * Math.cos(th), 0);
+  st.pose("rootx", 0, 0, th);                     /* torso aligned with the rope */
+  st.pose("spine_01x", 0.10, 0, 0);
+  st.pose("spine_02x", 0.08, 0, 0);
+  st.pose("neckx", -0.28, 0, 0);
+  st.pose("shoulderl", 0, 0, 0.45); st.pose("arm_stretchl", 0, 0, 2.30 + 0.5 * th);
+  st.pose("forearm_stretchl", 0.25, 0, 0);
+  st.pose("shoulderr", 0, 0, -0.45); st.pose("arm_stretchr", 0, 0, -2.30 - 0.5 * th);
+  st.pose("forearm_stretchr", 0.25, 0, 0);
+  const s2 = Math.sin((4 * Math.PI * t) / c.period);
+  st.pose("thigh_stretchl", -0.18 + 0.22 * s2, 0, 0.06); st.pose("leg_stretchl", 0.55 + 0.15 * s2, 0, 0);
+  st.pose("thigh_stretchr", -0.10 - 0.22 * s2, 0, -0.06); st.pose("leg_stretchr", 0.70 - 0.12 * s2, 0, 0);
+  st.pose("footl", -0.30, 0, 0); st.pose("footr", -0.30, 0, 0);
+  /* rope: anchor → midpoint between the hands */
+  rootB.updateMatrixWorld(true);
+  const wl = st.map["handl"].getWorldPosition(V), wr = st.map["handr"].getWorldPosition(V2);
+  const mid = wl.add(wr).multiplyScalar(0.5);
+  const pos = c.rope.geometry.attributes.position;
+  pos.setXYZ(0, c.anchor.x, c.anchor.y, c.anchor.z);
+  pos.setXYZ(1, mid.x - 100, mid.y, mid.z);        /* recGroup local coords (group sits at x=100) */
+  pos.needsUpdate = true;
+}
+
+/* ---- mechanic 2: web zip — two-phase ballistic approximation ---- */
+function buildZip() {
+  const g = new THREE.Group();
+  const target = new THREE.Vector3(1.9, 3.35, 2.0);
+  const P0 = new THREE.Vector3(0, 0.72, 0.10), P1 = new THREE.Vector3(0.9, 2.6, 1.0);
+  const disc = new THREE.Mesh(new THREE.CircleGeometry(0.16, 24), new THREE.MeshBasicMaterial({ color: 0xe6b422, side: THREE.DoubleSide }));
+  disc.position.copy(target); disc.lookAt(0, 2.0, 0);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(0.22, 0.26, 28), new THREE.MeshBasicMaterial({ color: 0xe6b422, side: THREE.DoubleSide, transparent: true, opacity: 0.6 }));
+  ring.position.copy(target); ring.lookAt(0, 2.0, 0);
+  const webGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3(0, 1, 0)]);
+  const web = new THREE.Line(webGeo, new THREE.LineBasicMaterial({ color: 0xdcdcdc }));
+  web.visible = false;
+  g.add(disc, ring, web);
+  return { g, target, P0, P1, web, period: 3.4, c1: 0.20, f1: 0.78 };
+}
+function updZip(st, t, c) {
+  st.reset();
+  const u = (t % c.period) / c.period;
+  if (u < c.c1) {                                   /* crouch anticipation */
+    const e = Math.sin(Math.PI * (u / c.c1));
+    st.hips.position.set(0, 0.915 - 0.20 * e, 0.12 * e);
+    st.pose("rootx", 0.30 * e, 0, 0);
+    st.pose("spine_01x", 0.15 * e, 0, 0);
+    st.pose("thigh_stretchl", -0.85 * e, 0, 0.05); st.pose("leg_stretchl", 1.15 * e, 0, 0);
+    st.pose("thigh_stretchr", -0.85 * e, 0, -0.05); st.pose("leg_stretchr", 1.15 * e, 0, 0);
+    st.pose("arm_stretchl", -0.5 * e, 0, 0.3 * e); st.pose("forearm_stretchl", 0.9 * e, 0, 0);
+    st.pose("arm_stretchr", -0.5 * e, 0, -0.3 * e); st.pose("forearm_stretchr", 0.9 * e, 0, 0);
+  } else if (u < c.f1) {                            /* flight: out → hold at anchor → back */
+    c.web.visible = true;
+    const v = (u - c.c1) / (c.f1 - c.c1);
+    let vv;
+    if (v < 0.5) vv = v / 0.5;
+    else if (v < 0.62) vv = 1;
+    else vv = 1 - (v - 0.62) / 0.38;
+    bez(c.P0, c.P1, c.target, clamp01(vv), V);
+    st.hips.position.copy(V);
+    const pitch = 0.55 * Math.sin(Math.PI * clamp01(vv));
+    st.pose("rootx", pitch, 0, -0.30 * Math.sin(Math.PI * clamp01(vv)));
+    st.pose("spine_01x", 0.10, 0, 0);
+    st.pose("arm_stretchl", -2.5, 0, 0.35); st.pose("forearm_stretchl", 0.15, 0, 0);
+    st.pose("arm_stretchr", -2.65, 0, -0.30); st.pose("forearm_stretchr", 0.12, 0, 0);
+    st.pose("shoulderr", 0, 0, -0.35);
+    st.pose("thigh_stretchl", 0.45, 0, 0.08); st.pose("leg_stretchl", 0.95, 0, 0);
+    st.pose("thigh_stretchr", 0.30, 0, -0.08); st.pose("leg_stretchr", 0.80, 0, 0);
+    st.pose("neckx", 0.35, 0, 0);
+    /* web line: right hand → anchor */
+    rootB.updateMatrixWorld(true);
+    const wr = st.map["handr"].getWorldPosition(V2);
+    const pos = c.web.geometry.attributes.position;
+    pos.setXYZ(0, wr.x - 100, wr.y, wr.z);
+    pos.setXYZ(1, c.target.x, c.target.y, c.target.z);
+    pos.needsUpdate = true;
+  } else {                                          /* land recovery */
+    c.web.visible = false;
+    const v = (u - c.f1) / (1 - c.f1);
+    const dip = Math.sin(Math.PI * clamp01(v * 1.2));
+    st.hips.position.set(0, 0.915 - 0.14 * dip, 0);
+    st.pose("rootx", 0.18 * dip, 0, 0);
+    st.pose("thigh_stretchl", -0.55 * dip, 0, 0.04); st.pose("leg_stretchl", 0.80 * dip, 0, 0);
+    st.pose("thigh_stretchr", -0.55 * dip, 0, -0.04); st.pose("leg_stretchr", 0.80 * dip, 0, 0);
+    st.pose("arm_stretchl", -0.4 * dip, 0, 0.25 * dip); st.pose("forearm_stretchl", 0.7 * dip, 0, 0);
+    st.pose("arm_stretchr", -0.4 * dip, 0, -0.25 * dip); st.pose("forearm_stretchr", 0.7 * dip, 0, 0);
+  }
+}
+
+/* ---- mechanic 3: wall crawl — wall-plane climb approximation ---- */
+function buildCrawl() {
+  const g = new THREE.Group();
+  const wall = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 5.6), new THREE.MeshStandardMaterial({ color: 0x2a3550, roughness: 1 }));
+  wall.position.set(0, 2.6, -1.18);
+  const edge = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(3.6, 5.6)), new THREE.LineBasicMaterial({ color: 0x3a4868 }));
+  edge.position.set(0, 2.6, -1.17);
+  g.add(wall, edge);
+  return { g, period: 2.0 };
+}
+function updCrawl(st, t, c) {
+  st.reset();
+  const climb = 0.5 + 0.5 * Math.sin((2 * Math.PI * t) / c.period - Math.PI / 2);
+  st.hips.position.set(0.16 * Math.sin((2 * Math.PI * t) / c.period), 0.62 + 0.50 * climb, -0.55);
+  st.pose("rootx", -0.38, Math.PI, 0.08 * osc(t, c.period, 1.2));  /* belly to the wall, tilted onto it */
+  st.pose("spine_01x", 0.12, 0, 0);
+  st.pose("neckx", -0.45, 0, 0); st.pose("headx", -0.15, 0, 0);
+  const p1 = osc(t, c.period), p2 = -p1;
+  st.pose("shoulderl", 0, 0, 0.45); st.pose("arm_stretchl", -2.90 * (0.62 + 0.38 * p1), 0, 0.30);
+  st.pose("forearm_stretchl", 0.55, 0, 0);
+  st.pose("shoulderr", 0, 0, -0.45); st.pose("arm_stretchr", -2.90 * (0.62 + 0.38 * p2), 0, -0.30);
+  st.pose("forearm_stretchr", 0.55, 0, 0);
+  st.pose("thigh_stretchl", -0.95 * (0.5 + 0.5 * p2), 0, 0.09); st.pose("leg_stretchl", 1.00 + 0.30 * p1, 0, 0);
+  st.pose("thigh_stretchr", -0.95 * (0.5 + 0.5 * p1), 0, -0.09); st.pose("leg_stretchr", 1.00 + 0.30 * p2, 0, 0);
+  st.pose("footl", -0.40, 0, 0); st.pose("footr", -0.40, 0, 0);
+}
+
+/* ---- mechanic 4: combat dispatch — guard + procedural strike cycle ---- */
+function buildCombat() { return { period: 2.6 }; }  /* no props — stance + strikes only */
+function updCombat(st, t, c) {
+  st.reset();
+  const u = (t % c.period) / c.period;
+  const bob = 0.025 * Math.sin((4 * Math.PI * t) / c.period);
+  const sway = 0.10 * Math.sin((2 * Math.PI * t) / c.period);
+  st.hips.position.set(0, 0.915 + bob, 0);
+  st.pose("rootx", 0.14, sway, 0);
+  st.pose("spine_01x", 0.10, 0, 0);
+  st.pose("neckx", -0.15, 0, 0);
+  const jab = env(u, 0.08, 0.30), cross = env(u, 0.34, 0.58), kick = env(u, 0.62, 0.96);
+  /* guard base — arms forward-down like a boxing stance, elbows bent up (bind is arms-down) */
+  st.pose("shoulderl", 0, 0, 0.35); st.pose("shoulderr", 0, 0, -0.35);
+  st.pose("arm_stretchl", -1.05 - 1.30 * cross, sway * 0.6, 0.30 - 0.45 * cross);
+  st.pose("forearm_stretchl", -2.10 + 1.85 * cross, 0, 0);
+  st.pose("arm_stretchr", -1.05 - 1.45 * jab, -sway * 0.6, -0.30 + 0.45 * jab);
+  st.pose("forearm_stretchr", -2.10 + 1.85 * jab, 0, 0);
+  st.pose("handl", 0, 0, 0); st.pose("handr", 0, 0, 0);
+  /* strikes step the hips forward slightly */
+  const strike = Math.max(jab, cross);
+  st.hips.position.z += 0.10 * strike;
+  st.pose("thigh_stretchr", -1.35 * kick, 0, -0.06);
+  st.pose("leg_stretchr", 1.25 - 1.10 * kick, 0, 0);
+  st.pose("footr", -0.30 * kick, 0, 0);
+  st.pose("thigh_stretchl", 0.28 * kick, 0, 0.04);
+  st.pose("leg_stretchl", 0.55 * kick, 0, 0);
+}
+
+const REC = {
+  swing:  { label: "web swing (pendulum)",          build: buildSwing,  update: updSwing,
+            desc: "anchor + rope pendulum θ(t)=θmax·sin(2πt/T), torso on the rope, arms to the anchor" },
+  zip:    { label: "web zip (ballistic)",           build: buildZip,    update: updZip,
+            desc: "crouch anticipation → ballistic pull to the web anchor → land recovery" },
+  crawl:  { label: "wall crawl (wall plane)",       build: buildCrawl,  update: updCrawl,
+            desc: "body pressed to the wall plane, alternating limb climb cycle" },
+  combat: { label: "combat dispatch (strike cycle)", build: buildCombat, update: updCombat,
+            desc: "guard stance + procedural jab / cross / kick cycle (Trigger+Id families)" },
+};
+
+async function ensureB() {
+  if (rootB) return;
+  loadB = loadB || (async () => {
+    const gltf = await new GLTFLoader().loadAsync(GLB_URL);   /* same URL — browser-cached */
+    rootB = gltf.scene;
+    rootB.position.x = 100;
+    scene.add(rootB);
+    const g2 = new THREE.GridHelper(30, 60, 0x26314a, 0x1b2537);
+    g2.position.x = 100;
+    scene.add(g2);
+    gridB = g2;
+    recB = captureRig(rootB);
+    applyRecoveredTextures(rootB);
+    if (!camB) camB = camera.clone();
+    camB.aspect = camera.aspect;
+  })();
+  await loadB;
+}
+function disposeRecGroup() {
+  if (!recGroup) return;
+  scene.remove(recGroup);
+  recGroup.traverse((o) => {
+    if (o.geometry) o.geometry.dispose();
+    if (o.material) { for (const m of [].concat(o.material)) m.dispose(); }
+  });
+  recGroup = null; recCtx = null;
+}
+async function startSbs(m, clip) {
+  if (!REC[m]) return;
+  loading = loading || loadRigA();
+  try { await loading; } catch (e) { $("pstat").textContent = "rig load failed: " + e.message; return; }
+  await ensureB();
+  /* exit any previous comparison cleanly */
+  disposeRecGroup();
+  recB.reset();
+  recT = 0; recErr = null;
+  mech = m; mode = "sbs";
+  recCtx = REC[m].build ? REC[m].build() : null;
+  if (recCtx && recCtx.g) { recGroup = new THREE.Group(); recGroup.position.x = 100; recGroup.add(recCtx.g); scene.add(recGroup); }
+  playClipA(clip, true);
+  $("lblL").style.display = ""; $("lblR").style.display = "";
+  $("lblL").textContent = "L · recreation — " + REC[m].label;
+  $("lblR").textContent = "R · " + clip + " (extracted)";
+  $("pexit").style.display = "";
+  $("pstat").innerHTML = "<b>" + m + "</b> side-by-side · L: procedural recreation (" + REC[m].desc + ") · R: <b>" + clip + "</b> " +
+    (actA ? actA.getClip().duration.toFixed(2) + "s" : "") + (rmA ? " · RM ordering active" : " · plain FK");
+}
+function exitSbs() {
+  if (mode !== "sbs") return;
+  disposeRecGroup();
+  if (gridB) { scene.remove(gridB); gridB.geometry.dispose(); gridB.material.dispose(); gridB = null; }
+  if (rootB) {
+    scene.remove(rootB);
+    rootB.traverse((o) => {
+      if (o.geometry) o.geometry.dispose();
+      if (o.material) { for (const m of [].concat(o.material)) m.dispose(); } /* textures shared with rig A via texCache — not disposed */
+    });
+    rootB = null; recB = null; loadB = null;
+  }
+  mode = "single"; mech = null;
+  renderer.setScissorTest(false);
+  $("lblL").style.display = "none"; $("lblR").style.display = "none";
+  $("pexit").style.display = "none";
+  if (clipName) setStatSingle(clipName);
+  else $("pstat").textContent = "rig ready — " + clipsA.length + " clips in the flagship file";
+}
+
+/* ---------------- playback (extracted clip side) ---------------- */
+function playClipA(name, fromSbs) {
+  const c = clipsA.find((x) => x.name === name);
+  if (!c) { $("pstat").textContent = "clip not in the flagship catalog: " + name; return; }
+  if (actA) actA.stop();
+  actA = mixerA.clipAction(c);
+  actA.reset().play();
+  const tr = rootTracks ? rootTracks[name] : null;
+  rmA = tr && tr.hasT ? { tx: tr.tx, ty: tr.ty, tz: tr.tz, dur: c.duration } : null;
+  clipName = name;
+  if (!fromSbs) {
+    if (mode === "sbs") exitSbs();
+    setStatSingle(name);
+  }
+}
+function setStatSingle(name) {
+  const c = clipsA.find((x) => x.name === name);
+  $("pstat").innerHTML = "<b>" + name + "</b> · " + (c ? c.duration.toFixed(2) + "s" : "?") + " · " +
+    (rmA ? "RM ordering active (authored RootT on hips)" : "plain FK (no authored body translation)");
+}
+function play(name) {
+  if (!ready) {
+    loading = loading || loadRigA();
+    loading.then(() => play(name)).catch((e) => { $("pstat").textContent = "rig load failed: " + e.message; });
+    return;
+  }
+  playClipA(name, false);
+}
+
+/* ---------------- render loop ---------------- */
+function renderFrame() {
+  if (mode === "sbs" && rootB) {
+    const size = renderer.getSize(new THREE.Vector2());
+    const w2 = Math.floor(size.x / 2);
+    camB.position.copy(camera.position); camB.position.x += 100;
+    camB.quaternion.copy(camera.quaternion);
+    renderer.setScissorTest(true);
+    renderer.setViewport(0, 0, w2, size.y); renderer.setScissor(0, 0, w2, size.y);
+    renderer.render(scene, camB);
+    renderer.setViewport(w2, 0, size.x - w2, size.y); renderer.setScissor(w2, 0, size.x - w2, size.y);
+    renderer.render(scene, camera);
+    renderer.setScissorTest(false);
+    renderer.setViewport(0, 0, size.x, size.y);
+  } else renderer.render(scene, camera);
+}
+function tick() {
+  requestAnimationFrame(tick);
+  if (!renderer) return;
+  const raw = clock.getDelta();
+  const dt = paused ? 0 : raw * speedMul;
+  if (controls) controls.update();
+  if (ready) {
+    if (mode === "sbs" && recB && mech) {
+      recT += dt;
+      try { REC[mech].update(recB, recT, recCtx); }
+      catch (e) { recErr = recErr || ((e && e.stack) ? String(e.stack).split("\n").slice(0, 4).join(" | ") : String(e)); }
+    }
+    if (mixerA && dt > 0) mixerA.update(dt);
+    applyRmA();
+  }
+  renderFrame();
+}
+tick();
+
+/* ---------------- wiring ---------------- */
+$("pspeed").onchange = (e) => { speedMul = +e.target.value; };
+$("pplay").addEventListener("click", () => {
+  paused = !paused;
+  $("pplay").textContent = paused ? "▶ play" : "⏸ pause";
+});
+$("pexit").addEventListener("click", () => exitSbs());
+document.querySelectorAll(".pbtn[data-clip]").forEach((b) => b.addEventListener("click", () => MP.play(b.dataset.clip)));
+document.querySelectorAll(".pbtn[data-sbs]").forEach((b) => b.addEventListener("click", () => MP.startSbs(b.dataset.mech, b.dataset.sbs)));
+
+/* headless-check hooks: verification pipeline drives these */
+window.MP = {
+  play,
+  startSbs: (m, c) => startSbs(m, c),
+  exitSbs: () => exitSbs(),
+  state: () => ({ mode, mech, clip: clipName, recT: +recT.toFixed(3),
+    extT: actA ? +actA.time.toFixed(3) : null, extDur: actA ? +actA.getClip().duration.toFixed(3) : null,
+    ready, rigB: !!rootB, rmActive: !!rmA, desc: mech ? REC[mech].desc : null, recErr }),
+  clips: () => clipsA.length,
+  snapshot: () => { renderFrame(); return $("pcv").toDataURL("image/jpeg", 0.85); },
+  bindOnly: () => { if (recB) recB.reset(); },
+  diag: () => recB ? { n: Object.keys(recB.map).length, hips: !!recB.map["rootx"], hand: !!recB.map["handl"],
+    names: Object.keys(recB.map).slice(0, 12) } : "no recB",
+  recT: () => recT,
+};
+</script>
+</body>
+</html>
